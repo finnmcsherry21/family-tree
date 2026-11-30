@@ -659,7 +659,7 @@ async function loadSeed() {
       const mod = await import("../data/family.js");
       if (mod.family) return { doc: normalize(mod.family), origin: "family" };
     } catch {
-      /* family.js is optional until a real tree is added */
+      /* family.js is absent; fall through to the fictional sample */
     }
   } else {
     try {

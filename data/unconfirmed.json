@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "people": [
+    {
+      "id": "fe-TWKN3",
+      "firstName": "",
+      "lastName": "",
+      "displayName": "",
+      "birthSurname": "",
+      "sex": "unknown",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": false,
+      "notes": "",
+      "links": [],
+      "reason": "No name was recorded in the Family Echo export."
+    },
+    {
+      "id": "fe-Y71LC",
+      "firstName": "___",
+      "lastName": "Moodi",
+      "displayName": "___ Moodi",
+      "birthSurname": "",
+      "sex": "unknown",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": false,
+      "notes": "",
+      "links": [],
+      "reason": "The given name is Family Echo's unknown-name placeholder (___)."
+    }
+  ],
+  "reasons": {
+    "fe-TWKN3": "No name was recorded in the Family Echo export.",
+    "fe-Y71LC": "The given name is Family Echo's unknown-name placeholder (___)."
+  }
+}

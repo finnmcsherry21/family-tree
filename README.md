@@ -4,11 +4,9 @@ A family tree you can open in a browser. It draws people top to bottom, puts par
 
 ## View it
 
-Open `index.html` in a browser. That works offline, including from a `file://` address.
+Open `index.html` in a browser. That works offline, including from a `file://` address. You can also serve the folder with a local static file server. Do not publish this site. There is no Pages deploy workflow, and Pages should stay off.
 
-You can also serve the folder with any static file server. GitHub Pages is not enabled in this repo; turn that on yourself if you want a public URL later. There is no Pages workflow here.
-
-While `data/family.json` is absent, the app shows the fictional sample in `data/sample.json`. If that file cannot be fetched, the same sample is bundled in `data/sample.js`.
+On a normal page load the app reads `data/family.json`. When you open the file directly, browsers block that fetch, so it loads `data/family.js` instead. If neither file is there, it falls back to the fictional sample in `data/sample.json` (or `data/sample.js` when fetch is blocked).
 
 ## Add and edit people
 
@@ -51,6 +49,4 @@ The tests cover the CSV parser, the GEDCOM parser, the Family Echo converter, an
 
 ## Privacy
 
-This repository is public. Real family data is not part of the sample.
-
-`data/family.json` and `data/family.js` are listed in `.gitignore`. Keep real names there, on your own computer, or export them from the app. Do not commit them while the repository is public. The sample people are fictional and labeled as examples.
+This repository is private and it holds real family data in `data/family.json` and `data/family.js`. Do not make the repository public, and do not enable GitHub Pages or any other public deploy. The fictional sample in `data/sample.json` is only a fallback when those files are missing.
