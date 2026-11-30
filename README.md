@@ -1,10 +1,12 @@
+https://finnmcsherry21.github.io/family-tree/
+
 # Kindred
 
 A family tree you can open in a browser. It draws people top to bottom, puts partners side by side, and hangs their children underneath. Click a person for dates, partnerships, children, and links such as an obituary or a social profile. The page is static: there is no server and no build step.
 
 ## View it
 
-Open `index.html` in a browser. That works offline, including from a `file://` address. You can also serve the folder with a local static file server. Do not publish this site. There is no Pages deploy workflow, and Pages should stay off.
+The live site is https://finnmcsherry21.github.io/family-tree/. You can also open `index.html` in a browser, including from a `file://` address, or serve the folder with a local static file server.
 
 On a normal page load the app reads `data/family.json`. When you open the file directly, browsers block that fetch, so it loads `data/family.js` instead. If neither file is there, it falls back to the fictional sample in `data/sample.json` (or `data/sample.js` when fetch is blocked).
 
@@ -49,4 +51,4 @@ The tests cover the CSV parser, the GEDCOM parser, the Family Echo converter, an
 
 ## Privacy
 
-This repository is private and it holds real family data in `data/family.json` and `data/family.js`. Do not make the repository public, and do not enable GitHub Pages or any other public deploy. The fictional sample in `data/sample.json` is only a fallback when those files are missing.
+This repository and the GitHub Pages site are public, by Finn's choice. They include the real family tree in `data/family.json` and `data/family.js`. The fictional sample in `data/sample.json` is only a fallback when those files are missing.
