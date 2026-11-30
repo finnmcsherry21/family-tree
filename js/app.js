@@ -1,5 +1,6 @@
 import { sample } from "../data/sample.js";
 import { layoutTree, LAYOUT } from "./layout.js";
+import { connectorPaths } from "./geometry.js";
 import {
   applyPersonDraft,
   childLinkOf,
@@ -122,16 +123,15 @@ function renderTree(refit) {
   svg.setAttribute("id", "edges");
   svg.setAttribute("width", state.layout.width);
   svg.setAttribute("height", state.layout.height);
-  for (const line of state.layout.lines) {
-    const node = document.createElementNS("http://www.w3.org/2000/svg", "line");
-    node.setAttribute("x1", line.x1);
-    node.setAttribute("y1", line.y1);
-    node.setAttribute("x2", line.x2);
-    node.setAttribute("y2", line.y2);
-    node.setAttribute("stroke", line.dashed ? "#9a4630" : "#1d4336");
-    node.setAttribute("stroke-width", line.kind === "union" ? "2.5" : "1.75");
+  for (const path of connectorPaths(state.layout.lines)) {
+    const node = document.createElementNS("http://www.w3.org/2000/svg", "path");
+    node.setAttribute("d", path.d);
+    node.setAttribute("fill", "none");
+    node.setAttribute("stroke", path.dashed ? "#9a4630" : "#1d4336");
+    node.setAttribute("stroke-width", path.kind === "union" ? "2.5" : "1.75");
     node.setAttribute("stroke-linecap", "round");
-    if (line.dashed) node.setAttribute("stroke-dasharray", "5 5");
+    node.setAttribute("stroke-linejoin", "round");
+    if (path.dashed) node.setAttribute("stroke-dasharray", "5 5");
     svg.append(node);
   }
   world.append(svg);
@@ -147,12 +147,12 @@ function renderTree(refit) {
     });
     button.style.width = `${LAYOUT.cardW}px`;
     button.style.height = `${LAYOUT.cardH}px`;
-    const surname = person.birthSurname ? `${person.lastName} · born ${person.birthSurname}` : person.lastName;
     button.dataset.id = person.id;
     button.append(
-      el("span", { class: "surname", text: surname || (person.confirmed === false ? "Unconfirmed" : " ") }),
       el("span", { class: "given", text: person.firstName || "Unnamed" }),
-      el("span", { class: "years", text: lifespan(person) || " " }),
+      person.lastName ? el("span", { class: "surname", text: person.lastName }) : null,
+      person.birthSurname ? el("span", { class: "born", text: person.birthSurname }) : null,
+      lifespan(person) ? el("span", { class: "years", text: lifespan(person) }) : null,
     );
     button.addEventListener("pointerdown", (event) => event.stopPropagation());
     button.addEventListener("click", () => selectPerson(person.id));
@@ -295,15 +295,15 @@ function renderPanel() {
         el("h3", { text: "Other children" }),
         ...otherKids.map((child) => el("button", { type: "button", class: "person-link", onclick: () => selectPerson(child.childId), text: personLabel(personById(child.childId)) })),
       ]) : null,
-      el("section", { class: "section" }, [
+      person.links.length ? el("section", { class: "section" }, [
         el("h3", { text: "Record links" }),
-        ...(person.links.length ? person.links.map((linkItem) => el("a", {
+        ...person.links.map((linkItem) => el("a", {
           class: "link-row",
           href: linkItem.url,
           target: "_blank",
           rel: "noreferrer",
-        }, [document.createTextNode(linkItem.label || labelForType(linkItem.type)), el("small", { text: ` ${linkItem.type}` })])) : [el("p", { class: "quiet", text: "No obituary, social, or other links yet." })]),
-      ]),
+        }, [document.createTextNode(linkItem.label || labelForType(linkItem.type)), el("small", { text: ` ${linkItem.type}` })])),
+      ]) : null,
       el("div", { class: "panel-actions" }, [
         el("button", { type: "button", class: "primary", onclick: () => openEditor(person.id), text: "Edit" }),
         el("button", { type: "button", class: "danger", onclick: () => removePerson(person.id), text: "Delete" }),

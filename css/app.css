@@ -170,8 +170,8 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
 .card {
   position: absolute;
   width: 184px;
-  height: 76px;
-  padding: 10px 12px 8px;
+  height: 96px;
+  padding: 8px 12px 6px;
   border: 1px solid #eadccb;
   border-radius: 14px;
   background: var(--card);
@@ -183,33 +183,41 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
 .card.selected { border-color: var(--pine); box-shadow: 0 0 0 3px rgba(29, 67, 54, 0.18), 0 10px 24px rgba(70, 44, 20, 0.08); }
 .card.deceased { background: #f6f0e6; }
 .card.unconfirmed { border-style: dashed; }
+.card .given {
+  display: block;
+  font-family: var(--serif);
+  font-size: 18px;
+  line-height: 1.15;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
 .card .surname {
   display: block;
+  margin-top: 1px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--ink);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.card .born {
+  display: block;
   font-size: 11px;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
   color: var(--gold);
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
 }
-.card .given {
-  display: block;
-  margin-top: 2px;
-  font-family: var(--serif);
-  font-size: 18px;
-  line-height: 1.1;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-.card .years { display: block; margin-top: 4px; color: var(--muted); font-size: 12px; }
+.card .years { display: block; margin-top: 3px; color: var(--muted); font-size: 12px; }
 .card.deceased .given { color: #4d433b; }
 
 .hud {
   position: absolute;
-  left: 16px;
-  bottom: 16px;
+  left: max(12px, env(safe-area-inset-left));
+  bottom: max(16px, env(safe-area-inset-bottom));
   display: flex;
   flex-direction: column;
   align-items: flex-start;
@@ -397,7 +405,7 @@ textarea { min-height: 72px; resize: vertical; }
     background: var(--line);
     margin: 8px auto 0;
   }
-  .hud { left: 10px; bottom: auto; top: 10px; }
+  .hud { left: 10px; bottom: auto; top: max(8px, env(safe-area-inset-top)); }
   .grid, .repeat, .repeat.links, .repeat.kids { grid-template-columns: 1fr; }
   .span-2 { grid-column: auto; }
   dialog { width: 100vw; max-height: 100dvh; height: 100dvh; border-radius: 0; }

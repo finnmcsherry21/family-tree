@@ -5,15 +5,16 @@
  */
 
 import { isEndedStatus } from "./model.js";
+import { analyzeLayout } from "./geometry.js";
 
 export const LAYOUT = {
   cardW: 184,
-  cardH: 76,
+  cardH: 96,
   pairGap: 14,
   sibGap: 22,
-  unitGap: 36,
-  genGap: 78,
-  pad: 36,
+  unitGap: 40,
+  genGap: 108,
+  pad: 48,
 };
 
 function parentIdsOf(link, visible) {
@@ -76,7 +77,7 @@ export function layoutTree(doc, options = {}) {
         ended: marriage ? isEndedStatus(marriage.status) : false,
       });
     }
-    items.sort((a, b) => Number(b.ended) - Number(a.ended) || (order.get(a.personId) - order.get(b.personId)));
+    items.sort((a, b) => Number(b.ended) - Number(a.ended) || sortKey(a.personId) - sortKey(b.personId) || (order.get(a.personId) - order.get(b.personId)));
     return items;
   }
 
@@ -107,12 +108,33 @@ export function layoutTree(doc, options = {}) {
       groups.get(key).childIds.push(link.childId);
     }
     const list = [...groups.values()];
+    for (const group of list) {
+      group.childIds.sort((a, b) => sortKey(a) - sortKey(b) || (order.get(a) - order.get(b)));
+    }
     list.sort((a, b) => {
       const aEnded = a.marriageId ? isEndedStatus(marriages.find((item) => item.id === a.marriageId)?.status) : false;
       const bEnded = b.marriageId ? isEndedStatus(marriages.find((item) => item.id === b.marriageId)?.status) : false;
-      return Number(bEnded) - Number(aEnded);
+      if (aEnded !== bEnded) return Number(bEnded) - Number(aEnded);
+      return sortKey(a.otherId) - sortKey(b.otherId);
     });
     return list;
+  }
+
+  let bias = null;
+  function sortKey(id) {
+    if (bias && bias.has(id)) return bias.get(id);
+    return order.get(id) || 0;
+  }
+
+  function foreignSpouses(id) {
+    const found = [];
+    for (const marriage of marriagesOf.get(id) || []) {
+      const other = marriage.spouses.find((spouseId) => spouseId !== id);
+      if (!other || !visible.has(other)) continue;
+      if (hostOf.get(id) === other || hostOf.get(other) === id) continue;
+      found.push(other);
+    }
+    return found;
   }
 
   const measureCache = new Map();
@@ -150,7 +172,6 @@ export function layoutTree(doc, options = {}) {
     .map((person) => person.id)
     .filter((id) => !parents(id).length && !hostOf.has(id));
   roots.sort((a, b) => (order.get(a) || 0) - (order.get(b) || 0));
-  const rootNodes = roots.map((id) => measure(id));
 
   const cards = [];
   const lines = [];
@@ -200,7 +221,8 @@ export function layoutTree(doc, options = {}) {
       const anchor = row.find((item) => item.personId === node.id);
       const parentCards = [anchor, other].filter(Boolean);
       const midX = parentCards.reduce((sum, item) => sum + item.x + LAYOUT.cardW / 2, 0) / parentCards.length;
-      const busY = top + LAYOUT.cardH + LAYOUT.genGap / 2;
+      const groupIndex = node.groups.indexOf(group);
+      const busY = top + LAYOUT.cardH + 48 + groupIndex * 16;
       const marriage = marriages.find((item) => item.id === group.marriageId);
       const dashed = marriage ? isEndedStatus(marriage.status) : false;
       lines.push({ x1: midX, y1: top + LAYOUT.cardH, x2: midX, y2: busY, kind: "stem", dashed });
@@ -218,61 +240,140 @@ export function layoutTree(doc, options = {}) {
     }
   }
 
-  let cursor = LAYOUT.pad;
-  let width = LAYOUT.pad * 2;
-  let height = LAYOUT.pad * 2 + LAYOUT.cardH;
-  for (const node of rootNodes) {
-    place(node, cursor, LAYOUT.pad);
-    cursor += node.w + LAYOUT.unitGap * 2;
-    width = Math.max(width, cursor);
-  }
-  for (const card of cards) {
-    height = Math.max(height, card.y + LAYOUT.cardH + LAYOUT.pad);
-    width = Math.max(width, card.x + LAYOUT.cardW + LAYOUT.pad);
-  }
-
-  for (const marriage of marriages) {
-    const [a, b] = marriage.spouses;
-    const cardA = cards.find((card) => card.id === a);
-    const cardB = cards.find((card) => card.id === b);
-    if (!cardA || !cardB) continue;
-    const adjacent = Math.abs(cardA.y - cardB.y) < 2 && Math.abs(cardA.x - cardB.x) <= LAYOUT.cardW + LAYOUT.pairGap + 2;
-    if (adjacent) continue;
-    const y = Math.max(cardA.y, cardB.y) + LAYOUT.cardH + 16;
-    lines.push({
-      x1: cardA.x + LAYOUT.cardW / 2,
-      y1: cardA.y + LAYOUT.cardH,
-      x2: cardA.x + LAYOUT.cardW / 2,
-      y2: y,
-      kind: "external",
-      dashed: isEndedStatus(marriage.status),
-    });
-    lines.push({
-      x1: cardA.x + LAYOUT.cardW / 2,
-      y1: y,
-      x2: cardB.x + LAYOUT.cardW / 2,
-      y2: y,
-      kind: "external",
-      dashed: isEndedStatus(marriage.status),
-    });
-    lines.push({
-      x1: cardB.x + LAYOUT.cardW / 2,
-      y1: y,
-      x2: cardB.x + LAYOUT.cardW / 2,
-      y2: cardB.y + LAYOUT.cardH,
-      kind: "external",
-      dashed: isEndedStatus(marriage.status),
-    });
+  function subtreeMembers(anchorId, seen = new Set(), members = []) {
+    if (seen.has(anchorId)) return members;
+    seen.add(anchorId);
+    members.push(anchorId);
+    for (const satellite of satellitesOf(anchorId)) {
+      if (!seen.has(satellite.personId)) {
+        seen.add(satellite.personId);
+        members.push(satellite.personId);
+      }
+    }
+    for (const group of childGroups(anchorId)) {
+      for (const childId of group.childIds) subtreeMembers(childId, seen, members);
+    }
+    return members;
   }
 
-  const missing = [...visible].filter((id) => !placed.has(id));
-  let extraX = width;
-  for (const id of missing) {
-    cards.push({ id, x: extraX, y: LAYOUT.pad });
-    extraX += LAYOUT.cardW + LAYOUT.unitGap;
-    width = extraX + LAYOUT.pad;
-    placed.add(id);
+  function foreignPull(id, pos) {
+    const xs = foreignSpouses(id).map((spouseId) => pos.get(spouseId)).filter((value) => value != null);
+    if (!xs.length) return null;
+    const spouse = xs.reduce((sum, value) => sum + value, 0) / xs.length;
+    const own = pos.get(id);
+    return own == null ? spouse : (own + spouse) / 2;
   }
 
-  return { width: Math.max(width, 320), height: Math.max(height, 240), cards, lines };
+  function layoutRoots(rootIds) {
+    cards.length = 0;
+    lines.length = 0;
+    placed.clear();
+    measureCache.clear();
+    let cursor = LAYOUT.pad;
+    let width = LAYOUT.pad * 2;
+    let height = LAYOUT.pad * 2 + LAYOUT.cardH;
+    for (const id of rootIds) {
+      const node = measure(id);
+      place(node, cursor, LAYOUT.pad);
+      cursor += node.w + LAYOUT.unitGap * 2;
+      width = Math.max(width, cursor);
+    }
+    for (const card of cards) {
+      height = Math.max(height, card.y + LAYOUT.cardH + LAYOUT.pad);
+      width = Math.max(width, card.x + LAYOUT.cardW + LAYOUT.pad);
+    }
+    addExternalLinks();
+    for (const line of lines) {
+      width = Math.max(width, line.x1, line.x2, LAYOUT.pad);
+      height = Math.max(height, line.y1, line.y2, LAYOUT.pad);
+    }
+    return {
+      width: Math.max(width, 320),
+      height: Math.max(height, 240),
+      cards: cards.map((card) => ({ ...card })),
+      lines: lines.map((line) => ({ ...line })),
+    };
+  }
+
+  function addExternalLinks() {
+    const pending = [];
+    for (const marriage of marriages) {
+      const [a, b] = marriage.spouses;
+      const cardA = cards.find((card) => card.id === a);
+      const cardB = cards.find((card) => card.id === b);
+      if (!cardA || !cardB) continue;
+      const sameRow = Math.abs(cardA.y - cardB.y) < 2;
+      const left = cardA.x <= cardB.x ? cardA : cardB;
+      const right = left === cardA ? cardB : cardA;
+      const gap = right.x - (left.x + LAYOUT.cardW);
+      const blocked = cards.some((card) => Math.abs(card.y - left.y) < 2 && card.x > left.x + 1 && card.x < right.x - 1);
+      const beside = sameRow && !blocked && gap >= -1 && gap <= LAYOUT.pairGap + 2;
+      if (beside) continue;
+      const near = sameRow && !blocked && gap > 0 && gap < 56;
+      const dashed = isEndedStatus(marriage.status);
+      if (near) {
+        lines.push({
+          x1: left.x + LAYOUT.cardW,
+          y1: left.y + LAYOUT.cardH,
+          x2: right.x,
+          y2: left.y + LAYOUT.cardH,
+          kind: "external",
+          dashed,
+        });
+        continue;
+      }
+      pending.push({ cardA, cardB, dashed });
+    }
+    const lanes = new Map();
+    for (const item of pending) {
+      const row = Math.round(Math.min(item.cardA.y, item.cardB.y));
+      const lane = lanes.get(row) || 0;
+      lanes.set(row, lane + 1);
+      const laneY = row + LAYOUT.cardH + 14 + lane * 12;
+      const x1 = item.cardA.x + (item.cardA.x < item.cardB.x ? LAYOUT.cardW - 12 : 12);
+      const x2 = item.cardB.x + (item.cardB.x < item.cardA.x ? LAYOUT.cardW - 12 : 12);
+      lines.push({ x1, y1: item.cardA.y + LAYOUT.cardH, x2: x1, y2: laneY, kind: "external", dashed: item.dashed });
+      lines.push({ x1, y1: laneY, x2, y2: laneY, kind: "external", dashed: item.dashed });
+      lines.push({ x1: x2, y1: laneY, x2, y2: item.cardB.y + LAYOUT.cardH, kind: "external", dashed: item.dashed });
+    }
+  }
+
+  function finishLooseCards(layout) {
+    const seen = new Set(layout.cards.map((card) => card.id));
+    let extraX = layout.width;
+    for (const id of visible) {
+      if (seen.has(id)) continue;
+      layout.cards.push({ id, x: extraX, y: LAYOUT.pad });
+      extraX += LAYOUT.cardW + LAYOUT.unitGap;
+      layout.width = extraX + LAYOUT.pad;
+    }
+    return layout;
+  }
+
+  let rootList = roots.slice();
+  let best = null;
+  for (let pass = 0; pass < 6; pass += 1) {
+    const layout = finishLooseCards(layoutRoots(rootList));
+    const stats = analyzeLayout(layout, LAYOUT.cardW, LAYOUT.cardH);
+    const score = stats.collinearOverlaps * 1000 + stats.crossings;
+    if (!best || score < best.score) best = { layout, score };
+    const pos = new Map(layout.cards.map((card) => [card.id, card.x + LAYOUT.cardW / 2]));
+    bias = new Map();
+    for (const id of visible) {
+      const pull = foreignPull(id, pos);
+      bias.set(id, pull == null ? (pos.get(id) ?? sortKey(id)) : pull);
+    }
+    rootList = rootList.slice().sort((a, b) => {
+      const membersA = subtreeMembers(a);
+      const membersB = subtreeMembers(b);
+      const pullOf = (members) => {
+        const pulls = members.map((id) => foreignPull(id, pos)).filter((value) => value != null);
+        if (pulls.length) return pulls.reduce((sum, value) => sum + value, 0) / pulls.length;
+        return pos.get(members[0]) ?? 0;
+      };
+      return pullOf(membersA) - pullOf(membersB) || (order.get(a) - order.get(b));
+    });
+  }
+
+  return best.layout;
 }
