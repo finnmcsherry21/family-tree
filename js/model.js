@@ -10,6 +10,7 @@ export const LINK_TYPES = [
   "x",
   "facebook",
   "findagrave",
+  "source",
   "other",
 ];
 
@@ -186,6 +187,7 @@ export function labelForType(type) {
     x: "X",
     facebook: "Facebook",
     findagrave: "Find a Grave",
+    source: "Source",
     other: "Link",
   };
   return labels[type] || "Link";

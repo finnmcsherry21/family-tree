@@ -40,6 +40,14 @@ export function layoutTree(doc, options = {}) {
     const aHas = parents(a).length > 0;
     const bHas = parents(b).length > 0;
     if (aHas !== bHas) return aHas ? a : b;
+    if (!aHas && !bHas) {
+      const tiedToBlood = (id) => (marriagesOf.get(id) || []).some((item) => (
+        item !== marriage && item.spouses.some((spouseId) => spouseId !== id && parents(spouseId).length > 0)
+      ));
+      const aTied = tiedToBlood(a);
+      const bTied = tiedToBlood(b);
+      if (aTied !== bTied) return aTied ? b : a;
+    }
     return a < b ? a : b;
   }
 

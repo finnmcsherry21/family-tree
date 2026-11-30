@@ -71,7 +71,7 @@ Version 1. Dates use `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`. Unknown dates are empty
 
 Link `type` is one of:
 
-`obituary`, `linkedin`, `instagram`, `x`, `facebook`, `findagrave`, `other`.
+`obituary`, `linkedin`, `instagram`, `x`, `facebook`, `findagrave`, `source`, `other`.
 
 Emails are stored as `other` (or a more specific type when the URL is recognized) with a `mailto:` URL. Anything that is not a URL stays in `notes`.
 
