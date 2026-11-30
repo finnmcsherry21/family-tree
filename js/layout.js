@@ -215,6 +215,7 @@ export function layoutTree(doc, options = {}) {
     if (!node.groups.length) return;
     const groupsLeft = left + (node.w - node.groupsW) / 2;
     let cursor = groupsLeft;
+    const usedStems = [];
     const childTop = top + LAYOUT.cardH + LAYOUT.genGap;
     for (const group of node.groups) {
       let kidX = cursor;
@@ -228,7 +229,12 @@ export function layoutTree(doc, options = {}) {
       const other = row.find((item) => item.personId === group.otherId);
       const anchor = row.find((item) => item.personId === node.id);
       const parentCards = [anchor, other].filter(Boolean);
-      const midX = parentCards.reduce((sum, item) => sum + item.x + LAYOUT.cardW / 2, 0) / parentCards.length;
+      let midX = parentCards.reduce((sum, item) => sum + item.x + LAYOUT.cardW / 2, 0) / parentCards.length;
+      // Two groups can hang from the same card (a child with one listed parent and a child whose
+      // other parent is drawn elsewhere). Nudge later stems sideways so they do not overlap.
+      const shared = usedStems.filter((x) => Math.abs(x - midX) < 1).length;
+      usedStems.push(midX);
+      midX += shared * 24;
       const groupIndex = node.groups.indexOf(group);
       const busY = top + LAYOUT.cardH + 48 + groupIndex * 16;
       lines.push({ x1: midX, y1: top + LAYOUT.cardH, x2: midX, y2: busY, kind: "stem", dashed: false });
