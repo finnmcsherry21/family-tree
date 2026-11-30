@@ -1,7 +1,12 @@
 /**
  * Top-down family layout.
- * Spouses sit side by side. Former partners sit to the left.
- * Children are placed under the couple, in source order.
+ *
+ * Everyone joined by partnerships forms a "couple cluster" that is drawn as one row, so
+ * partners always sit directly beside each other (former partners to the left). Each
+ * couple's children hang directly below that couple. A cluster is placed under the
+ * parents of one of its members; when another member's parents live elsewhere in the
+ * tree, a routed line runs from those parents to that member. Rows follow generations,
+ * so partners from different branches line up.
  */
 
 import { isEndedStatus } from "./model.js";
@@ -17,6 +22,8 @@ export const LAYOUT = {
   pad: 48,
 };
 
+const STEP_Y = LAYOUT.cardH + LAYOUT.genGap;
+
 function parentIdsOf(link, visible) {
   if (!link) return [];
   return link.parentIds.filter((id) => visible.has(id));
@@ -31,360 +38,438 @@ export function layoutTree(doc, options = {}) {
   for (const link of doc.childLinks) {
     if (visible.has(link.childId)) linkByChild.set(link.childId, link);
   }
-  const marriages = doc.marriages.filter((marriage) => marriage.spouses.every((id) => visible.has(id)));
-
+  const marriages = doc.marriages.filter((marriage) => marriage.spouses.every((id) => visible.has(id)) && marriage.spouses[0] !== marriage.spouses[1]);
   const parents = (id) => parentIdsOf(linkByChild.get(id), visible);
+  const parentKey = (id) => parents(id).slice().sort().join("|");
 
-  function anchorOf(marriage) {
-    const [a, b] = marriage.spouses;
-    const aHas = parents(a).length > 0;
-    const bHas = parents(b).length > 0;
-    if (aHas !== bHas) return aHas ? a : b;
-    if (!aHas && !bHas) {
-      const tiedToBlood = (id) => (marriagesOf.get(id) || []).some((item) => (
-        item !== marriage && item.spouses.some((spouseId) => spouseId !== id && parents(spouseId).length > 0)
-      ));
-      const aTied = tiedToBlood(a);
-      const bTied = tiedToBlood(b);
-      if (aTied !== bTied) return aTied ? b : a;
-    }
-    return a < b ? a : b;
-  }
-
-  const marriagesOf = new Map();
-  for (const person of visiblePeople) marriagesOf.set(person.id, []);
+  const marriagesOf = new Map(visiblePeople.map((person) => [person.id, []]));
   for (const marriage of marriages) {
-    for (const id of marriage.spouses) marriagesOf.get(id)?.push(marriage);
+    for (const id of marriage.spouses) marriagesOf.get(id).push(marriage);
   }
+  const spouseIn = (marriage, id) => marriage.spouses.find((spouseId) => spouseId !== id);
+  const marriageBetween = (a, b) => (marriagesOf.get(a) || []).find((marriage) => marriage.spouses.includes(b));
 
-  function attachAnchor(id) {
-    const candidates = (marriagesOf.get(id) || [])
-      .map((marriage) => ({ marriage, anchor: anchorOf(marriage), ended: isEndedStatus(marriage.status) }))
-      .filter((item) => item.anchor !== id && parents(item.anchor).length >= 0);
-    const parentlessSide = candidates.filter((item) => parents(id).length === 0 && item.anchor !== id);
-    if (!parentlessSide.length || parents(id).length) return null;
-    parentlessSide.sort((a, b) => Number(a.ended) - Number(b.ended) || (order.get(a.anchor) - order.get(b.anchor)));
-    return parentlessSide[0].anchor;
-  }
-
-  const hostOf = new Map();
+  // ---- Clusters: connected components of the partnership graph ----
+  const clusterOf = new Map();
+  const clusters = [];
   for (const person of visiblePeople) {
-    if (parents(person.id).length) continue;
-    const host = attachAnchor(person.id);
-    if (host) hostOf.set(person.id, host);
-  }
-
-  function satellitesOf(anchorId) {
-    const items = [];
-    for (const [personId, host] of hostOf) {
-      if (host !== anchorId) continue;
-      const marriage = (marriagesOf.get(anchorId) || []).find((item) => item.spouses.includes(personId));
-      items.push({
-        personId,
-        marriage,
-        ended: marriage ? isEndedStatus(marriage.status) : false,
-      });
-    }
-    items.sort((a, b) => Number(b.ended) - Number(a.ended) || sortKey(a.personId) - sortKey(b.personId) || (order.get(a.personId) - order.get(b.personId)));
-    return items;
-  }
-
-  function childGroups(anchorId) {
-    const groups = new Map();
-    for (const link of doc.childLinks) {
-      if (!visible.has(link.childId)) continue;
-      if (!link.parentIds.includes(anchorId)) continue;
-      const others = link.parentIds.filter((id) => id !== anchorId && visible.has(id));
-      if (others.length) {
-        const other = others[0];
-        if (hostOf.get(anchorId) === other) continue;
-        if (hostOf.get(other) !== anchorId) {
-          const marriage = marriages.find((item) => item.spouses.includes(anchorId) && item.spouses.includes(other));
-          const owner = marriage ? anchorOf(marriage) : (anchorId < other ? anchorId : other);
-          if (owner !== anchorId) continue;
+    if (clusterOf.has(person.id)) continue;
+    const members = [];
+    const queue = [person.id];
+    const cluster = { id: clusters.length, members, row: [] };
+    clusterOf.set(person.id, cluster);
+    while (queue.length) {
+      const id = queue.shift();
+      members.push(id);
+      for (const marriage of marriagesOf.get(id)) {
+        const other = spouseIn(marriage, id);
+        if (!clusterOf.has(other)) {
+          clusterOf.set(other, cluster);
+          queue.push(other);
         }
       }
-      const key = others.length ? (link.marriageId || `pair:${[anchorId, ...others].sort().join(":")}`) : `single:${anchorId}`;
-      if (!groups.has(key)) {
-        groups.set(key, {
-          key,
-          marriageId: link.marriageId || "",
-          otherId: others[0] || "",
-          childIds: [],
-        });
+    }
+    members.sort((a, b) => order.get(a) - order.get(b));
+    clusters.push(cluster);
+  }
+
+  // Row order inside a cluster: start from the person with the most partners; former partners
+  // go left and current ones right, and partners of those people continue outward.
+  for (const cluster of clusters) {
+    if (cluster.members.length === 1) {
+      cluster.row = cluster.members.slice();
+      continue;
+    }
+    const center = cluster.members.slice().sort((a, b) => (
+      marriagesOf.get(b).length - marriagesOf.get(a).length || order.get(a) - order.get(b)
+    ))[0];
+    const left = [];
+    const right = [];
+    const side = new Map([[center, 0]]);
+    const queue = [center];
+    while (queue.length) {
+      const id = queue.shift();
+      const next = marriagesOf.get(id)
+        .map((marriage) => ({ other: spouseIn(marriage, id), ended: isEndedStatus(marriage.status) }))
+        .filter((item) => !side.has(item.other))
+        .sort((a, b) => Number(b.ended) - Number(a.ended) || order.get(a.other) - order.get(b.other));
+      for (const item of next) {
+        let s = side.get(id);
+        if (s === 0) {
+          s = item.ended ? -1 : 1;
+          if (s === 1 && right.length > left.length && !next.some((n) => n.ended)) s = -1;
+        }
+        side.set(item.other, s);
+        if (s < 0) left.unshift(item.other);
+        else right.push(item.other);
+        queue.push(item.other);
       }
-      groups.get(key).childIds.push(link.childId);
     }
-    const list = [...groups.values()];
-    for (const group of list) {
-      group.childIds.sort((a, b) => sortKey(a) - sortKey(b) || (order.get(a) - order.get(b)));
+    cluster.row = [...left, center, ...right];
+  }
+
+  // ---- Generations: children below parents, partners on the same row ----
+  const gen = new Map(visiblePeople.map((person) => [person.id, 0]));
+  const clusterGen = (cluster) => Math.max(...cluster.members.map((id) => gen.get(id)));
+  const setClusterGen = (cluster, value) => cluster.members.forEach((id) => gen.set(id, value));
+  const childrenOf = new Map(visiblePeople.map((person) => [person.id, []]));
+  for (const person of visiblePeople) for (const parentId of parents(person.id)) childrenOf.get(parentId).push(person.id);
+  const limit = visiblePeople.length + 2;
+  for (let pass = 0; pass < limit; pass += 1) {
+    let changed = false;
+    for (const cluster of clusters) {
+      let value = clusterGen(cluster);
+      for (const id of cluster.members) {
+        for (const parentId of parents(id)) value = Math.max(value, gen.get(parentId) + 1);
+      }
+      if (value > limit) value = limit;
+      if (cluster.members.some((id) => gen.get(id) !== value)) {
+        setClusterGen(cluster, value);
+        changed = true;
+      }
     }
-    list.sort((a, b) => {
-      const aEnded = a.marriageId ? isEndedStatus(marriages.find((item) => item.id === a.marriageId)?.status) : false;
-      const bEnded = b.marriageId ? isEndedStatus(marriages.find((item) => item.id === b.marriageId)?.status) : false;
-      if (aEnded !== bEnded) return Number(bEnded) - Number(aEnded);
-      return sortKey(a.otherId) - sortKey(b.otherId);
+    if (!changed) break;
+  }
+  // Pull childless-of-ancestry clusters (no parents) down to sit just above their children.
+  for (let pass = 0; pass < limit; pass += 1) {
+    let changed = false;
+    for (const cluster of clusters) {
+      if (cluster.members.some((id) => parents(id).length)) continue;
+      const kids = cluster.members.flatMap((id) => childrenOf.get(id));
+      if (!kids.length) continue;
+      const target = Math.min(...kids.map((id) => gen.get(id))) - 1;
+      if (target > clusterGen(cluster)) {
+        setClusterGen(cluster, target);
+        changed = true;
+      }
+    }
+    if (!changed) break;
+  }
+
+  // ---- Home: each cluster hangs under the parents of one member ----
+  // Children are grouped by their parent set; a group belongs to the cluster of its parents.
+  const homeOf = new Map(); // cluster -> member id placed under their parents
+  for (const cluster of clusters) {
+    const candidates = cluster.members.filter((id) => parents(id).length);
+    if (!candidates.length) continue;
+    candidates.sort((a, b) => {
+      const gapA = clusterGen(cluster) - Math.max(...parents(a).map((id) => gen.get(id)));
+      const gapB = clusterGen(cluster) - Math.max(...parents(b).map((id) => gen.get(id)));
+      return gapA - gapB || order.get(a) - order.get(b);
     });
-    return list;
+    homeOf.set(cluster, candidates[0]);
+  }
+  // Break any cycle of homes (only possible with inconsistent data).
+  for (const cluster of clusters) {
+    const seen = new Set();
+    let current = cluster;
+    while (current && homeOf.has(current)) {
+      if (seen.has(current)) {
+        homeOf.delete(current);
+        break;
+      }
+      seen.add(current);
+      current = clusterOf.get(parents(homeOf.get(current))[0]);
+    }
   }
 
   let bias = null;
-  function sortKey(id) {
-    if (bias && bias.has(id)) return bias.get(id);
-    return order.get(id) || 0;
-  }
+  const sortKey = (id) => (bias && bias.has(id) ? bias.get(id) : order.get(id) || 0);
 
-  function foreignSpouses(id) {
-    const found = [];
-    for (const marriage of marriagesOf.get(id) || []) {
-      const other = marriage.spouses.find((spouseId) => spouseId !== id);
-      if (!other || !visible.has(other)) continue;
-      if (hostOf.get(id) === other || hostOf.get(other) === id) continue;
-      found.push(other);
+  // Child groups of a cluster: one per distinct parent set among its members.
+  function groupsOf(cluster) {
+    const groups = new Map();
+    for (const id of cluster.members) {
+      for (const childId of childrenOf.get(id)) {
+        const key = parentKey(childId);
+        const parentIds = parents(childId);
+        if (clusterOf.get(parentIds[0]) !== cluster) continue;
+        if (!groups.has(key)) groups.set(key, { key, parentIds, childIds: [] });
+        const group = groups.get(key);
+        if (!group.childIds.includes(childId)) group.childIds.push(childId);
+      }
     }
-    return found;
+    for (const group of groups.values()) {
+      group.childIds.sort((a, b) => sortKey(a) - sortKey(b) || order.get(a) - order.get(b));
+      group.homed = group.childIds.filter((id) => homeOf.get(clusterOf.get(id)) === id);
+      group.remote = group.childIds.filter((id) => homeOf.get(clusterOf.get(id)) !== id);
+    }
+    return [...groups.values()];
   }
 
+  const slot = LAYOUT.cardW + LAYOUT.pairGap;
+  function groupMid(cluster, group) {
+    const xs = group.parentIds.map((id) => cluster.row.indexOf(id)).filter((index) => index >= 0);
+    return xs.reduce((sum, index) => sum + index * slot + LAYOUT.cardW / 2, 0) / xs.length;
+  }
+
+  // ---- Measure ----
   const measureCache = new Map();
-  const stack = new Set();
-
-  function measure(anchorId) {
-    if (measureCache.has(anchorId)) return measureCache.get(anchorId);
-    if (stack.has(anchorId)) {
-      return { id: anchorId, w: LAYOUT.cardW, sats: [], groups: [], cardsW: LAYOUT.cardW, groupsW: 0 };
+  function measure(cluster, stack = new Set()) {
+    if (measureCache.has(cluster)) return measureCache.get(cluster);
+    stack.add(cluster);
+    const cardsW = cluster.row.length * LAYOUT.cardW + (cluster.row.length - 1) * LAYOUT.pairGap;
+    const groups = groupsOf(cluster)
+      .map((group) => {
+        const kids = group.homed
+          .map((id) => clusterOf.get(id))
+          .filter((kid) => !stack.has(kid))
+          .map((kid) => measure(kid, stack));
+        const inner = kids.reduce((sum, kid) => sum + kid.w, 0) + LAYOUT.sibGap * Math.max(0, kids.length - 1);
+        return { ...group, kids, w: kids.length ? inner : 0, mid: groupMid(cluster, group) };
+      })
+      .sort((a, b) => a.mid - b.mid);
+    // Place each group centered under its parents, pushing right to avoid overlap, then
+    // pull back left to keep the block centered when it ran over.
+    const laid = groups.filter((group) => group.kids.length);
+    let prevRight = -Infinity;
+    for (const group of laid) {
+      group.x = Math.max(group.mid - group.w / 2, prevRight + LAYOUT.unitGap);
+      prevRight = group.x + group.w;
     }
-    stack.add(anchorId);
-    const sats = satellitesOf(anchorId);
-    const groups = childGroups(anchorId).map((group) => {
-      const kids = group.childIds.map((childId) => measure(childId));
-      const inner = kids.reduce((sum, kid) => sum + kid.w, 0) + LAYOUT.sibGap * Math.max(0, kids.length - 1);
-      return { ...group, kids, w: Math.max(inner, LAYOUT.cardW) };
-    });
-    const cards = 1 + sats.length;
-    const cardsW = cards * LAYOUT.cardW + Math.max(0, cards - 1) * LAYOUT.pairGap;
-    const groupsW = groups.reduce((sum, group) => sum + group.w, 0) + LAYOUT.unitGap * Math.max(0, groups.length - 1);
-    const node = {
-      id: anchorId,
-      w: Math.max(cardsW, groupsW, LAYOUT.cardW),
-      sats,
-      groups,
-      cardsW,
-      groupsW,
-    };
-    measureCache.set(anchorId, node);
-    stack.delete(anchorId);
+    for (let i = laid.length - 1; i >= 0; i -= 1) {
+      const group = laid[i];
+      const nextLeft = i + 1 < laid.length ? laid[i + 1].x - LAYOUT.unitGap : Infinity;
+      const want = group.mid - group.w / 2;
+      group.x = Math.min(Math.max(group.x, want), nextLeft - group.w);
+      if (i > 0) group.x = Math.max(group.x, laid[i - 1].x + laid[i - 1].w + LAYOUT.unitGap);
+    }
+    const minX = Math.min(0, ...laid.map((group) => group.x));
+    const maxX = Math.max(cardsW, ...laid.map((group) => group.x + group.w));
+    const node = { cluster, w: maxX - minX, rowX: -minX, groups, cardsW };
+    stack.delete(cluster);
+    measureCache.set(cluster, node);
     return node;
   }
 
-  const roots = visiblePeople
-    .map((person) => person.id)
-    .filter((id) => !parents(id).length && !hostOf.has(id));
-  roots.sort((a, b) => (order.get(a) || 0) - (order.get(b) || 0));
-
   const cards = [];
   const lines = [];
-  const placed = new Set();
+  const cardAt = new Map();
+  const pendingGroups = [];
 
-  function place(node, left, top) {
-    const rowLeft = left + (node.w - node.cardsW) / 2;
-    const ended = node.sats.filter((item) => item.ended);
-    const current = node.sats.filter((item) => !item.ended);
-    const sequence = [...ended, { personId: node.id, marriage: null, ended: false }, ...current];
-    const row = [];
-    sequence.forEach((item, index) => {
-      const x = rowLeft + index * (LAYOUT.cardW + LAYOUT.pairGap);
-      row.push({ ...item, x, y: top });
-      cards.push({ id: item.personId, x, y: top });
-      placed.add(item.personId);
+  // ---- Place ----
+  function place(node, left) {
+    const { cluster } = node;
+    const top = LAYOUT.pad + clusterGen(cluster) * STEP_Y;
+    const rowLeft = left + node.rowX;
+    cluster.row.forEach((id, index) => {
+      const card = { id, x: rowLeft + index * slot, y: top };
+      cards.push(card);
+      cardAt.set(id, card);
     });
-    for (let index = 0; index < row.length - 1; index += 1) {
-      const leftCard = row[index];
-      const rightCard = row[index + 1];
-      const marriage = leftCard.marriage || rightCard.marriage;
-      const y = top + LAYOUT.cardH;
+    for (let index = 0; index < cluster.row.length - 1; index += 1) {
+      const marriage = marriageBetween(cluster.row[index], cluster.row[index + 1]);
+      if (!marriage) continue;
       lines.push({
-        x1: leftCard.x + LAYOUT.cardW,
-        y1: y,
-        x2: rightCard.x,
-        y2: y,
+        x1: rowLeft + index * slot + LAYOUT.cardW,
+        y1: top + LAYOUT.cardH,
+        x2: rowLeft + (index + 1) * slot,
+        y2: top + LAYOUT.cardH,
         kind: "union",
-        dashed: marriage ? isEndedStatus(marriage.status) : false,
+        dashed: isEndedStatus(marriage.status),
       });
     }
-
-    if (!node.groups.length) return;
-    const groupsLeft = left + (node.w - node.groupsW) / 2;
-    let cursor = groupsLeft;
-    const usedStems = [];
-    const childTop = top + LAYOUT.cardH + LAYOUT.genGap;
-    for (const group of node.groups) {
-      let kidX = cursor;
-      const centers = [];
+    node.groups.forEach((group, groupIndex) => {
+      let kidX = left + node.rowX + (group.x ?? 0);
       for (const kid of group.kids) {
-        place(kid, kidX, childTop);
-        const anchorCard = cards.find((card) => card.id === kid.id);
-        centers.push(anchorCard ? anchorCard.x + LAYOUT.cardW / 2 : kidX + LAYOUT.cardW / 2);
+        place(kid, kidX);
         kidX += kid.w + LAYOUT.sibGap;
       }
-      const other = row.find((item) => item.personId === group.otherId);
-      const anchor = row.find((item) => item.personId === node.id);
-      const parentCards = [anchor, other].filter(Boolean);
-      let midX = parentCards.reduce((sum, item) => sum + item.x + LAYOUT.cardW / 2, 0) / parentCards.length;
-      // Two groups can hang from the same card (a child with one listed parent and a child whose
-      // other parent is drawn elsewhere). Nudge later stems sideways so they do not overlap.
-      const shared = usedStems.filter((x) => Math.abs(x - midX) < 1).length;
-      usedStems.push(midX);
-      midX += shared * 24;
-      const groupIndex = node.groups.indexOf(group);
-      const busY = top + LAYOUT.cardH + 48 + groupIndex * 16;
-      lines.push({ x1: midX, y1: top + LAYOUT.cardH, x2: midX, y2: busY, kind: "stem", dashed: false });
-      if (centers.length) {
+      pendingGroups.push({ cluster, group, groupIndex, top, midX: rowLeft + group.mid });
+    });
+  }
+
+  // Find a height (moving up) whose horizontal span is not already used by another line.
+  function freeY(y, x1, x2) {
+    for (let tries = 0; tries < 40; tries += 1) {
+      const clash = lines.some((line) => line.y1 === line.y2 && Math.abs(line.y1 - y) < 3 &&
+        Math.min(x2, Math.max(line.x1, line.x2)) - Math.max(x1, Math.min(line.x1, line.x2)) > -2);
+      if (!clash) return y;
+      y -= 5;
+    }
+    return y;
+  }
+  // Find an x (moving right) whose vertical span is not already used by another line.
+  function freeX(x, y1, y2) {
+    for (let tries = 0; tries < 40; tries += 1) {
+      const clash = lines.some((line) => line.x1 === line.x2 && Math.abs(line.x1 - x) < 3 &&
+        Math.min(y2, Math.max(line.y1, line.y2)) - Math.max(y1, Math.min(line.y1, line.y2)) > -2);
+      if (!clash) return x;
+      x += 5;
+    }
+    return x;
+  }
+
+  // Lines for each child group, drawn once every card is placed.
+  function drawGroups() {
+    const usedStems = new Map();
+    const laneCount = new Map();
+    const remoteJobs = [];
+    for (const { group, groupIndex, top, midX: baseMid } of pendingGroups) {
+      const stemKey = `${top}:${Math.round(baseMid)}`;
+      const shared = usedStems.get(stemKey) || 0;
+      usedStems.set(stemKey, shared + 1);
+      const midX = baseMid + shared * 24;
+      const bottom = top + LAYOUT.cardH;
+      const busY = bottom + 48 + groupIndex * 16;
+      const local = group.homed.map((id) => cardAt.get(id)).filter(Boolean);
+      const remote = group.remote.map((id) => cardAt.get(id)).filter(Boolean);
+      if (local.length) {
+        const centers = local.map((card) => card.x + LAYOUT.cardW / 2);
+        const childTop = Math.min(...local.map((card) => card.y));
+        lines.push({ x1: midX, y1: bottom, x2: midX, y2: busY, kind: "stem", dashed: false });
         const busLeft = Math.min(midX, ...centers);
         const busRight = Math.max(midX, ...centers);
-        if (busRight !== busLeft) {
-          lines.push({ x1: busLeft, y1: busY, x2: busRight, y2: busY, kind: "bus", dashed: false });
-        }
-        centers.forEach((center) => {
-          lines.push({ x1: center, y1: busY, x2: center, y2: childTop, kind: "stem", dashed: false });
+        if (busRight - busLeft > 0.5) lines.push({ x1: busLeft, y1: busY, x2: busRight, y2: busY, kind: "bus", dashed: false });
+        local.forEach((card, index) => {
+          const center = centers[index];
+          if (card.y > childTop + 1) {
+            lines.push({ x1: center, y1: busY, x2: center, y2: card.y, kind: "stem", dashed: false });
+          } else {
+            lines.push({ x1: center, y1: busY, x2: center, y2: childTop, kind: "stem", dashed: false });
+          }
         });
       }
-      cursor += group.w + LAYOUT.unitGap;
+      // Children placed beside a partner elsewhere: route a line from these parents to them.
+      for (const card of remote) remoteJobs.push({ card, midX, bottom });
+    }
+    for (const { card, midX, bottom } of remoteJobs) {
+      const rowKey = Math.round(card.y);
+      const lane = laneCount.get(rowKey) || 0;
+      laneCount.set(rowKey, lane + 1);
+      const x0 = freeX(midX + 30 + (lane % 4) * 8, bottom, card.y);
+      const cx = freeX(card.x + LAYOUT.cardW / 2 + 20 + (lane % 3) * 6, card.y - 90, card.y);
+      const laneY = freeY(card.y - 12, Math.min(x0, cx), Math.max(x0, cx));
+      const startY = bottom;
+      lines.push({ x1: x0, y1: startY, x2: x0, y2: laneY, kind: "stem", dashed: false, remote: true });
+      if (Math.abs(cx - x0) > 0.5) lines.push({ x1: x0, y1: laneY, x2: cx, y2: laneY, kind: "bus", dashed: false, remote: true });
+      lines.push({ x1: cx, y1: laneY, x2: cx, y2: card.y, kind: "stem", dashed: false, remote: true });
     }
   }
 
-  function subtreeMembers(anchorId, seen = new Set(), members = []) {
-    if (seen.has(anchorId)) return members;
-    seen.add(anchorId);
-    members.push(anchorId);
-    for (const satellite of satellitesOf(anchorId)) {
-      if (!seen.has(satellite.personId)) {
-        seen.add(satellite.personId);
-        members.push(satellite.personId);
-      }
+  // Partners that could not sit side by side (someone with three or more partners).
+  function addExternalLinks() {
+    const lanes = new Map();
+    for (const marriage of marriages) {
+      const [a, b] = marriage.spouses;
+      const cardA = cardAt.get(a);
+      const cardB = cardAt.get(b);
+      if (!cardA || !cardB) continue;
+      const sameRow = Math.abs(cardA.y - cardB.y) < 2;
+      if (sameRow && Math.abs(Math.abs(cardA.x - cardB.x) - slot) < 1) continue;
+      const dashed = isEndedStatus(marriage.status);
+      const row = Math.round(Math.min(cardA.y, cardB.y));
+      const lane = lanes.get(row) || 0;
+      lanes.set(row, lane + 1);
+      const laneY = row + LAYOUT.cardH + 14 + lane * 12;
+      const shift = lane * 8;
+      const x1 = cardA.x + (cardA.x < cardB.x ? LAYOUT.cardW - 12 - shift : 12 + shift);
+      const x2 = cardB.x + (cardB.x < cardA.x ? LAYOUT.cardW - 12 - shift : 12 + shift);
+      lines.push({ x1, y1: cardA.y + LAYOUT.cardH, x2: x1, y2: laneY, kind: "external", dashed });
+      lines.push({ x1, y1: laneY, x2, y2: laneY, kind: "external", dashed });
+      lines.push({ x1: x2, y1: laneY, x2, y2: cardB.y + LAYOUT.cardH, kind: "external", dashed });
     }
-    for (const group of childGroups(anchorId)) {
-      for (const childId of group.childIds) subtreeMembers(childId, seen, members);
-    }
-    return members;
   }
 
-  function foreignPull(id, pos) {
-    const xs = foreignSpouses(id).map((spouseId) => pos.get(spouseId)).filter((value) => value != null);
-    if (!xs.length) return null;
-    const spouse = xs.reduce((sum, value) => sum + value, 0) / xs.length;
-    const own = pos.get(id);
-    return own == null ? spouse : (own + spouse) / 2;
-  }
+  const roots = clusters.filter((cluster) => !homeOf.has(cluster));
 
-  function layoutRoots(rootIds) {
+  function layoutRoots(rootList) {
     cards.length = 0;
     lines.length = 0;
-    placed.clear();
+    cardAt.clear();
+    pendingGroups.length = 0;
     measureCache.clear();
     let cursor = LAYOUT.pad;
+    for (const cluster of rootList) {
+      const node = measure(cluster);
+      place(node, cursor);
+      cursor += node.w + LAYOUT.unitGap * 2;
+    }
+    // Anything unreachable (cyclic data) goes at the far right.
+    for (const person of visiblePeople) {
+      if (cardAt.has(person.id)) continue;
+      const card = { id: person.id, x: cursor, y: LAYOUT.pad + gen.get(person.id) * STEP_Y };
+      cards.push(card);
+      cardAt.set(person.id, card);
+      cursor += LAYOUT.cardW + LAYOUT.unitGap;
+    }
+    drawGroups();
+    addExternalLinks();
     let width = LAYOUT.pad * 2;
     let height = LAYOUT.pad * 2 + LAYOUT.cardH;
-    for (const id of rootIds) {
-      const node = measure(id);
-      place(node, cursor, LAYOUT.pad);
-      cursor += node.w + LAYOUT.unitGap * 2;
-      width = Math.max(width, cursor);
-    }
     for (const card of cards) {
-      height = Math.max(height, card.y + LAYOUT.cardH + LAYOUT.pad);
       width = Math.max(width, card.x + LAYOUT.cardW + LAYOUT.pad);
+      height = Math.max(height, card.y + LAYOUT.cardH + LAYOUT.pad);
     }
-    addExternalLinks();
     for (const line of lines) {
-      width = Math.max(width, line.x1, line.x2, LAYOUT.pad);
-      height = Math.max(height, line.y1, line.y2, LAYOUT.pad);
+      width = Math.max(width, line.x1 + LAYOUT.pad, line.x2 + LAYOUT.pad);
+      height = Math.max(height, line.y1 + LAYOUT.pad, line.y2 + LAYOUT.pad);
     }
     return {
       width: Math.max(width, 320),
       height: Math.max(height, 240),
       cards: cards.map((card) => ({ ...card })),
-      lines: lines.map((line) => ({ ...line })),
+      lines: lines.map(({ remote, ...line }) => ({ ...line })),
     };
   }
 
-  function addExternalLinks() {
-    const pending = [];
-    for (const marriage of marriages) {
-      const [a, b] = marriage.spouses;
-      const cardA = cards.find((card) => card.id === a);
-      const cardB = cards.find((card) => card.id === b);
-      if (!cardA || !cardB) continue;
-      const sameRow = Math.abs(cardA.y - cardB.y) < 2;
-      const left = cardA.x <= cardB.x ? cardA : cardB;
-      const right = left === cardA ? cardB : cardA;
-      const gap = right.x - (left.x + LAYOUT.cardW);
-      const blocked = cards.some((card) => Math.abs(card.y - left.y) < 2 && card.x > left.x + 1 && card.x < right.x - 1);
-      const beside = sameRow && !blocked && gap >= -1 && gap <= LAYOUT.pairGap + 2;
-      if (beside) continue;
-      const near = sameRow && !blocked && gap > 0 && gap < 56;
-      const dashed = isEndedStatus(marriage.status);
-      if (near) {
-        lines.push({
-          x1: left.x + LAYOUT.cardW,
-          y1: left.y + LAYOUT.cardH,
-          x2: right.x,
-          y2: left.y + LAYOUT.cardH,
-          kind: "external",
-          dashed,
-        });
-        continue;
+  // Members of a root's whole subtree, for ordering roots near the relatives they connect to.
+  function subtreeMembers(cluster, seen = new Set(), out = []) {
+    if (seen.has(cluster)) return out;
+    seen.add(cluster);
+    out.push(...cluster.members);
+    for (const group of groupsOf(cluster)) {
+      for (const id of group.homed) subtreeMembers(clusterOf.get(id), seen, out);
+    }
+    return out;
+  }
+  // People linked across the tree: a member placed away from their parents, and those parents.
+  const remotePartners = new Map(visiblePeople.map((person) => [person.id, []]));
+  for (const cluster of clusters) {
+    for (const id of cluster.members) {
+      if (homeOf.get(cluster) === id || !parents(id).length) continue;
+      for (const parentId of parents(id)) {
+        remotePartners.get(id).push(parentId);
+        remotePartners.get(parentId).push(id);
       }
-      pending.push({ cardA, cardB, dashed });
-    }
-    const lanes = new Map();
-    for (const item of pending) {
-      const row = Math.round(Math.min(item.cardA.y, item.cardB.y));
-      const lane = lanes.get(row) || 0;
-      lanes.set(row, lane + 1);
-      const laneY = row + LAYOUT.cardH + 14 + lane * 12;
-      const shift = lane * 8;
-      const x1 = item.cardA.x + (item.cardA.x < item.cardB.x ? LAYOUT.cardW - 12 - shift : 12 + shift);
-      const x2 = item.cardB.x + (item.cardB.x < item.cardA.x ? LAYOUT.cardW - 12 - shift : 12 + shift);
-      lines.push({ x1, y1: item.cardA.y + LAYOUT.cardH, x2: x1, y2: laneY, kind: "external", dashed: item.dashed });
-      lines.push({ x1, y1: laneY, x2, y2: laneY, kind: "external", dashed: item.dashed });
-      lines.push({ x1: x2, y1: laneY, x2, y2: item.cardB.y + LAYOUT.cardH, kind: "external", dashed: item.dashed });
     }
   }
-
-  function finishLooseCards(layout) {
-    const seen = new Set(layout.cards.map((card) => card.id));
-    let extraX = layout.width;
-    for (const id of visible) {
-      if (seen.has(id)) continue;
-      layout.cards.push({ id, x: extraX, y: LAYOUT.pad });
-      extraX += LAYOUT.cardW + LAYOUT.unitGap;
-      layout.width = extraX + LAYOUT.pad;
-    }
-    return layout;
+  function pullOf(id, pos) {
+    const xs = remotePartners.get(id).map((other) => pos.get(other)).filter((value) => value != null);
+    if (!xs.length) return null;
+    return (pos.get(id) + xs.reduce((sum, value) => sum + value, 0) / xs.length) / 2;
   }
 
-  let rootList = roots.slice();
+  let rootList = roots.slice().sort((a, b) => order.get(a.members[0]) - order.get(b.members[0]));
   let best = null;
   for (let pass = 0; pass < 6; pass += 1) {
-    const layout = finishLooseCards(layoutRoots(rootList));
+    const layout = layoutRoots(rootList);
     const stats = analyzeLayout(layout, LAYOUT.cardW, LAYOUT.cardH);
-    const score = stats.collinearOverlaps * 1000 + stats.crossings;
+    const score = stats.cardOverlaps * 100000 + stats.collinearOverlaps * 1000 + stats.crossings + layout.width / 100000;
     if (!best || score < best.score) best = { layout, score };
     const pos = new Map(layout.cards.map((card) => [card.id, card.x + LAYOUT.cardW / 2]));
     bias = new Map();
     for (const id of visible) {
-      const pull = foreignPull(id, pos);
-      bias.set(id, pull == null ? (pos.get(id) ?? sortKey(id)) : pull);
+      const pull = pullOf(id, pos);
+      bias.set(id, pull == null ? pos.get(id) : pull);
+    }
+    // A child's sort position follows the pull of its whole subtree.
+    for (const cluster of clusters) {
+      const members = subtreeMembers(cluster);
+      const pulls = members.map((id) => pullOf(id, pos)).filter((value) => value != null);
+      if (!pulls.length) continue;
+      const value = pulls.reduce((sum, item) => sum + item, 0) / pulls.length;
+      const home = homeOf.get(cluster);
+      if (home) bias.set(home, value);
     }
     rootList = rootList.slice().sort((a, b) => {
-      const membersA = subtreeMembers(a);
-      const membersB = subtreeMembers(b);
-      const pullOf = (members) => {
-        const pulls = members.map((id) => foreignPull(id, pos)).filter((value) => value != null);
+      const pull = (cluster) => {
+        const members = subtreeMembers(cluster);
+        const pulls = members.map((id) => pullOf(id, pos)).filter((value) => value != null);
         if (pulls.length) return pulls.reduce((sum, value) => sum + value, 0) / pulls.length;
         return pos.get(members[0]) ?? 0;
       };
-      return pullOf(membersA) - pullOf(membersB) || (order.get(a) - order.get(b));
+      return pull(a) - pull(b) || order.get(a.members[0]) - order.get(b.members[0]);
     });
   }
 

@@ -52,3 +52,28 @@ test("can reveal an unconfirmed person", () => {
   assert.equal(hidden.cards.some((card) => card.id === "p-unconfirmed"), false);
   assert.equal(shown.cards.some((card) => card.id === "p-unconfirmed"), true);
 });
+
+test("partners sit directly beside each other and children sit below their parents", () => {
+  const family = JSON.parse(fs.readFileSync(new URL("../data/family.json", import.meta.url), "utf8"));
+  for (const doc of [sample, family]) {
+    const layout = layoutTree(doc, { includeUnconfirmed: true });
+    const byId = Object.fromEntries(layout.cards.map((card) => [card.id, card]));
+    const partnerCount = new Map();
+    for (const marriage of doc.marriages) {
+      for (const id of marriage.spouses) partnerCount.set(id, (partnerCount.get(id) || 0) + 1);
+    }
+    for (const marriage of doc.marriages) {
+      const [a, b] = marriage.spouses.map((id) => byId[id]);
+      if (!a || !b) continue;
+      if (marriage.spouses.some((id) => partnerCount.get(id) > 2)) continue;
+      assert.equal(a.y, b.y, `${marriage.id} partners share a row`);
+      assert.ok(Math.abs(Math.abs(a.x - b.x) - (LAYOUT.cardW + LAYOUT.pairGap)) < 1, `${marriage.id} partners are adjacent`);
+    }
+    for (const link of doc.childLinks) {
+      const child = byId[link.childId];
+      for (const parentId of link.parentIds) {
+        if (child && byId[parentId]) assert.ok(byId[parentId].y < child.y, `${link.childId} is below ${parentId}`);
+      }
+    }
+  }
+});

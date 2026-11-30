@@ -202,22 +202,46 @@ function fit() {
   const vw = viewport.clientWidth || 800;
   const vh = viewport.clientHeight || 600;
   const scale = Math.min((vw - 64) / state.layout.width, (vh - 64) / state.layout.height, 1.2);
-  state.view.scale = Math.max(scale, 0.12);
+  state.view.scale = Math.max(scale, 0.03);
   state.view.tx = (vw - state.layout.width * state.view.scale) / 2;
   state.view.ty = Math.max(24, (vh - state.layout.height * state.view.scale) / 2);
   applyView();
 }
 
-function centerOn(id) {
+function centerOn(id, { zoom = false, animate = false } = {}) {
   const card = state.layout.cards.find((item) => item.id === id);
   if (!card) return;
-  state.view.tx = viewport.clientWidth / 2 - (card.x + LAYOUT.cardW / 2) * state.view.scale;
-  state.view.ty = viewport.clientHeight / 2 - (card.y + LAYOUT.cardH / 2) * state.view.scale;
+  if (zoom && state.view.scale < 0.85) state.view.scale = 0.95;
+  // Center in the part of the canvas the side panel (or bottom sheet) does not cover.
+  const rect = viewport.getBoundingClientRect();
+  let width = viewport.clientWidth;
+  let height = viewport.clientHeight;
+  if (!panel.hidden) {
+    const box = panel.getBoundingClientRect();
+    if (box.left > rect.left + width / 3) width = Math.max(240, box.left - rect.left - 16);
+    else if (box.top > rect.top + height / 3) height = Math.max(200, box.top - rect.top - 16);
+  }
+  state.view.tx = width / 2 - (card.x + LAYOUT.cardW / 2) * state.view.scale;
+  state.view.ty = height / 2 - (card.y + LAYOUT.cardH / 2) * state.view.scale;
+  if (animate) {
+    world.classList.add("gliding");
+    clearTimeout(centerOn.timer);
+    centerOn.timer = setTimeout(() => world.classList.remove("gliding"), 450);
+  }
   applyView();
 }
 
+function flashCard(id) {
+  const card = document.querySelector(`.card[data-id="${CSS.escape(id)}"]`);
+  if (!card) return;
+  card.classList.remove("found");
+  void card.offsetWidth;
+  card.classList.add("found");
+  setTimeout(() => card.classList.remove("found"), 1800);
+}
+
 function zoomAt(nextScale, clientX, clientY) {
-  const scale = Math.min(2.4, Math.max(0.12, nextScale));
+  const scale = Math.min(2.4, Math.max(0.03, nextScale));
   const rect = viewport.getBoundingClientRect();
   const mx = clientX - rect.left;
   const my = clientY - rect.top;
@@ -228,7 +252,7 @@ function zoomAt(nextScale, clientX, clientY) {
   applyView();
 }
 
-function selectPerson(id, { pan = true } = {}) {
+function selectPerson(id, { pan = true, fromSearch = false } = {}) {
   const person = personById(id);
   if (!person) return;
   if (person.confirmed === false && !state.showUnconfirmed) {
@@ -241,8 +265,13 @@ function selectPerson(id, { pan = true } = {}) {
   document.querySelectorAll(".card").forEach((card) => {
     card.classList.toggle("selected", card.dataset.id === id);
   });
-  if (pan) centerOn(id);
   renderPanel();
+  if (pan) centerOn(id, { zoom: fromSearch, animate: fromSearch });
+  if (fromSearch) {
+    flashCard(id);
+    searchInput.value = "";
+    searchInput.blur();
+  }
   closeSearch();
 }
 
@@ -657,11 +686,22 @@ function exportJson() {
   URL.revokeObjectURL(link.href);
 }
 
+function nameText(person) {
+  return [person.firstName, person.lastName, person.displayName, person.birthSurname].join(" ").toLowerCase();
+}
+
 function matchesQuery(person, query) {
-  const haystack = [person.firstName, person.lastName, person.displayName, person.birthSurname, person.notes]
-    .join(" ")
-    .toLowerCase();
-  return query.toLowerCase().split(/\s+/).filter(Boolean).every((part) => haystack.includes(part));
+  const words = nameText(person).split(/[\s"().,-]+/).filter(Boolean);
+  return query.toLowerCase().split(/\s+/).filter(Boolean).every((part) => words.some((word) => word.startsWith(part)));
+}
+
+function searchRank(person, query) {
+  const q = query.toLowerCase();
+  const full = `${person.firstName} ${person.lastName}`.toLowerCase();
+  if (full === q) return 0;
+  if (full.startsWith(q)) return 1;
+  if (String(person.firstName).toLowerCase().startsWith(q.split(/\s+/)[0])) return 2;
+  return 3;
 }
 
 function renderSearch() {
@@ -670,13 +710,16 @@ function renderSearch() {
     closeSearch();
     return;
   }
-  const found = state.doc.people.filter((person) => matchesQuery(person, query)).slice(0, 12);
+  const found = state.doc.people
+    .filter((person) => matchesQuery(person, query))
+    .sort((a, b) => searchRank(a, query) - searchRank(b, query) || personLabel(a).localeCompare(personLabel(b)))
+    .slice(0, 12);
   searchIndex = 0;
   searchResults.hidden = false;
   searchResults.replaceChildren(...(found.length ? found.map((person, index) => el("button", {
     type: "button",
     "aria-selected": index === 0 ? "true" : "false",
-    onclick: () => selectPerson(person.id),
+    onclick: () => selectPerson(person.id, { fromSearch: true }),
   }, [
     document.createTextNode(personLabel(person)),
     el("small", { text: [lifespan(person), person.confirmed === false ? "Unconfirmed" : ""].filter(Boolean).join(" · ") }),
