@@ -152,7 +152,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Pat McSherry's obituary lists Maddie as a grandchild; no source here names her mother.",
+      "notes": "",
       "links": [
         {
           "type": "source",
@@ -171,7 +171,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Pat McSherry's obituary lists Jack as a grandchild; no source here names his mother.",
+      "notes": "",
       "links": [
         {
           "type": "source",
@@ -209,7 +209,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
+      "notes": "Worked at Microsoft. Divorced from Kevin McSherry.",
       "links": []
     },
     {
@@ -2980,7 +2980,7 @@ export const family = {
       ],
       "startDate": "",
       "endDate": "",
-      "status": "ex-partner"
+      "status": "divorced"
     },
     {
       "id": "fe-F7",
@@ -3523,22 +3523,26 @@ export const family = {
     {
       "childId": "fe-SJFUZ",
       "parentIds": [
+        "fe-IOZMY",
         "fe-XMO7X"
       ],
       "parentRoles": [
+        "mother",
         "father"
       ],
-      "marriageId": ""
+      "marriageId": "fe-F6"
     },
     {
       "childId": "fe-ZXRTU",
       "parentIds": [
+        "fe-IOZMY",
         "fe-XMO7X"
       ],
       "parentRoles": [
+        "mother",
         "father"
       ],
-      "marriageId": ""
+      "marriageId": "fe-F6"
     },
     {
       "childId": "fe-YF0TC",
