@@ -141,21 +141,32 @@ function renderTree(refit) {
     if (!person) continue;
     const button = el("button", {
       type: "button",
-      class: `card${person.deathDate ? " deceased" : ""}${person.confirmed === false ? " unconfirmed" : ""}${person.id === state.selectedId ? " selected" : ""}`,
+      class: `card${person.id === state.selectedId ? " selected" : ""}`,
       style: `left:${card.x}px;top:${card.y}px`,
-      title: personLabel(person),
+      title: [person.firstName, person.lastName].filter(Boolean).join(" ") || "Unnamed",
     });
     button.style.width = `${LAYOUT.cardW}px`;
     button.style.height = `${LAYOUT.cardH}px`;
     button.dataset.id = person.id;
     button.append(
       el("span", { class: "given", text: person.firstName || "Unnamed" }),
-      person.lastName ? el("span", { class: "surname", text: person.lastName }) : null,
-      person.birthSurname ? el("span", { class: "born", text: person.birthSurname }) : null,
-      lifespan(person) ? el("span", { class: "years", text: lifespan(person) }) : null,
+      el("span", { class: "surname", text: person.lastName || "" }),
     );
-    button.addEventListener("pointerdown", (event) => event.stopPropagation());
-    button.addEventListener("click", () => selectPerson(person.id));
+    let pointerStart = null;
+    button.addEventListener("pointerdown", (event) => {
+      event.stopPropagation();
+      pointerStart = { x: event.clientX, y: event.clientY, id: event.pointerId };
+    });
+    button.addEventListener("pointermove", (event) => event.stopPropagation());
+    button.addEventListener("pointerup", (event) => {
+      event.stopPropagation();
+      if (!pointerStart || pointerStart.id !== event.pointerId) return;
+      const dx = event.clientX - pointerStart.x;
+      const dy = event.clientY - pointerStart.y;
+      pointerStart = null;
+      if (dx * dx + dy * dy <= 64) selectPerson(person.id);
+    });
+    button.addEventListener("click", (event) => event.preventDefault());
     world.append(button);
   }
   if (!state.layout.cards.length) {
@@ -259,41 +270,48 @@ function renderPanel() {
   const marriageBlocks = marriagesOf(state.doc, person.id).map((marriage) => {
     const spouse = personById(marriage.spouses.find((id) => id !== person.id));
     const dates = [marriage.startDate, marriage.endDate].filter(Boolean).map(formatDate).join(" – ");
-    const kids = state.doc.childLinks.filter((child) => child.marriageId === marriage.id);
     return el("div", {}, [
       el("button", { type: "button", class: "person-link", onclick: () => selectPerson(spouse?.id) }, [
         document.createTextNode(personLabel(spouse)),
         el("span", { class: "tag", text: statusLabel(marriage.status) }),
       ]),
       dates ? el("p", { class: "quiet", text: dates }) : null,
-      ...kids.map((child) => el("button", {
-        type: "button",
-        class: "person-link",
-        onclick: () => selectPerson(child.childId),
-      }, [document.createTextNode(personLabel(personById(child.childId))), el("small", { text: " child" })])),
     ]);
   });
-  const otherKids = childrenOf(state.doc, person.id).filter((child) => !child.marriageId || !marriagesOf(state.doc, person.id).some((marriage) => marriage.id === child.marriageId));
-  const dates = [
-    person.birthDate ? `Born ${formatDate(person.birthDate)}` : "",
-    person.deathDate ? `Died ${formatDate(person.deathDate)}` : "",
-  ].filter(Boolean).join(" · ");
+  const fullName = personLabel(person);
+  const born = person.birthDate ? `Born ${formatDate(person.birthDate)}` : "";
+  const died = person.deathDate ? `Died ${formatDate(person.deathDate)}` : "";
+  const { places, notes } = splitDetails(person.notes);
+  const childButtons = childrenOf(state.doc, person.id).map((child) => el("button", {
+    type: "button",
+    class: "person-link",
+    onclick: () => selectPerson(child.childId),
+    text: personLabel(personById(child.childId)),
+  }));
   panel.replaceChildren(
     el("div", { class: "panel-head" }, [
       el("div", {}, [
-        el("h2", { id: "panel-name", text: personLabel(person) }),
+        el("h2", { id: "panel-name", text: fullName }),
         person.confirmed === false ? el("span", { class: "tag", text: "Unconfirmed" }) : null,
       ]),
       el("button", { type: "button", class: "icon", "aria-label": "Close", onclick: closePanel, text: "×" }),
     ]),
     el("div", { class: "panel-body" }, [
-      el("p", { class: "meta", text: [dates, person.sex !== "unknown" ? person.sex : "", person.birthSurname ? `Birth surname ${person.birthSurname}` : ""].filter(Boolean).join(" · ") || "No dates recorded" }),
-      person.notes ? el("p", { text: person.notes }) : null,
+      person.birthSurname ? el("p", { class: "meta", text: `Maiden name: ${person.birthSurname}` }) : null,
+      born || died ? el("p", { class: "meta", text: [born, died].filter(Boolean).join(" · ") }) : null,
+      places.length ? el("section", { class: "section" }, [
+        el("h3", { text: "Places" }),
+        ...places.map((place) => el("p", { text: place })),
+      ]) : null,
+      notes ? el("section", { class: "section" }, [
+        el("h3", { text: "Notes" }),
+        el("p", { text: notes }),
+      ]) : null,
       el("section", { class: "section" }, [el("h3", { text: "Parents" }), ...(parentButtons.length ? parentButtons : [el("p", { class: "quiet", text: "No parents recorded." })])]),
       el("section", { class: "section" }, [el("h3", { text: "Partnerships" }), ...(marriageBlocks.length ? marriageBlocks : [el("p", { class: "quiet", text: "No partnerships recorded." })])]),
-      otherKids.length ? el("section", { class: "section" }, [
-        el("h3", { text: "Other children" }),
-        ...otherKids.map((child) => el("button", { type: "button", class: "person-link", onclick: () => selectPerson(child.childId), text: personLabel(personById(child.childId)) })),
+      childButtons.length ? el("section", { class: "section" }, [
+        el("h3", { text: "Children" }),
+        ...childButtons,
       ]) : null,
       person.links.length ? el("section", { class: "section" }, [
         el("h3", { text: "Record links" }),
@@ -310,6 +328,24 @@ function renderPanel() {
       ]),
     ]),
   );
+}
+
+function splitDetails(notes) {
+  const text = String(notes || "").trim();
+  if (!text) return { places: [], notes: "" };
+  const places = [];
+  let rest = text;
+  const bornIn = text.match(/born in ([^.]+)\.?/i);
+  if (bornIn) {
+    places.push(bornIn[1].trim());
+    rest = rest.replace(bornIn[0], "").trim();
+  }
+  const ofPlace = text.match(/\bof ([A-Z][^.]*)\.?/);
+  if (ofPlace) {
+    places.push(ofPlace[1].trim());
+    rest = rest.replace(ofPlace[0], "").replace(/^,\s*/, "").trim();
+  }
+  return { places, notes: rest.replace(/\s{2,}/g, " ").replace(/\s+\./g, ".").trim() };
 }
 
 function closePanel() {

@@ -8,8 +8,8 @@ import { isEndedStatus } from "./model.js";
 import { analyzeLayout } from "./geometry.js";
 
 export const LAYOUT = {
-  cardW: 184,
-  cardH: 96,
+  cardW: 168,
+  cardH: 64,
   pairGap: 14,
   sibGap: 22,
   unitGap: 40,
