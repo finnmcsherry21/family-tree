@@ -1,0 +1,365 @@
+{
+  "version": 1,
+  "title": "Sample family",
+  "focusId": "p-parent",
+  "people": [
+    {
+      "id": "p-elder",
+      "firstName": "Sample",
+      "lastName": "Elder",
+      "displayName": "Sample Elder Person",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1920-03-12",
+      "deathDate": "2001-11-02",
+      "confirmed": true,
+      "notes": "Fictional sample person. Not a real individual.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary",
+          "url": "https://example.com/sample-elder/obituary"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave",
+          "url": "https://example.com/sample-elder/grave"
+        }
+      ]
+    },
+    {
+      "id": "p-ada",
+      "firstName": "Sample",
+      "lastName": "Ada",
+      "displayName": "Sample Ada Person",
+      "birthSurname": "Placeholder",
+      "sex": "female",
+      "birthDate": "1922-07-01",
+      "deathDate": "2010-04-18",
+      "confirmed": true,
+      "notes": "Fictional sample person. Not a real individual.",
+      "links": [
+        {
+          "type": "other",
+          "label": "Example album",
+          "url": "https://example.com/sample-ada/album"
+        }
+      ]
+    },
+    {
+      "id": "p-parent",
+      "firstName": "Sample",
+      "lastName": "Parent",
+      "displayName": "Sample Parent Person",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1948-05-20",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-sibling",
+      "firstName": "Sample",
+      "lastName": "Sibling",
+      "displayName": "Sample Sibling Person",
+      "birthSurname": "",
+      "sex": "female",
+      "birthDate": "1952-09-09",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-former",
+      "firstName": "Example",
+      "lastName": "Former",
+      "displayName": "Example Former",
+      "birthSurname": "",
+      "sex": "female",
+      "birthDate": "1949-01-08",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Fictional former partner.",
+      "links": []
+    },
+    {
+      "id": "p-spouse",
+      "firstName": "Example",
+      "lastName": "Spouse",
+      "displayName": "Example Spouse",
+      "birthSurname": "",
+      "sex": "female",
+      "birthDate": "1950-12-02",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": [
+        {
+          "type": "linkedin",
+          "label": "LinkedIn",
+          "url": "https://example.com/example-spouse/linkedin"
+        },
+        {
+          "type": "instagram",
+          "label": "Instagram",
+          "url": "https://example.com/example-spouse/instagram"
+        },
+        {
+          "type": "x",
+          "label": "X",
+          "url": "https://example.com/example-spouse/x"
+        },
+        {
+          "type": "facebook",
+          "label": "Facebook",
+          "url": "https://example.com/example-spouse/facebook"
+        }
+      ]
+    },
+    {
+      "id": "p-half",
+      "firstName": "Sample",
+      "lastName": "Half",
+      "displayName": "Sample Half Person",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1972-02-14",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-child",
+      "firstName": "Sample",
+      "lastName": "Child",
+      "displayName": "Sample Child Person",
+      "birthSurname": "",
+      "sex": "female",
+      "birthDate": "1984-08-30",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-junior",
+      "firstName": "Sample",
+      "lastName": "Junior",
+      "displayName": "Sample Junior Person",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1988-06-06",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-partner",
+      "firstName": "Example",
+      "lastName": "Partner",
+      "displayName": "Example Partner",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1953-03-03",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-cousin",
+      "firstName": "Sample",
+      "lastName": "Cousin",
+      "displayName": "Sample Cousin Person",
+      "birthSurname": "",
+      "sex": "female",
+      "birthDate": "1978-10-10",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-inlaw",
+      "firstName": "Example",
+      "lastName": "Inlaw",
+      "displayName": "Example Inlaw",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1985-04-04",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-grand",
+      "firstName": "Sample",
+      "lastName": "Grand",
+      "displayName": "Sample Grand Person",
+      "birthSurname": "",
+      "sex": "female",
+      "birthDate": "2012-09-01",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": []
+    },
+    {
+      "id": "p-unconfirmed",
+      "firstName": "Unconfirmed",
+      "lastName": "Example",
+      "displayName": "Unconfirmed Example",
+      "birthSurname": "",
+      "sex": "unknown",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": false,
+      "notes": "Fictional unlinked record. Hidden until Show unconfirmed is turned on.",
+      "links": []
+    }
+  ],
+  "marriages": [
+    {
+      "id": "m-founders",
+      "spouses": [
+        "p-ada",
+        "p-elder"
+      ],
+      "startDate": "1946-06-01",
+      "endDate": "2001-11-02",
+      "status": "widowed"
+    },
+    {
+      "id": "m-former",
+      "spouses": [
+        "p-parent",
+        "p-former"
+      ],
+      "startDate": "1970-05-01",
+      "endDate": "1980-09-01",
+      "status": "divorced"
+    },
+    {
+      "id": "m-current",
+      "spouses": [
+        "p-parent",
+        "p-spouse"
+      ],
+      "startDate": "1982-06-12",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-sibling",
+      "spouses": [
+        "p-sibling",
+        "p-partner"
+      ],
+      "startDate": "1976-04-04",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-child",
+      "spouses": [
+        "p-child",
+        "p-inlaw"
+      ],
+      "startDate": "2010-09-18",
+      "endDate": "",
+      "status": "married"
+    }
+  ],
+  "childLinks": [
+    {
+      "childId": "p-parent",
+      "parentIds": [
+        "p-ada",
+        "p-elder"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-founders"
+    },
+    {
+      "childId": "p-sibling",
+      "parentIds": [
+        "p-ada",
+        "p-elder"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-founders"
+    },
+    {
+      "childId": "p-half",
+      "parentIds": [
+        "p-former",
+        "p-parent"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-former"
+    },
+    {
+      "childId": "p-child",
+      "parentIds": [
+        "p-spouse",
+        "p-parent"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-current"
+    },
+    {
+      "childId": "p-junior",
+      "parentIds": [
+        "p-spouse",
+        "p-parent"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-current"
+    },
+    {
+      "childId": "p-cousin",
+      "parentIds": [
+        "p-sibling",
+        "p-partner"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-sibling"
+    },
+    {
+      "childId": "p-grand",
+      "parentIds": [
+        "p-child",
+        "p-inlaw"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-child"
+    }
+  ]
+}

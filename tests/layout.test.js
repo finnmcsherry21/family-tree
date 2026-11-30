@@ -1,0 +1,40 @@
+import assert from "node:assert/strict";
+import test from "node:test";
+import { LAYOUT, layoutTree } from "../js/layout.js";
+import { sample } from "../data/sample.js";
+
+function overlaps(a, b) {
+  return a.x < b.x + LAYOUT.cardW &&
+    b.x < a.x + LAYOUT.cardW &&
+    a.y < b.y + LAYOUT.cardH &&
+    b.y < a.y + LAYOUT.cardH;
+}
+
+test("places each confirmed person once and keeps spouses side by side", () => {
+  const layout = layoutTree(sample, { includeUnconfirmed: false });
+  const ids = layout.cards.map((card) => card.id);
+  assert.equal(new Set(ids).size, ids.length);
+  const expected = sample.people.filter((person) => person.confirmed).map((person) => person.id).sort();
+  assert.deepEqual([...ids].sort(), expected);
+  for (let i = 0; i < layout.cards.length; i += 1) {
+    for (let j = i + 1; j < layout.cards.length; j += 1) {
+      assert.equal(overlaps(layout.cards[i], layout.cards[j]), false, `${layout.cards[i].id} overlaps ${layout.cards[j].id}`);
+    }
+  }
+  const byId = Object.fromEntries(layout.cards.map((card) => [card.id, card]));
+  assert.equal(byId["p-former"].y, byId["p-parent"].y);
+  assert.equal(byId["p-spouse"].y, byId["p-parent"].y);
+  assert.ok(byId["p-former"].x < byId["p-parent"].x);
+  assert.ok(byId["p-parent"].x < byId["p-spouse"].x);
+  assert.ok(byId["p-half"].y > byId["p-parent"].y);
+  assert.ok(byId["p-child"].y > byId["p-parent"].y);
+  assert.ok(byId["p-grand"].y > byId["p-child"].y);
+  assert.ok(byId["p-elder"].y < byId["p-parent"].y);
+});
+
+test("can reveal an unconfirmed person", () => {
+  const hidden = layoutTree(sample, { includeUnconfirmed: false });
+  const shown = layoutTree(sample, { includeUnconfirmed: true });
+  assert.equal(hidden.cards.some((card) => card.id === "p-unconfirmed"), false);
+  assert.equal(shown.cards.some((card) => card.id === "p-unconfirmed"), true);
+});

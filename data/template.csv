@@ -1,0 +1,5 @@
+recordType,id,firstName,lastName,sex,birthDate,deathDate,confirmed,notes,spouses,startDate,endDate,status,childId,parentIds,parentRoles,marriageId,linkType,linkLabel,linkUrl,displayName,birthSurname
+person,example-person,Example,Person,female,1901-02-03,,true,TEMPLATE EXAMPLE — delete this row before importing your own people.,,,,,,,,,,,Example Person,
+marriage,example-marriage,,,,,,,,,example-person|example-spouse,1920-06-01,,married,,,,,,,,
+child,,,,,,,,,,,,,,example-child,example-person|example-spouse,mother|father,example-marriage,,,,
+link,example-person,,,,,,,,,,,,,,,obituary,Obituary,https://example.com/obituary,,
