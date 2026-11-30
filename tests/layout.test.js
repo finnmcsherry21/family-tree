@@ -1,4 +1,5 @@
 import assert from "node:assert/strict";
+import fs from "node:fs";
 import test from "node:test";
 import { LAYOUT, layoutTree } from "../js/layout.js";
 import { sample } from "../data/sample.js";
@@ -30,6 +31,19 @@ test("places each confirmed person once and keeps spouses side by side", () => {
   assert.ok(byId["p-child"].y > byId["p-parent"].y);
   assert.ok(byId["p-grand"].y > byId["p-child"].y);
   assert.ok(byId["p-elder"].y < byId["p-parent"].y);
+});
+
+test("parent-to-child lines stay solid even for a former partnership", () => {
+  const family = JSON.parse(fs.readFileSync(new URL("../data/family.json", import.meta.url), "utf8"));
+  for (const doc of [sample, family]) {
+    const layout = layoutTree(doc, { includeUnconfirmed: true });
+    const childLines = layout.lines.filter((line) => line.kind === "stem" || line.kind === "bus");
+    assert.ok(childLines.length > 0);
+    assert.equal(childLines.some((line) => line.dashed), false);
+  }
+  const sampleLayout = layoutTree(sample, { includeUnconfirmed: false });
+  const former = sampleLayout.lines.filter((line) => (line.kind === "union" || line.kind === "external") && line.dashed);
+  assert.ok(former.length > 0);
 });
 
 test("can reveal an unconfirmed person", () => {

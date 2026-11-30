@@ -231,17 +231,15 @@ export function layoutTree(doc, options = {}) {
       const midX = parentCards.reduce((sum, item) => sum + item.x + LAYOUT.cardW / 2, 0) / parentCards.length;
       const groupIndex = node.groups.indexOf(group);
       const busY = top + LAYOUT.cardH + 48 + groupIndex * 16;
-      const marriage = marriages.find((item) => item.id === group.marriageId);
-      const dashed = marriage ? isEndedStatus(marriage.status) : false;
-      lines.push({ x1: midX, y1: top + LAYOUT.cardH, x2: midX, y2: busY, kind: "stem", dashed });
+      lines.push({ x1: midX, y1: top + LAYOUT.cardH, x2: midX, y2: busY, kind: "stem", dashed: false });
       if (centers.length) {
         const busLeft = Math.min(midX, ...centers);
         const busRight = Math.max(midX, ...centers);
         if (busRight !== busLeft) {
-          lines.push({ x1: busLeft, y1: busY, x2: busRight, y2: busY, kind: "bus", dashed });
+          lines.push({ x1: busLeft, y1: busY, x2: busRight, y2: busY, kind: "bus", dashed: false });
         }
         centers.forEach((center) => {
-          lines.push({ x1: center, y1: busY, x2: center, y2: childTop, kind: "stem", dashed });
+          lines.push({ x1: center, y1: busY, x2: center, y2: childTop, kind: "stem", dashed: false });
         });
       }
       cursor += group.w + LAYOUT.unitGap;
