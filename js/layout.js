@@ -18,7 +18,7 @@ export const LAYOUT = {
   pairGap: 40,
   sibGap: 22,
   unitGap: 40,
-  genGap: 108,
+  genGap: 150,
   pad: 48,
 };
 
@@ -285,22 +285,22 @@ export function layoutTree(doc, options = {}) {
   }
 
   // Find a height (moving up) whose horizontal span is not already used by another line.
-  function freeY(y, x1, x2) {
+  function freeY(y, x1, x2, step = -10) {
     for (let tries = 0; tries < 40; tries += 1) {
-      const clash = lines.some((line) => line.y1 === line.y2 && Math.abs(line.y1 - y) < 3 &&
-        Math.min(x2, Math.max(line.x1, line.x2)) - Math.max(x1, Math.min(line.x1, line.x2)) > -2);
+      const clash = lines.some((line) => line.y1 === line.y2 && Math.abs(line.y1 - y) < 9 &&
+        Math.min(x2, Math.max(line.x1, line.x2)) - Math.max(x1, Math.min(line.x1, line.x2)) > -12);
       if (!clash) return y;
-      y -= 5;
+      y += step;
     }
     return y;
   }
   // Find an x (moving right) whose vertical span is not already used by another line.
   function freeX(x, y1, y2) {
     for (let tries = 0; tries < 40; tries += 1) {
-      const clash = lines.some((line) => line.x1 === line.x2 && Math.abs(line.x1 - x) < 3 &&
+      const clash = lines.some((line) => line.x1 === line.x2 && Math.abs(line.x1 - x) < 9 &&
         Math.min(y2, Math.max(line.y1, line.y2)) - Math.max(y1, Math.min(line.y1, line.y2)) > -2);
       if (!clash) return x;
-      x += 5;
+      x += 10;
     }
     return x;
   }
@@ -317,7 +317,7 @@ export function layoutTree(doc, options = {}) {
       const bottom = top + LAYOUT.cardH;
       // A couple's children drop from the middle of the line joining the couple.
       const stemTop = couple && shared === 0 ? top + LAYOUT.cardH / 2 : bottom;
-      const busY = bottom + 48 + groupIndex * 16;
+      const busY = bottom + 34 + (groupIndex % 4) * 20;
       const local = group.homed.map((id) => cardAt.get(id)).filter(Boolean);
       const remote = group.remote.map((id) => cardAt.get(id)).filter(Boolean);
       if (local.length) {
@@ -341,18 +341,20 @@ export function layoutTree(doc, options = {}) {
     }
     for (const { card, midX, bottom, busY, stemTop } of remoteJobs) {
       // Preferred: carry on down the parents' own stem, then across to the child.
-      const cx0 = freeX(card.x + LAYOUT.cardW / 2 + 20, card.y - 90, card.y);
-      const laneY0 = freeY(card.y - 12, Math.min(midX, cx0), Math.max(midX, cx0));
-      const startY = busY ?? stemTop;
-      const clear = freeX(midX, startY + 1, laneY0) === midX;
+      const cx0 = freeX(card.x + LAYOUT.cardW / 2 + 24, card.y - LAYOUT.genGap, card.y);
+      // Cross-branch lines run along the top of the gap, well away from the children's cards.
+      const laneY0 = freeY(card.y - LAYOUT.genGap + 16, Math.min(midX, cx0), Math.max(midX, cx0), 10);
+      // The lane sits above the parents' bus, so it branches straight off their stem.
+      const hasStem = busY != null && laneY0 > stemTop && laneY0 < busY;
+      const clear = hasStem || freeX(midX, stemTop + 1, laneY0) === midX;
       if (clear) {
-        lines.push({ x1: midX, y1: startY, x2: midX, y2: laneY0, kind: "stem", dashed: false });
+        if (!hasStem) lines.push({ x1: midX, y1: stemTop, x2: midX, y2: laneY0, kind: "stem", dashed: false });
         if (Math.abs(cx0 - midX) > 0.5) lines.push({ x1: midX, y1: laneY0, x2: cx0, y2: laneY0, kind: "bus", dashed: false });
         lines.push({ x1: cx0, y1: laneY0, x2: cx0, y2: card.y, kind: "stem", dashed: false });
         continue;
       }
       const x0 = freeX(midX + 30, bottom, card.y);
-      const laneY = freeY(card.y - 12, Math.min(x0, cx0), Math.max(x0, cx0));
+      const laneY = freeY(card.y - LAYOUT.genGap + 16, Math.min(x0, cx0), Math.max(x0, cx0), 10);
       lines.push({ x1: x0, y1: bottom, x2: x0, y2: laneY, kind: "stem", dashed: false });
       if (Math.abs(cx0 - x0) > 0.5) lines.push({ x1: x0, y1: laneY, x2: cx0, y2: laneY, kind: "bus", dashed: false });
       lines.push({ x1: cx0, y1: laneY, x2: cx0, y2: card.y, kind: "stem", dashed: false });

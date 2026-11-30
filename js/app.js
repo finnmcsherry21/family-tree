@@ -275,6 +275,19 @@ function selectPerson(id, { pan = true, fromSearch = false } = {}) {
   closeSearch();
 }
 
+// One relative in the panel: name (with years underneath) on the left, relationship on the right.
+function personRow(person, id, role, extra = "") {
+  const years = person ? lifespan(person) : "";
+  const sub = [years, extra].filter(Boolean).join(" · ");
+  return el("button", { type: "button", class: "person-link", onclick: () => selectPerson(id) }, [
+    el("span", { class: "row-main" }, [
+      el("span", { class: "row-name", text: personLabel(person) }),
+      sub ? el("span", { class: "row-sub", text: sub }) : null,
+    ]),
+    role ? el("span", { class: "role", text: role }) : null,
+  ]);
+}
+
 function renderPanel() {
   const person = personById(state.selectedId);
   if (!person) {
@@ -287,36 +300,22 @@ function renderPanel() {
   const parentButtons = (link?.parentIds || []).map((id, index) => {
     const parent = personById(id);
     const role = link.parentRoles[index] || "parent";
-    return el("button", {
-      type: "button",
-      class: "person-link",
-      onclick: () => selectPerson(id),
-    }, [
-      document.createTextNode(personLabel(parent)),
-      el("small", { text: ` ${role}` }),
-    ]);
+    return personRow(parent, id, role);
   });
   const marriageBlocks = marriagesOf(state.doc, person.id).map((marriage) => {
     const spouse = personById(marriage.spouses.find((id) => id !== person.id));
     const dates = [marriage.startDate, marriage.endDate].filter(Boolean).map(formatDate).join(" – ");
-    return el("div", {}, [
-      el("button", { type: "button", class: "person-link", onclick: () => selectPerson(spouse?.id) }, [
-        document.createTextNode(personLabel(spouse)),
-        el("span", { class: "tag", text: statusLabel(marriage.status) }),
-      ]),
-      dates ? el("p", { class: "quiet", text: dates }) : null,
-    ]);
+    return personRow(spouse, spouse?.id, statusLabel(marriage.status), dates);
   });
   const fullName = personLabel(person);
   const born = person.birthDate ? `Born ${formatDate(person.birthDate)}` : "";
   const died = person.deathDate ? `Died ${formatDate(person.deathDate)}` : "";
   const { places, notes } = splitDetails(person.notes);
-  const childButtons = childrenOf(state.doc, person.id).map((child) => el("button", {
-    type: "button",
-    class: "person-link",
-    onclick: () => selectPerson(child.childId),
-    text: personLabel(personById(child.childId)),
-  }));
+  const childButtons = childrenOf(state.doc, person.id).map((child) => {
+    const kid = personById(child.childId);
+    const role = kid?.sex === "male" ? "son" : kid?.sex === "female" ? "daughter" : "child";
+    return personRow(kid, child.childId, role);
+  });
   panel.replaceChildren(
     el("div", { class: "panel-head" }, [
       el("div", {}, [
@@ -349,7 +348,10 @@ function renderPanel() {
           href: linkItem.url,
           target: "_blank",
           rel: "noreferrer",
-        }, [document.createTextNode(linkItem.label || labelForType(linkItem.type)), el("small", { text: ` ${linkItem.type}` })])),
+        }, [
+          el("span", { class: "row-main" }, [el("span", { class: "row-name", text: linkItem.label || labelForType(linkItem.type) })]),
+          (linkItem.label || "").toLowerCase() === labelForType(linkItem.type).toLowerCase() ? null : el("span", { class: "role", text: labelForType(linkItem.type) }),
+        ])),
       ]) : null,
       el("div", { class: "panel-actions" }, [
         el("button", { type: "button", class: "primary", onclick: () => openEditor(person.id), text: "Edit" }),
