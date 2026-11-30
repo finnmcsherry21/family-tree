@@ -71,16 +71,22 @@ export const family = {
     },
     {
       "id": "fe-WI0WM",
-      "firstName": "Mary",
+      "firstName": "Mary J.",
       "lastName": "McSherry",
-      "displayName": "Mary McSherry",
+      "displayName": "Mary J. McSherry",
       "birthSurname": "",
       "sex": "female",
-      "birthDate": "",
+      "birthDate": "1945",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": []
+      "notes": "Born about 1945 (1950 census, Taunton, ED 3-148, sheet 18).",
+      "links": [
+        {
+          "type": "source",
+          "label": "1950 census",
+          "url": "https://1950census.archives.gov"
+        }
+      ]
     },
     {
       "id": "fe-XMO7X",
@@ -201,55 +207,99 @@ export const family = {
     },
     {
       "id": "fe-D3BQ6",
-      "firstName": "Armand",
+      "firstName": "Armand Jean",
       "lastName": "Yelle",
-      "displayName": "Armand Yelle",
+      "displayName": "Armand Jean Yelle",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1912-01-07",
+      "deathDate": "1999-02-28",
       "confirmed": true,
-      "notes": "",
-      "links": []
+      "notes": "Born in Taunton, Massachusetts. 1950 census: silver spinner at a silverware factory.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Obituary",
+          "url": "https://www.currentobituary.com/obit/113267"
+        },
+        {
+          "type": "source",
+          "label": "1950 census",
+          "url": "https://1950census.archives.gov"
+        },
+        {
+          "type": "source",
+          "label": "Obituary",
+          "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
+        }
+      ]
     },
     {
       "id": "fe-PRKVV",
-      "firstName": "Hellen",
+      "firstName": "Helen Frances",
       "lastName": "Yelle",
-      "displayName": "Hellen Yelle (Spillane)",
+      "displayName": "Helen Frances Yelle",
       "birthSurname": "Spillane",
       "sex": "female",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1908-08-01",
+      "deathDate": "1995-11-18",
       "confirmed": true,
-      "notes": "",
-      "links": []
+      "notes": "Born in Taunton, Massachusetts.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_s/spillane/index_50.html"
+        },
+        {
+          "type": "source",
+          "label": "1950 census",
+          "url": "https://1950census.archives.gov"
+        },
+        {
+          "type": "source",
+          "label": "Obituary",
+          "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
+        }
+      ]
     },
     {
       "id": "fe-VYI1B",
-      "firstName": "Armand",
+      "firstName": "Armand J.",
       "lastName": "Yelle",
-      "displayName": "Armand Yelle",
+      "displayName": "Armand J. Yelle Jr.",
       "birthSurname": "",
-      "sex": "unknown",
-      "birthDate": "",
+      "sex": "male",
+      "birthDate": "1940",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": []
+      "notes": "Born about 1940 (1950 census, Taunton, ED 3-148, sheet 18).",
+      "links": [
+        {
+          "type": "source",
+          "label": "1950 census",
+          "url": "https://1950census.archives.gov"
+        }
+      ]
     },
     {
       "id": "fe-PSI7K",
-      "firstName": "Karen",
-      "lastName": "Davis",
-      "displayName": "Karen Davis (Ronsse)",
+      "firstName": "Karen Yvonne",
+      "lastName": "Boyd",
+      "displayName": "Karen Yvonne Boyd",
       "birthSurname": "Ronsse",
-      "sex": "male",
-      "birthDate": "",
-      "deathDate": "",
+      "sex": "female",
+      "birthDate": "1941",
+      "deathDate": "2021",
       "confirmed": true,
-      "notes": "",
-      "links": []
+      "notes": "Also known as Karen Davis.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Obituary",
+          "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
+        }
+      ]
     },
     {
       "id": "fe-RNVUE",
@@ -381,29 +431,41 @@ export const family = {
     },
     {
       "id": "fe-JRUWL",
-      "firstName": "Peter",
+      "firstName": "Peter Harry",
       "lastName": "Ronsse",
-      "displayName": "Peter Ronsse",
+      "displayName": "Peter Harry Ronsse Jr.",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1916",
+      "deathDate": "1992",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        }
+      ]
     },
     {
       "id": "fe-OT3QN",
-      "firstName": "Irene",
+      "firstName": "Irene Cleo",
       "lastName": "Ronsse",
-      "displayName": "Irene Ronsse",
-      "birthSurname": "",
+      "displayName": "Irene Cleo Ronsse",
+      "birthSurname": "Edwards",
       "sex": "female",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1916",
+      "deathDate": "1995",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        }
+      ]
     },
     {
       "id": "fe-YK45S",
@@ -446,29 +508,41 @@ export const family = {
     },
     {
       "id": "fe-MZUO9",
-      "firstName": "David",
+      "firstName": "David F.",
       "lastName": "Yelle",
-      "displayName": "David Yelle",
+      "displayName": "David F. Yelle",
       "birthSurname": "",
-      "sex": "unknown",
-      "birthDate": "",
+      "sex": "male",
+      "birthDate": "1941",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": []
+      "notes": "Born about 1941 (1950 census, Taunton, ED 3-148, sheet 18).",
+      "links": [
+        {
+          "type": "source",
+          "label": "1950 census",
+          "url": "https://1950census.archives.gov"
+        }
+      ]
     },
     {
       "id": "fe-YXZPN",
-      "firstName": "Paul",
+      "firstName": "Paul J.",
       "lastName": "Yelle",
-      "displayName": "Paul Yelle",
+      "displayName": "Paul J. Yelle",
       "birthSurname": "",
-      "sex": "unknown",
-      "birthDate": "",
+      "sex": "male",
+      "birthDate": "1943",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": []
+      "notes": "Born about 1943 (1950 census, Taunton, ED 3-148, sheet 18).",
+      "links": [
+        {
+          "type": "source",
+          "label": "1950 census",
+          "url": "https://1950census.archives.gov"
+        }
+      ]
     },
     {
       "id": "fe-G14EH",
@@ -477,15 +551,25 @@ export const family = {
       "displayName": "Gerard P. Yelle",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "",
+      "birthDate": "1948",
       "deathDate": "2026-10-09",
       "confirmed": true,
-      "notes": "Died at age 78.",
+      "notes": "Died at age 78.\nBorn about 1948 (1950 census, Taunton, ED 3-148, sheet 18).",
       "links": [
         {
           "type": "source",
           "label": "Obituary",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
+        },
+        {
+          "type": "source",
+          "label": "1950 census",
+          "url": "https://1950census.archives.gov"
+        },
+        {
+          "type": "source",
+          "label": "Obituary",
+          "url": "https://www.legacy.com/us/obituaries/name/gerard-yelle-obituary?id=62811555"
         }
       ]
     },
@@ -1571,6 +1655,163 @@ export const family = {
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
       ]
+    },
+    {
+      "id": "obit-arthur-yelle",
+      "firstName": "Arthur Joseph",
+      "lastName": "Yelle",
+      "displayName": "Arthur Joseph Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1884-11-02",
+      "deathDate": "1960",
+      "confirmed": true,
+      "notes": "Born in French Canada. Lived in Taunton, Massachusetts. Died about 1960.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Obituary",
+          "url": "https://www.currentobituary.com/obit/113267"
+        }
+      ]
+    },
+    {
+      "id": "obit-alma-yelle",
+      "firstName": "Alma Martine",
+      "lastName": "Yelle",
+      "displayName": "Alma Martine Yelle",
+      "birthSurname": "Neveux",
+      "sex": "female",
+      "birthDate": "1886",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born about 1886 in French Canada. Lived in Taunton, Massachusetts. Married 1907 in Taunton (MA marriage index vol 570 p 358).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Obituary",
+          "url": "https://www.currentobituary.com/obit/113267"
+        }
+      ]
+    },
+    {
+      "id": "obit-thomas-spillane",
+      "firstName": "Thomas Joseph",
+      "lastName": "Spillane",
+      "displayName": "Thomas Joseph Spillane",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Married 1906 in Taunton, Massachusetts (MA marriage index vol 562 p 332).",
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_s/spillane/index_50.html"
+        }
+      ]
+    },
+    {
+      "id": "obit-ellen-spillane",
+      "firstName": "Ellen J.",
+      "lastName": "Spillane",
+      "displayName": "Ellen J. Spillane",
+      "birthSurname": "Wright",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Also known as Nellie. Married 1906 in Taunton, Massachusetts (MA marriage index vol 562 p 332).",
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_s/spillane/index_50.html"
+        }
+      ]
+    },
+    {
+      "id": "obit-peter-ronsse-sr",
+      "firstName": "Peter H.",
+      "lastName": "Ronsse",
+      "displayName": "Peter H. Ronsse Sr.",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Bangor, then Butte County, California.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        }
+      ]
+    },
+    {
+      "id": "obit-emily-ronsse",
+      "firstName": "Emily R.",
+      "lastName": "Ronsse",
+      "displayName": "Emily R. Ronsse",
+      "birthSurname": "Rotterdam",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Butte County, California.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        },
+        {
+          "type": "source",
+          "label": "1950 census",
+          "url": "https://1950census.archives.gov"
+        }
+      ]
+    },
+    {
+      "id": "obit-eddie-edwards",
+      "firstName": "Eddie E.",
+      "lastName": "Edwards",
+      "displayName": "Eddie E. Edwards",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Probably McAlester, Oklahoma.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        }
+      ]
+    },
+    {
+      "id": "obit-emma-edwards",
+      "firstName": "Emma E.",
+      "lastName": "Edwards",
+      "displayName": "Emma E. Edwards",
+      "birthSurname": "Henley",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "",
+      "links": [
+        {
+          "type": "source",
+          "label": "SS records",
+          "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        }
+      ]
     }
   ],
   "marriages": [
@@ -1953,6 +2194,46 @@ export const family = {
       "startDate": "",
       "endDate": "",
       "status": "married"
+    },
+    {
+      "id": "obit-m-arthur-alma",
+      "spouses": [
+        "obit-arthur-yelle",
+        "obit-alma-yelle"
+      ],
+      "startDate": "1907",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "obit-m-thomas-ellen",
+      "spouses": [
+        "obit-thomas-spillane",
+        "obit-ellen-spillane"
+      ],
+      "startDate": "1906",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "obit-m-peter-emily",
+      "spouses": [
+        "obit-peter-ronsse-sr",
+        "obit-emily-ronsse"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "partnered"
+    },
+    {
+      "id": "obit-m-eddie-emma",
+      "spouses": [
+        "obit-eddie-edwards",
+        "obit-emma-edwards"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "partnered"
     }
   ],
   "childLinks": [
@@ -2811,6 +3092,54 @@ export const family = {
         "father"
       ],
       "marriageId": "obit-m-hugh-betty"
+    },
+    {
+      "childId": "fe-D3BQ6",
+      "parentIds": [
+        "obit-alma-yelle",
+        "obit-arthur-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "obit-m-arthur-alma"
+    },
+    {
+      "childId": "fe-PRKVV",
+      "parentIds": [
+        "obit-ellen-spillane",
+        "obit-thomas-spillane"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "obit-m-thomas-ellen"
+    },
+    {
+      "childId": "fe-JRUWL",
+      "parentIds": [
+        "obit-emily-ronsse",
+        "obit-peter-ronsse-sr"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "obit-m-peter-emily"
+    },
+    {
+      "childId": "fe-OT3QN",
+      "parentIds": [
+        "obit-emma-edwards",
+        "obit-eddie-edwards"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "obit-m-eddie-emma"
     }
   ]
 };

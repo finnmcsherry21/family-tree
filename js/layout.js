@@ -336,8 +336,9 @@ export function layoutTree(doc, options = {}) {
       const lane = lanes.get(row) || 0;
       lanes.set(row, lane + 1);
       const laneY = row + LAYOUT.cardH + 14 + lane * 12;
-      const x1 = item.cardA.x + (item.cardA.x < item.cardB.x ? LAYOUT.cardW - 12 : 12);
-      const x2 = item.cardB.x + (item.cardB.x < item.cardA.x ? LAYOUT.cardW - 12 : 12);
+      const shift = lane * 8;
+      const x1 = item.cardA.x + (item.cardA.x < item.cardB.x ? LAYOUT.cardW - 12 - shift : 12 + shift);
+      const x2 = item.cardB.x + (item.cardB.x < item.cardA.x ? LAYOUT.cardW - 12 - shift : 12 + shift);
       lines.push({ x1, y1: item.cardA.y + LAYOUT.cardH, x2: x1, y2: laneY, kind: "external", dashed: item.dashed });
       lines.push({ x1, y1: laneY, x2, y2: laneY, kind: "external", dashed: item.dashed });
       lines.push({ x1: x2, y1: laneY, x2, y2: item.cardB.y + LAYOUT.cardH, kind: "external", dashed: item.dashed });
