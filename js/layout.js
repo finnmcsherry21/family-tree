@@ -15,7 +15,7 @@ import { analyzeLayout } from "./geometry.js";
 export const LAYOUT = {
   cardW: 168,
   cardH: 64,
-  pairGap: 14,
+  pairGap: 40,
   sibGap: 22,
   unitGap: 40,
   genGap: 108,
@@ -130,16 +130,20 @@ export function layoutTree(doc, options = {}) {
     }
     if (!changed) break;
   }
-  // Pull childless-of-ancestry clusters (no parents) down to sit just above their children.
+  // Then lower each couple to sit one row above its deepest child, and push every child at
+  // least one row below its parents again, so siblings share a row wherever possible.
   for (let pass = 0; pass < limit; pass += 1) {
     let changed = false;
     for (const cluster of clusters) {
-      if (cluster.members.some((id) => parents(id).length)) continue;
       const kids = cluster.members.flatMap((id) => childrenOf.get(id));
-      if (!kids.length) continue;
-      const target = Math.min(...kids.map((id) => gen.get(id))) - 1;
-      if (target > clusterGen(cluster)) {
-        setClusterGen(cluster, target);
+      let value = clusterGen(cluster);
+      if (kids.length) value = Math.max(value, Math.max(...kids.map((id) => gen.get(id))) - 1);
+      for (const id of cluster.members) {
+        for (const parentId of parents(id)) value = Math.max(value, gen.get(parentId) + 1);
+      }
+      if (value > limit) value = limit;
+      if (value !== clusterGen(cluster) || cluster.members.some((id) => gen.get(id) !== value)) {
+        setClusterGen(cluster, value);
         changed = true;
       }
     }
@@ -262,9 +266,9 @@ export function layoutTree(doc, options = {}) {
       if (!marriage) continue;
       lines.push({
         x1: rowLeft + index * slot + LAYOUT.cardW,
-        y1: top + LAYOUT.cardH,
+        y1: top + LAYOUT.cardH / 2,
         x2: rowLeft + (index + 1) * slot,
-        y2: top + LAYOUT.cardH,
+        y2: top + LAYOUT.cardH / 2,
         kind: "union",
         dashed: isEndedStatus(marriage.status),
       });
@@ -275,7 +279,8 @@ export function layoutTree(doc, options = {}) {
         place(kid, kidX);
         kidX += kid.w + LAYOUT.sibGap;
       }
-      pendingGroups.push({ cluster, group, groupIndex, top, midX: rowLeft + group.mid });
+      const couple = group.parentIds.filter((id) => cluster.row.includes(id)).length > 1;
+      pendingGroups.push({ cluster, group, groupIndex, top, couple, midX: rowLeft + group.mid });
     });
   }
 
@@ -303,21 +308,22 @@ export function layoutTree(doc, options = {}) {
   // Lines for each child group, drawn once every card is placed.
   function drawGroups() {
     const usedStems = new Map();
-    const laneCount = new Map();
     const remoteJobs = [];
-    for (const { group, groupIndex, top, midX: baseMid } of pendingGroups) {
+    for (const { group, groupIndex, top, couple, midX: baseMid } of pendingGroups) {
       const stemKey = `${top}:${Math.round(baseMid)}`;
       const shared = usedStems.get(stemKey) || 0;
       usedStems.set(stemKey, shared + 1);
       const midX = baseMid + shared * 24;
       const bottom = top + LAYOUT.cardH;
+      // A couple's children drop from the middle of the line joining the couple.
+      const stemTop = couple && shared === 0 ? top + LAYOUT.cardH / 2 : bottom;
       const busY = bottom + 48 + groupIndex * 16;
       const local = group.homed.map((id) => cardAt.get(id)).filter(Boolean);
       const remote = group.remote.map((id) => cardAt.get(id)).filter(Boolean);
       if (local.length) {
         const centers = local.map((card) => card.x + LAYOUT.cardW / 2);
         const childTop = Math.min(...local.map((card) => card.y));
-        lines.push({ x1: midX, y1: bottom, x2: midX, y2: busY, kind: "stem", dashed: false });
+        lines.push({ x1: midX, y1: stemTop, x2: midX, y2: busY, kind: "stem", dashed: false });
         const busLeft = Math.min(midX, ...centers);
         const busRight = Math.max(midX, ...centers);
         if (busRight - busLeft > 0.5) lines.push({ x1: busLeft, y1: busY, x2: busRight, y2: busY, kind: "bus", dashed: false });
@@ -331,19 +337,25 @@ export function layoutTree(doc, options = {}) {
         });
       }
       // Children placed beside a partner elsewhere: route a line from these parents to them.
-      for (const card of remote) remoteJobs.push({ card, midX, bottom });
+      for (const card of remote) remoteJobs.push({ card, midX, bottom, busY: local.length ? busY : null, stemTop });
     }
-    for (const { card, midX, bottom } of remoteJobs) {
-      const rowKey = Math.round(card.y);
-      const lane = laneCount.get(rowKey) || 0;
-      laneCount.set(rowKey, lane + 1);
-      const x0 = freeX(midX + 30 + (lane % 4) * 8, bottom, card.y);
-      const cx = freeX(card.x + LAYOUT.cardW / 2 + 20 + (lane % 3) * 6, card.y - 90, card.y);
-      const laneY = freeY(card.y - 12, Math.min(x0, cx), Math.max(x0, cx));
-      const startY = bottom;
-      lines.push({ x1: x0, y1: startY, x2: x0, y2: laneY, kind: "stem", dashed: false, remote: true });
-      if (Math.abs(cx - x0) > 0.5) lines.push({ x1: x0, y1: laneY, x2: cx, y2: laneY, kind: "bus", dashed: false, remote: true });
-      lines.push({ x1: cx, y1: laneY, x2: cx, y2: card.y, kind: "stem", dashed: false, remote: true });
+    for (const { card, midX, bottom, busY, stemTop } of remoteJobs) {
+      // Preferred: carry on down the parents' own stem, then across to the child.
+      const cx0 = freeX(card.x + LAYOUT.cardW / 2 + 20, card.y - 90, card.y);
+      const laneY0 = freeY(card.y - 12, Math.min(midX, cx0), Math.max(midX, cx0));
+      const startY = busY ?? stemTop;
+      const clear = freeX(midX, startY + 1, laneY0) === midX;
+      if (clear) {
+        lines.push({ x1: midX, y1: startY, x2: midX, y2: laneY0, kind: "stem", dashed: false });
+        if (Math.abs(cx0 - midX) > 0.5) lines.push({ x1: midX, y1: laneY0, x2: cx0, y2: laneY0, kind: "bus", dashed: false });
+        lines.push({ x1: cx0, y1: laneY0, x2: cx0, y2: card.y, kind: "stem", dashed: false });
+        continue;
+      }
+      const x0 = freeX(midX + 30, bottom, card.y);
+      const laneY = freeY(card.y - 12, Math.min(x0, cx0), Math.max(x0, cx0));
+      lines.push({ x1: x0, y1: bottom, x2: x0, y2: laneY, kind: "stem", dashed: false });
+      if (Math.abs(cx0 - x0) > 0.5) lines.push({ x1: x0, y1: laneY, x2: cx0, y2: laneY, kind: "bus", dashed: false });
+      lines.push({ x1: cx0, y1: laneY, x2: cx0, y2: card.y, kind: "stem", dashed: false });
     }
   }
 
@@ -423,51 +435,92 @@ export function layoutTree(doc, options = {}) {
     }
     return out;
   }
+  // The focus person's own family is laid out first: their parents' and grandparents' links
+  // across branches pull much harder than anyone else's.
+  const weightOf = new Map();
+  if (doc.focusId && visible.has(doc.focusId)) {
+    weightOf.set(doc.focusId, 40);
+    for (const parentId of parents(doc.focusId)) {
+      weightOf.set(parentId, 40);
+      for (const grand of parents(parentId)) weightOf.set(grand, 10);
+    }
+  }
   // People linked across the tree: a member placed away from their parents, and those parents.
   const remotePartners = new Map(visiblePeople.map((person) => [person.id, []]));
   for (const cluster of clusters) {
     for (const id of cluster.members) {
       if (homeOf.get(cluster) === id || !parents(id).length) continue;
+      const weight = weightOf.get(id) || 1;
       for (const parentId of parents(id)) {
-        remotePartners.get(id).push(parentId);
-        remotePartners.get(parentId).push(id);
+        remotePartners.get(id).push({ other: parentId, weight });
+        remotePartners.get(parentId).push({ other: id, weight });
       }
     }
   }
   function pullOf(id, pos) {
-    const xs = remotePartners.get(id).map((other) => pos.get(other)).filter((value) => value != null);
-    if (!xs.length) return null;
-    return (pos.get(id) + xs.reduce((sum, value) => sum + value, 0) / xs.length) / 2;
+    const links = remotePartners.get(id).filter((link) => pos.has(link.other));
+    if (!links.length) return null;
+    const total = links.reduce((sum, link) => sum + link.weight, 0);
+    const spouse = links.reduce((sum, link) => sum + pos.get(link.other) * link.weight, 0) / total;
+    return { value: (pos.get(id) + spouse) / 2, weight: total };
+  }
+  function averagePull(members, pos) {
+    let sum = 0;
+    let total = 0;
+    for (const id of members) {
+      const pull = pullOf(id, pos);
+      if (!pull) continue;
+      sum += pull.value * pull.weight;
+      total += pull.weight;
+    }
+    return total ? sum / total : null;
+  }
+  // How far the focus family's cross-branch lines run, weighted.
+  function priorityDistance(pos) {
+    let distance = 0;
+    for (const [id, links] of remotePartners) {
+      for (const link of links) {
+        if (link.weight > 1 && pos.has(id) && pos.has(link.other)) distance += Math.abs(pos.get(id) - pos.get(link.other)) * link.weight;
+      }
+    }
+    return distance / 2;
   }
 
   let rootList = roots.slice().sort((a, b) => order.get(a.members[0]) - order.get(b.members[0]));
   let best = null;
-  for (let pass = 0; pass < 6; pass += 1) {
+  for (let pass = 0; pass < 10; pass += 1) {
     const layout = layoutRoots(rootList);
     const stats = analyzeLayout(layout, LAYOUT.cardW, LAYOUT.cardH);
-    const score = stats.cardOverlaps * 100000 + stats.collinearOverlaps * 1000 + stats.crossings + layout.width / 100000;
-    if (!best || score < best.score) best = { layout, score };
     const pos = new Map(layout.cards.map((card) => [card.id, card.x + LAYOUT.cardW / 2]));
+    const score = stats.cardOverlaps * 1e7 + stats.collinearOverlaps * 1e5 + stats.crossings * 10 + priorityDistance(pos) / 40 + layout.width / 1e5;
+    if (!best || score < best.score) best = { layout, score };
+    // A current couple swaps sides when that brings a partner nearer their own parents.
+    for (const cluster of clusters) {
+      if (cluster.row.length !== 2) continue;
+      const marriage = marriageBetween(cluster.row[0], cluster.row[1]);
+      if (!marriage || isEndedStatus(marriage.status)) continue;
+      const home = homeOf.get(cluster);
+      const other = cluster.row.find((id) => id !== home);
+      const theirParents = parents(other).filter((id) => pos.has(id));
+      if (!home || !theirParents.length) continue;
+      const target = theirParents.reduce((sum, id) => sum + pos.get(id), 0) / theirParents.length;
+      cluster.row = target < pos.get(home) ? [other, home] : [home, other];
+    }
     bias = new Map();
     for (const id of visible) {
       const pull = pullOf(id, pos);
-      bias.set(id, pull == null ? pos.get(id) : pull);
+      bias.set(id, pull ? pull.value : pos.get(id));
     }
     // A child's sort position follows the pull of its whole subtree.
     for (const cluster of clusters) {
-      const members = subtreeMembers(cluster);
-      const pulls = members.map((id) => pullOf(id, pos)).filter((value) => value != null);
-      if (!pulls.length) continue;
-      const value = pulls.reduce((sum, item) => sum + item, 0) / pulls.length;
+      const value = averagePull(subtreeMembers(cluster), pos);
       const home = homeOf.get(cluster);
-      if (home) bias.set(home, value);
+      if (home && value != null) bias.set(home, value);
     }
     rootList = rootList.slice().sort((a, b) => {
       const pull = (cluster) => {
         const members = subtreeMembers(cluster);
-        const pulls = members.map((id) => pullOf(id, pos)).filter((value) => value != null);
-        if (pulls.length) return pulls.reduce((sum, value) => sum + value, 0) / pulls.length;
-        return pos.get(members[0]) ?? 0;
+        return averagePull(members, pos) ?? pos.get(members[0]) ?? 0;
       };
       return pull(a) - pull(b) || order.get(a.members[0]) - order.get(b.members[0]);
     });
