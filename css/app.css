@@ -166,6 +166,8 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
 }
 #viewport.panning { cursor: grabbing; }
 #world { position: absolute; top: 0; left: 0; transform-origin: 0 0; }
+/* Dragging to pan should never select the names on the cards. */
+#viewport, #viewport * { -webkit-user-select: none; user-select: none; -webkit-touch-callout: none; }
 #edges { position: absolute; inset: 0; overflow: visible; pointer-events: none; }
 .card {
   position: absolute;
