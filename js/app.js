@@ -1,5 +1,6 @@
 import { sample } from "../data/sample.js";
 import { layoutTree, LAYOUT } from "./layout.js";
+import { relationTo } from "./relation.js";
 import { connectorPaths } from "./geometry.js";
 import {
   applyPersonDraft,
@@ -47,6 +48,8 @@ const importer = document.querySelector("#importer");
 
 let draft = null;
 let pendingImport = null;
+let leafletMap = null;
+let markersLayer = null;
 let searchIndex = -1;
 
 function el(tag, attrs = {}, children = []) {
@@ -178,6 +181,7 @@ function renderTree(refit) {
   }
   applyView();
   renderStatus();
+  if (leafletMap && !document.querySelector("#map-view").hidden) ensureMap();
 }
 
 function applyView() {
@@ -320,6 +324,7 @@ function renderPanel() {
     el("div", { class: "panel-head" }, [
       el("div", {}, [
         el("h2", { id: "panel-name", text: fullName }),
+        el("p", { class: "relation", text: `Relation to me: ${relationTo(state.doc, person.id)}` }),
         person.confirmed === false ? el("span", { class: "tag", text: "Unconfirmed" }) : null,
       ]),
       el("button", { type: "button", class: "icon", "aria-label": "Close", onclick: closePanel, text: "×" }),
@@ -327,6 +332,7 @@ function renderPanel() {
     el("div", { class: "panel-body" }, [
       person.birthSurname ? el("p", { class: "meta", text: `Maiden name: ${person.birthSurname}` }) : null,
       born || died ? el("p", { class: "meta", text: [born, died].filter(Boolean).join(" · ") }) : null,
+      person.birthplace ? el("p", { class: "meta", text: birthplaceLine(person) }) : null,
       places.length ? el("section", { class: "section" }, [
         el("h3", { text: "Places" }),
         ...places.map((place) => el("p", { text: place })),
@@ -759,6 +765,97 @@ async function loadSeed() {
   return { doc: normalize(sample), origin: "sample" };
 }
 
+function birthplaceLine(person) {
+  const approximate = person.birthplacePrecision && person.birthplacePrecision !== "city";
+  return `Birthplace: ${person.birthplace}${approximate ? " (approximate)" : ""}`;
+}
+
+function showView(mode) {
+  const mapView = document.querySelector("#map-view");
+  const tree = document.querySelector("#viewport");
+  mapView.hidden = mode !== "map";
+  tree.hidden = mode !== "tree";
+  document.querySelector("#tab-tree").classList.toggle("on", mode === "tree");
+  document.querySelector("#tab-tree").setAttribute("aria-selected", mode === "tree" ? "true" : "false");
+  document.querySelector("#tab-map").classList.toggle("on", mode === "map");
+  document.querySelector("#tab-map").setAttribute("aria-selected", mode === "map" ? "true" : "false");
+  if (mode === "map") {
+    closePanel();
+    ensureMap();
+    setTimeout(() => leafletMap && leafletMap.invalidateSize(), 60);
+  }
+}
+
+function knownBirthplaces() {
+  return state.doc.people.filter((person) => person.birthplace && person.birthplaceLat != null && person.birthplaceLon != null);
+}
+
+function ensureMap() {
+  const coverage = document.querySelector("#map-coverage");
+  const known = knownBirthplaces();
+  coverage.textContent = `${known.length} of ${state.doc.people.length} people have a known birthplace`;
+  if (!window.L) {
+    coverage.textContent += ". The map could not be loaded.";
+    return;
+  }
+  if (!leafletMap) {
+    leafletMap = window.L.map("map");
+    window.L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+      maxZoom: 18,
+      attribution: '&copy; OpenStreetMap',
+    }).addTo(leafletMap);
+    markersLayer = window.L.layerGroup().addTo(leafletMap);
+  }
+  markersLayer.clearLayers();
+  const groups = new Map();
+  for (const person of known) {
+    const key = `${Number(person.birthplaceLat).toFixed(5)},${Number(person.birthplaceLon).toFixed(5)}`;
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(person);
+  }
+  const bounds = [];
+  for (const people of groups.values()) {
+    const first = people[0];
+    const approximate = people.some((person) => person.birthplacePrecision && person.birthplacePrecision !== "city");
+    const size = people.length > 1 ? 16 : 12;
+    const icon = window.L.divIcon({
+      className: "",
+      html: `<span class="birth-dot${approximate ? " approx" : ""}" style="display:block;width:${size}px;height:${size}px;box-sizing:border-box"></span>`,
+      iconSize: [size, size],
+      iconAnchor: [size / 2, size / 2],
+    });
+    const marker = window.L.marker([first.birthplaceLat, first.birthplaceLon], { icon, title: first.birthplace });
+    marker.on("click", () => showPlace(people));
+    marker.addTo(markersLayer);
+    bounds.push([first.birthplaceLat, first.birthplaceLon]);
+  }
+  if (bounds.length) leafletMap.fitBounds(bounds, { padding: [28, 28], maxZoom: 6 });
+  else leafletMap.setView([39.8, -98.6], 3);
+}
+
+function showPlace(people) {
+  const box = document.querySelector("#map-people");
+  const approximate = people.some((person) => person.birthplacePrecision && person.birthplacePrecision !== "city");
+  box.hidden = false;
+  const rows = people.slice().sort((a, b) => personLabel(a).localeCompare(personLabel(b))).map((person) => {
+    const year = String(person.birthDate || "").slice(0, 4);
+    return el("li", {}, el("button", {
+      type: "button",
+      class: "place-person",
+      text: `${personLabel(person)}${year ? `, b. ${year}` : ""} · ${relationTo(state.doc, person.id)}`,
+      onclick: () => {
+        showView("tree");
+        selectPerson(person.id);
+      },
+    }));
+  });
+  box.replaceChildren(...[
+    el("h3", { text: people[0].birthplace }),
+    approximate ? el("p", { class: "approx", text: `Approximate (${people[0].birthplacePrecision || "broad"} level)` }) : null,
+    el("ul", {}, rows),
+  ].filter(Boolean));
+}
+
 function bind() {
   showUnconfirmed.checked = state.showUnconfirmed;
   showUnconfirmed.addEventListener("change", () => {
@@ -767,6 +864,8 @@ function bind() {
     if (!state.showUnconfirmed && personById(state.selectedId)?.confirmed === false) closePanel();
     renderTree(false);
   });
+  document.querySelector("#tab-tree").addEventListener("click", () => showView("tree"));
+  document.querySelector("#tab-map").addEventListener("click", () => showView("map"));
   document.querySelector("#add-person").addEventListener("click", () => openEditor(null));
   document.querySelector("#export-json").addEventListener("click", exportJson);
   document.querySelector("#reset-tree").addEventListener("click", () => {

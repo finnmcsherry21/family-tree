@@ -83,8 +83,10 @@ export function layoutTree(doc, options = {}) {
     const center = cluster.members.slice().sort((a, b) => (
       marriagesOf.get(b).length - marriagesOf.get(a).length || order.get(a) - order.get(b)
     ))[0];
-    const left = [];
-    const right = [];
+    // Insert each partner immediately beside the person they are with. A later partner on
+    // the same side sits closest, which pushes an earlier one outward, so a couple stays
+    // adjacent even when someone in the row has a third partner.
+    const row = [center];
     const side = new Map([[center, 0]]);
     const queue = [center];
     while (queue.length) {
@@ -96,16 +98,18 @@ export function layoutTree(doc, options = {}) {
       for (const item of next) {
         let s = side.get(id);
         if (s === 0) {
+          const leftCount = row.filter((personId) => side.get(personId) < 0).length;
+          const rightCount = row.length - 1 - leftCount;
           s = item.ended ? -1 : 1;
-          if (s === 1 && right.length > left.length && !next.some((n) => n.ended)) s = -1;
+          if (s === 1 && rightCount > leftCount && !next.some((candidate) => candidate.ended && !side.has(candidate.other))) s = -1;
         }
         side.set(item.other, s);
-        if (s < 0) left.unshift(item.other);
-        else right.push(item.other);
+        const index = row.indexOf(id);
+        row.splice(s < 0 ? index : index + 1, 0, item.other);
         queue.push(item.other);
       }
     }
-    cluster.row = [...left, center, ...right];
+    cluster.row = row;
   }
 
   // ---- Generations: children below parents, partners on the same row ----

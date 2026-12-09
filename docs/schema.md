@@ -67,6 +67,9 @@ Version 1. Dates use `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`. Unknown dates are empty
 | `birthDate`, `deathDate` | Partial dates are allowed. Leave death empty for a living person. |
 | `confirmed` | `true` when this person is tied into the family by blood or partnership. `false` hides them until **Show unconfirmed** is on. Omitted means confirmed. |
 | `notes` | Free text. |
+| `birthplace` | Place of birth, only when it is known. Empty means unknown. |
+| `birthplaceLat`, `birthplaceLon` | Coordinates for that place. `null` when the place is unknown. |
+| `birthplacePrecision` | `city`, `county`, `state`, or `country`. County, state, and country are approximate. |
 | `links` | External records. Each link has `type`, `label`, and `url`. |
 
 Link `type` is one of:

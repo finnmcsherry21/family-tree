@@ -126,6 +126,12 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
 .search-results button:hover, .search-results button[aria-selected="true"] { background: #f4ecdf; }
 .search-results small { display: block; color: var(--muted); }
 
+.tabs { display: flex; gap: 4px; background: #efe4d4; border-radius: 999px; padding: 3px; }
+.tab {
+  border: 0; background: transparent; color: var(--ink); border-radius: 999px;
+  padding: 7px 14px; font: inherit; cursor: pointer;
+}
+.tab.on { background: var(--card, #fffaf4); box-shadow: 0 1px 2px rgba(70, 42, 20, 0.12); }
 .tools { display: flex; align-items: center; gap: 8px; margin-left: auto; flex-wrap: wrap; justify-content: flex-end; }
 .tools button, .dialog-foot button, .zoom button {
   border: 1px solid var(--line);
@@ -154,6 +160,27 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
   font-size: 13px;
 }
 
+#map-view {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background: #e7efe4;
+}
+#map-view[hidden] { display: none; }
+#map { flex: 1; min-height: 240px; }
+.map-coverage { margin: 0; padding: 8px 16px; color: var(--muted); font-size: 13px; }
+#map-people { max-height: 42%; overflow: auto; background: #fffaf4; border-top: 1px solid var(--line); padding: 10px 16px 16px; }
+#map-people h3 { margin: 0 0 4px; font-size: 1rem; }
+#map-people .approx { color: #8a5a2b; font-weight: 600; }
+#map-people ul { list-style: none; margin: 8px 0 0; padding: 0; }
+#map-people button.place-person {
+  display: block; width: 100%; text-align: left; background: transparent; border: 0;
+  border-bottom: 1px solid var(--line); padding: 10px 0; font: inherit; cursor: pointer; color: inherit;
+}
+.birth-dot { background: #2f6f4e; border: 2px solid #173828; border-radius: 50%; }
+.birth-dot.approx { background: transparent; }
+.relation { margin: 4px 0 0; color: #6b4a2e; font-weight: 650; }
 #viewport {
   position: relative;
   flex: 1;

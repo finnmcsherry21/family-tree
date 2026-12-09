@@ -208,7 +208,23 @@ export function normalizePerson(raw) {
     confirmed: normConfirmed(person.confirmed, true),
     notes: asString(person.notes),
     links,
+    birthplace: asString(person.birthplace) === "unknown" ? "" : asString(person.birthplace),
+    birthplaceLat: coordOrNull(person.birthplaceLat),
+    birthplaceLon: coordOrNull(person.birthplaceLon),
+    birthplacePrecision: normPrecision(person.birthplacePrecision),
   };
+}
+
+function coordOrNull(value) {
+  if (value === null || value === undefined || value === "") return null;
+  const number = Number(value);
+  return Number.isFinite(number) ? number : null;
+}
+
+function normPrecision(value) {
+  const precision = asString(value).toLowerCase();
+  if (precision === "city" || precision === "county" || precision === "state" || precision === "country") return precision;
+  return "";
 }
 
 export function normalizeMarriage(raw) {
@@ -421,6 +437,10 @@ export function applyPersonDraft(doc, draft) {
     person.confirmed = incoming.confirmed;
     person.notes = incoming.notes;
     person.links = incoming.links;
+    person.birthplace = incoming.birthplace;
+    person.birthplaceLat = incoming.birthplaceLat;
+    person.birthplaceLon = incoming.birthplaceLon;
+    person.birthplacePrecision = incoming.birthplacePrecision;
   }
   const id = person.id;
 

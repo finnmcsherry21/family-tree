@@ -6,6 +6,7 @@
   <meta name="color-scheme" content="light">
   <title>Kindred</title>
   <link rel="stylesheet" href="css/app.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
 </head>
 <body>
   <div id="app">
@@ -22,6 +23,10 @@
         <input id="search" type="search" placeholder="Search names…" autocomplete="off" spellcheck="false">
         <div id="search-results" class="search-results" hidden></div>
       </div>
+      <div class="tabs" role="tablist">
+        <button type="button" id="tab-tree" class="tab on" role="tab" aria-selected="true">Tree</button>
+        <button type="button" id="tab-map" class="tab" role="tab" aria-selected="false">Map</button>
+      </div>
       <div class="tools">
         <label class="check" for="show-unconfirmed">
           <input id="show-unconfirmed" type="checkbox">
@@ -35,6 +40,11 @@
     </header>
     <p id="banner" class="banner" hidden></p>
     <p id="status-line" class="status-line"></p>
+    <section id="map-view" hidden>
+      <p id="map-coverage" class="map-coverage"></p>
+      <div id="map"></div>
+      <div id="map-people" hidden></div>
+    </section>
     <main id="viewport">
       <div id="world"></div>
       <div class="hud">
@@ -95,6 +105,7 @@
       </div>
     </form>
   </dialog>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
   <script type="module" src="js/app.js"></script>
 </body>
 </html>

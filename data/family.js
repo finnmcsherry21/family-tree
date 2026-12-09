@@ -15,20 +15,28 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-XTZ6Z",
       "firstName": "Kelli",
       "lastName": "McSherry",
       "displayName": "Kelli McSherry",
-      "birthSurname": "",
+      "birthSurname": "Davis",
       "sex": "female",
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-START",
@@ -41,7 +49,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-G4MKU",
@@ -54,7 +66,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-BY9MG",
@@ -78,7 +94,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/216910989"
         }
-      ]
+      ],
+      "birthplace": "Carbondale, Jackson County, Illinois, USA",
+      "birthplaceLat": 37.7274692,
+      "birthplaceLon": -89.216655,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-WI0WM",
@@ -102,7 +122,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-XMO7X",
@@ -121,7 +145,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-OW068",
@@ -140,7 +168,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-SJFUZ",
@@ -159,7 +191,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-ZXRTU",
@@ -178,7 +214,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-Z9YVT",
@@ -197,7 +237,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-IOZMY",
@@ -210,7 +254,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "Worked at Microsoft. Divorced from Kevin McSherry.",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-YF0TC",
@@ -229,7 +277,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-OTPAY",
@@ -248,7 +300,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-GM475",
@@ -267,7 +323,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-D3BQ6",
@@ -301,7 +361,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/111448803"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-PRKVV",
@@ -335,7 +399,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/111452761"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-VYI1B",
@@ -354,7 +422,11 @@ export const family = {
           "label": "1950 census",
           "url": "https://1950census.archives.gov"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-PSI7K",
@@ -373,7 +445,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "Palermo, Butte County, California, USA",
+      "birthplaceLat": 39.4283755,
+      "birthplaceLon": -121.5383026,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-RNVUE",
@@ -392,7 +468,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/robert-davis/june-2020"
         }
-      ]
+      ],
+      "birthplace": "Liberal, Seward County, Kansas, USA",
+      "birthplaceLat": 37.0398062,
+      "birthplaceLon": -100.9222517,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-YAP1B",
@@ -411,7 +491,11 @@ export const family = {
           "label": "Obituary (Bellingham Herald, 1978)",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathsDavis.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-TKBXR",
@@ -430,7 +514,11 @@ export const family = {
           "label": "Obituary (Bellingham Herald, 1993)",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathsDavis.htm"
         }
-      ]
+      ],
+      "birthplace": "Pearl, Oklahoma, USA",
+      "birthplaceLat": 34.9550817,
+      "birthplaceLon": -97.2684063,
+      "birthplacePrecision": "state"
     },
     {
       "id": "fe-O2BSG",
@@ -449,7 +537,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.wvgazettemail.com/news/eloise-davis-meads/article_1829a096-29ac-5eac-9a56-b5d6cf2edc79.html"
         }
-      ]
+      ],
+      "birthplace": "Gardner, Johnson County, Kansas, USA",
+      "birthplaceLat": 38.8109254,
+      "birthplaceLon": -94.9272958,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-A9L05",
@@ -468,7 +560,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://wagenweb.org/whatcom/wgsobits/deathscre_cro.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-YGR8L",
@@ -487,7 +583,11 @@ export const family = {
           "label": "Parents' obituaries",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathsDavis.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-VT6BO",
@@ -506,7 +606,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://bonneywatson.com/obituary/dwight-edward-davis/"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-NG4WK",
@@ -519,7 +623,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-JRUWL",
@@ -528,17 +636,26 @@ export const family = {
       "displayName": "Peter Harry Ronsse Jr.",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "1916",
+      "birthDate": "1916-03-24",
       "deathDate": "1992",
       "confirmed": true,
-      "notes": "",
+      "notes": "Born in Bangor, Butte County, California; son of Peter H. Ronsse and Emily R. Rotterdam (SSA NUMIDENT). Army 1944–46 and 1947–48. NUMIDENT gives death in Aug 1992 (last residence ZIP 95901, Marysville); VA BIRLS gives 18 Feb 1992, so only the year is kept.",
       "links": [
         {
           "type": "source",
           "label": "SS records",
           "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT & VA BIRLS (SortedByName) – Peter H. Ronsse Jr.",
+          "url": "https://sortedbyname.com/letter_r/ronsse/index_2.html"
         }
-      ]
+      ],
+      "birthplace": "Bangor, Butte County, California, USA",
+      "birthplaceLat": 39.379215,
+      "birthplaceLon": -121.4014486,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-OT3QN",
@@ -547,17 +664,26 @@ export const family = {
       "displayName": "Irene Cleo Ronsse",
       "birthSurname": "Edwards",
       "sex": "female",
-      "birthDate": "1916",
-      "deathDate": "1995",
+      "birthDate": "1916-02-13",
+      "deathDate": "1995-12-04",
       "confirmed": true,
-      "notes": "",
+      "notes": "Born in Oklahoma; her SSA record gives both McAlester and Stuart (Hughes County) as birthplace. Daughter of Eddie E. Edwards and Emma E. Henley. Also recorded as Irene Edwards Butler. Last residence ZIP 95966 (Oroville, CA).",
       "links": [
         {
           "type": "source",
           "label": "SS records",
           "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Irene Cleo Ronsse",
+          "url": "https://sortedbyname.com/letter_r/ronsse/index_1.html"
         }
-      ]
+      ],
+      "birthplace": "Oklahoma, USA (record gives both McAlester and Stuart, Hughes County)",
+      "birthplaceLat": 34.9550817,
+      "birthplaceLon": -97.2684063,
+      "birthplacePrecision": "state"
     },
     {
       "id": "fe-YK45S",
@@ -569,14 +695,18 @@ export const family = {
       "birthDate": "1941-01-26",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Born in Palermo, California. Twin sister of Karen.",
+      "notes": "Born in Palermo, California. Twin sister of Karen. Twin of Karen; daughter of Pete and Irene (Edwards) Ronsse (Karen's obituary).",
       "links": [
         {
           "type": "source",
           "label": "Karen Boyd obituary",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "Palermo, Butte County, California, USA",
+      "birthplaceLat": 39.4283755,
+      "birthplaceLon": -121.5383026,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-NPNI4",
@@ -588,7 +718,7 @@ export const family = {
       "birthDate": "1916-11-10",
       "deathDate": "1996-07-28",
       "confirmed": true,
-      "notes": "LTJG, U.S. Navy, World War II. Buried at Mount Evergreen Cemetery, Millstadt, Illinois.",
+      "notes": "LTJG, U.S. Navy, World War II. Buried at Mount Evergreen Cemetery, Millstadt, Illinois. Born in Du Quoin, Perry County, Illinois; son of Bernard T. (\"Barney\") McSherry and Philomena (\"Minnie\") Metten (SSA NUMIDENT). Navy service 15 Jan 1944 – 15 Jan 1946 (VA BIRLS).",
       "links": [
         {
           "type": "findagrave",
@@ -599,8 +729,17 @@ export const family = {
           "type": "source",
           "label": "Belleville News-Democrat obituary index",
           "url": "https://stclair-ilgs.org/collections/newspaper/indexes/bnd-1994-2001-m/"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Bernard P. McSherry 1916",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_5.html"
         }
-      ]
+      ],
+      "birthplace": "Du Quoin, Perry County, Illinois, USA",
+      "birthplaceLat": 38.0114393,
+      "birthplaceLon": -89.2361935,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-NAK73",
@@ -624,7 +763,11 @@ export const family = {
           "label": "Belleville News-Democrat obituary index",
           "url": "https://stclair-ilgs.org/collections/newspaper/indexes/bnd-1994-2001-m/"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-MZUO9",
@@ -643,7 +786,11 @@ export const family = {
           "label": "1950 census",
           "url": "https://1950census.archives.gov"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-YXZPN",
@@ -662,7 +809,11 @@ export const family = {
           "label": "1950 census",
           "url": "https://1950census.archives.gov"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-G14EH",
@@ -696,7 +847,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/322539990"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-GZIQN",
@@ -715,7 +870,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-SCZFV",
@@ -734,7 +893,11 @@ export const family = {
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-ZX3FJ",
@@ -747,7 +910,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-L0JI0",
@@ -760,7 +927,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-MJHDZ",
@@ -773,7 +944,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-SDXNM",
@@ -786,7 +961,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-EB26N",
@@ -799,7 +978,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-K8IAJ",
@@ -812,7 +995,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-PKGIP",
@@ -825,7 +1012,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-ZH4ZM",
@@ -838,7 +1029,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-EE3VZ",
@@ -851,7 +1046,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-V1NZG",
@@ -864,7 +1063,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-TSU5E",
@@ -877,7 +1080,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-BHS28",
@@ -890,7 +1097,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-LU6Q5",
@@ -903,7 +1114,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-SWDP0",
@@ -916,7 +1131,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-TWKN3",
@@ -929,7 +1148,11 @@ export const family = {
       "deathDate": "",
       "confirmed": false,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-MQ5PD",
@@ -942,7 +1165,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-TALKP",
@@ -955,7 +1182,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-SJUEM",
@@ -968,7 +1199,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-JL33B",
@@ -981,7 +1216,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-RHXG6",
@@ -994,7 +1233,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-XPHKX",
@@ -1007,7 +1250,11 @@ export const family = {
       "deathDate": "1989",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-P6SI3",
@@ -1026,7 +1273,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://wagenweb.org/whatcom/wgsobits/deathscre_cro.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-VXF14",
@@ -1039,7 +1290,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-KXEOJ",
@@ -1052,7 +1307,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-JL4VV",
@@ -1065,7 +1324,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-E4JZW",
@@ -1078,7 +1341,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-FCKYN",
@@ -1091,7 +1358,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-K308S",
@@ -1104,7 +1375,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-GHLKP",
@@ -1117,7 +1392,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-DW64H",
@@ -1130,7 +1409,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-C84KK",
@@ -1143,7 +1426,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "Called Maggie in Dwight Davis's obituary.",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-PRDMH",
@@ -1156,7 +1443,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-Y71LC",
@@ -1169,7 +1460,11 @@ export const family = {
       "deathDate": "",
       "confirmed": false,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-TPB5A",
@@ -1182,7 +1477,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-F1K9V",
@@ -1195,7 +1494,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-RJV23",
@@ -1219,7 +1522,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/284405238"
         }
-      ]
+      ],
+      "birthplace": "Lebanon, Wilson County, Tennessee, USA",
+      "birthplaceLat": 36.2079779,
+      "birthplaceLon": -86.2910945,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-EVT18",
@@ -1238,7 +1545,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-LW397",
@@ -1251,7 +1562,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-HIOUQ",
@@ -1264,7 +1579,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-DTM2M",
@@ -1277,7 +1596,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-II8IH",
@@ -1290,7 +1613,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-HUETX",
@@ -1303,7 +1630,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-KC54N",
@@ -1316,7 +1647,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-HCY0X",
@@ -1329,7 +1664,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-CMQDT",
@@ -1342,7 +1681,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-XILCU",
@@ -1355,7 +1698,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-B69EA",
@@ -1368,7 +1715,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-L3GQP",
@@ -1381,7 +1732,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-TGHMD",
@@ -1394,7 +1749,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-LQ3WS",
@@ -1413,7 +1772,11 @@ export const family = {
           "label": "Wanda Yelle obituary",
           "url": "https://www.patrickquinnfuneralsandcremations.com/obituaries/Wanda-W-Yelle?obId=43020853"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-SCQNL",
@@ -1432,7 +1795,11 @@ export const family = {
           "label": "Wanda Yelle obituary",
           "url": "https://www.patrickquinnfuneralsandcremations.com/obituaries/Wanda-W-Yelle?obId=43020853"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-IO971",
@@ -1445,7 +1812,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-Q2EVS",
@@ -1464,7 +1835,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-M860Q",
@@ -1477,7 +1852,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "Of Williamstown (2026). Gerard's obituary calls Gary Fuls her partner.",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-LIU5W",
@@ -1490,7 +1869,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-VHNGE",
@@ -1503,7 +1886,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-E61QI",
@@ -1516,7 +1903,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-GGU7R",
@@ -1529,7 +1920,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-LV18Z",
@@ -1542,7 +1937,11 @@ export const family = {
       "deathDate": "",
       "confirmed": true,
       "notes": "",
-      "links": []
+      "links": [],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-K5GGM",
@@ -1561,7 +1960,11 @@ export const family = {
           "label": "Wanda Yelle obituary",
           "url": "https://www.patrickquinnfuneralsandcremations.com/obituaries/Wanda-W-Yelle?obId=43020853"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-N619K",
@@ -1580,7 +1983,11 @@ export const family = {
           "label": "Wanda Yelle obituary",
           "url": "https://www.patrickquinnfuneralsandcremations.com/obituaries/Wanda-W-Yelle?obId=43020853"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-CQK9L",
@@ -1599,7 +2006,11 @@ export const family = {
           "label": "Gerard Yelle obituary",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-MTW23",
@@ -1618,7 +2029,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "fe-J26RO",
@@ -1637,7 +2052,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-betty-davis",
@@ -1656,7 +2075,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "Joliet, Will County, Illinois, USA",
+      "birthplaceLat": 41.5263603,
+      "birthplaceLon": -88.0840212,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-harry-smith",
@@ -1675,7 +2098,11 @@ export const family = {
           "label": "Olive Davis obituary",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathsDavis.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-etta-smith",
@@ -1694,7 +2121,11 @@ export const family = {
           "label": "Olive Davis obituary",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathsDavis.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-mae-spence",
@@ -1713,7 +2144,11 @@ export const family = {
           "label": "Olive Davis obituary",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathsDavis.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-judy-greenleaf",
@@ -1732,7 +2167,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.wvgazettemail.com/news/eloise-davis-meads/article_1829a096-29ac-5eac-9a56-b5d6cf2edc79.html"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-jim-meads",
@@ -1751,7 +2190,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.wvgazettemail.com/news/eloise-davis-meads/article_1829a096-29ac-5eac-9a56-b5d6cf2edc79.html"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-hugh-richardson",
@@ -1770,7 +2213,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-andy-richardson",
@@ -1794,7 +2241,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/robert-davis/june-2020"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-patrick-richardson",
@@ -1813,7 +2264,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-catherine-richardson",
@@ -1832,7 +2287,11 @@ export const family = {
           "label": "Obituary",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-arthur-yelle",
@@ -1856,7 +2315,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/111448671"
         }
-      ]
+      ],
+      "birthplace": "St. Thomas, Elgin County, Ontario, Canada",
+      "birthplaceLat": 42.779022,
+      "birthplaceLon": -81.1929882,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-alma-yelle",
@@ -1880,7 +2343,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/111448613"
         }
-      ]
+      ],
+      "birthplace": "Shefford, Quebec, Canada",
+      "birthplaceLat": 45.4322322,
+      "birthplaceLon": -72.6674126,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-thomas-spillane",
@@ -1904,7 +2371,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/127652107"
         }
-      ]
+      ],
+      "birthplace": "County Cork, Ireland",
+      "birthplaceLat": 51.9175359,
+      "birthplaceLon": -8.5859773,
+      "birthplacePrecision": "county"
     },
     {
       "id": "obit-ellen-spillane",
@@ -1928,7 +2399,11 @@ export const family = {
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/127652182"
         }
-      ]
+      ],
+      "birthplace": "County Wexford, Ireland",
+      "birthplaceLat": 52.4601875,
+      "birthplaceLon": -6.6065155,
+      "birthplacePrecision": "county"
     },
     {
       "id": "obit-peter-ronsse-sr",
@@ -1947,7 +2422,11 @@ export const family = {
           "label": "SS records",
           "url": "https://sortedbyname.com/letter_r/ronsse.html"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-emily-ronsse",
@@ -1971,7 +2450,11 @@ export const family = {
           "label": "1950 census",
           "url": "https://1950census.archives.gov"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-eddie-edwards",
@@ -1990,7 +2473,11 @@ export const family = {
           "label": "SS records",
           "url": "https://sortedbyname.com/letter_r/ronsse.html"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-emma-edwards",
@@ -2009,7 +2496,11 @@ export const family = {
           "label": "SS records",
           "url": "https://sortedbyname.com/letter_r/ronsse.html"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-phil-boyd",
@@ -2028,7 +2519,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-jeff-boyd",
@@ -2047,7 +2542,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-kim-boyd",
@@ -2066,7 +2565,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-shawn-boyd",
@@ -2085,26 +2588,39 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-terri",
       "firstName": "Terri",
-      "lastName": "",
-      "displayName": "Terri",
+      "lastName": "Durst",
+      "displayName": "Terri Leann Durst",
       "birthSurname": "",
       "sex": "female",
       "birthDate": "",
-      "deathDate": "",
+      "deathDate": "2005-07-11",
       "confirmed": true,
-      "notes": "Daughter of Karen; died before her. Father and surname not given in the obituary.",
+      "notes": "Daughter of Karen; died before her. Father and surname not given in the obituary. SSA NUMIDENT: Terri Leann Durst, born 1 May 1961 (one form says 1962) in Portland, Multnomah County, Oregon, daughter of Karen Y. Ronsse and Dennis N. Durst; died 11 Jul 2005, last residence ZIP 98101 (Seattle). Matches Karen's 2021 obituary, which says her daughter Terri died before her. Finn's half-aunt.",
       "links": [
         {
           "type": "source",
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Karen Y. Ronsse / Terri L. Durst",
+          "url": "https://sortedbyname.com/letter_r/ronsse/index_2.html"
         }
-      ]
+      ],
+      "birthplace": "Portland, Multnomah County, Oregon, USA",
+      "birthplaceLat": 45.5202471,
+      "birthplaceLon": -122.674194,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-barbara-ladd",
@@ -2123,7 +2639,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-pete-ronsse",
@@ -2142,7 +2662,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-don-ronsse",
@@ -2161,7 +2685,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-norman-crosby",
@@ -2180,7 +2708,11 @@ export const family = {
           "label": "Source",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathscre_cro.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-sandra-cook",
@@ -2199,7 +2731,11 @@ export const family = {
           "label": "Source",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathscre_cro.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-barbara-crosby",
@@ -2218,7 +2754,11 @@ export const family = {
           "label": "Source",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathscre_cro.htm"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-james-dunn",
@@ -2237,7 +2777,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-marguerite-dunn",
@@ -2256,7 +2800,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-priscilla-richardson",
@@ -2275,7 +2823,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-sarah-berg",
@@ -2294,7 +2846,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-spencer-richardson",
@@ -2313,7 +2869,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-grace-fix",
@@ -2332,7 +2892,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-palmer-fix",
@@ -2351,7 +2915,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/betty-davis/february-2026"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-hormidas-yelle",
@@ -2363,14 +2931,23 @@ export const family = {
       "birthDate": "1858-06",
       "deathDate": "1934-03-05",
       "confirmed": true,
-      "notes": "Born in Saint-Philémon, Quebec. Died in Taunton, Massachusetts.",
+      "notes": "Born in Saint-Philémon, Quebec. Died in Taunton, Massachusetts. Son of Joseph (Diel) Yelle and Marie Eulalie Beaulieu. Married Rosanna Petelle 26 Jul 1879 in Taunton. In Alfred, Prescott Co., Ontario in 1891; Taunton in 1900 and 1910; Raynham, MA in 1920 and 1930 (census, per WikiTree).",
       "links": [
         {
           "type": "source",
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/111449206"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Hormidas Yelle, cites 1879 Taunton marriage record (child of Joseph & Eulalie)",
+          "url": "https://www.wikitree.com/wiki/Yelle-71"
         }
-      ]
+      ],
+      "birthplace": "Saint-Philémon, Chaudière-Appalaches, Quebec, Canada",
+      "birthplaceLat": 46.682892,
+      "birthplaceLon": -70.454636,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-rosenna-yelle",
@@ -2382,14 +2959,18 @@ export const family = {
       "birthDate": "1857-08-16",
       "deathDate": "1939-06-27",
       "confirmed": true,
-      "notes": "Born in Saint-Philémon, Quebec. Died in Taunton, Massachusetts.",
+      "notes": "Born in Saint-Philémon, Quebec. Died in Taunton, Massachusetts. Find a Grave: daughter of Regis & Peladie (Gervais) Petelle. Married Hormidas Yelle 26 Jul 1879 in Taunton.",
       "links": [
         {
           "type": "source",
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/111449532"
         }
-      ]
+      ],
+      "birthplace": "Saint-Philémon, Chaudière-Appalaches, Quebec, Canada",
+      "birthplaceLat": 46.682892,
+      "birthplaceLon": -70.454636,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-damien-neveux",
@@ -2408,7 +2989,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/111382863"
         }
-      ]
+      ],
+      "birthplace": "Saint-Gabriel (de-Rimouski), Bas-Saint-Laurent, Quebec, Canada",
+      "birthplaceLat": 48.422821,
+      "birthplaceLon": -68.174286,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-lea-neveux",
@@ -2420,14 +3005,18 @@ export const family = {
       "birthDate": "1862-09-12",
       "deathDate": "1959-11-07",
       "confirmed": true,
-      "notes": "Born in Canada. Died in Taunton, Massachusetts.",
+      "notes": "Born in Canada. Died in Taunton, Massachusetts. Her 7 Jun 1884 Taunton marriage record names her parents as Louis & Martha; the Find a Grave memorial gives Louis & Martine (Perrier) Maynard. Damien's parents are named there as Damien & Rose.",
       "links": [
         {
           "type": "source",
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/111384379"
         }
-      ]
+      ],
+      "birthplace": "Canada",
+      "birthplaceLat": 61.0666922,
+      "birthplaceLon": -107.991707,
+      "birthplacePrecision": "country"
     },
     {
       "id": "obit-loretta-conroy",
@@ -2439,7 +3028,7 @@ export const family = {
       "birthDate": "1908-05-16",
       "deathDate": "1997-03-09",
       "confirmed": true,
-      "notes": "Born in Taunton, Massachusetts. Married James Leo Conroy (1902–1990).",
+      "notes": "Born in Taunton, Massachusetts. Married James Leo Conroy (1902–1990). Children include James \"Leo\" Conroy (1940–2015) and Janet (Conroy) Dooley.",
       "links": [
         {
           "type": "source",
@@ -2451,7 +3040,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.currentobituary.com/obit/113267"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-yvette-demers",
@@ -2475,7 +3068,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.currentobituary.com/obit/113267"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-viola-heffren",
@@ -2499,7 +3096,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.currentobituary.com/obit/113267"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-albert-yelle",
@@ -2523,7 +3124,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.currentobituary.com/obit/113267"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-raymond-yelle",
@@ -2535,7 +3140,7 @@ export const family = {
       "birthDate": "1919-08-14",
       "deathDate": "2012-08-04",
       "confirmed": true,
-      "notes": "Born in Taunton, Massachusetts. Died in Dorchester, Boston. Married Louise E. Dufour for 72 years; five children.",
+      "notes": "Born in Taunton, Massachusetts. Died in Dorchester, Boston. Married Louise E. Dufour for 72 years; five children. Obituary (2012) lists 3 sons, 2 daughters, 16 grandchildren. Army, 343rd Infantry Regiment, WWII. Note: currentobituary.com/obit/113267 is Raymond's obituary.",
       "links": [
         {
           "type": "source",
@@ -2547,7 +3152,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.currentobituary.com/obit/113267"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-helen-stringer",
@@ -2571,7 +3180,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.currentobituary.com/obit/113267"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-roger-yelle",
@@ -2595,7 +3208,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.currentobituary.com/obit/113267"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-john-spillane-sr",
@@ -2614,7 +3231,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/127652107"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-nora-spillane",
@@ -2633,7 +3254,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/127652107"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-john-wright",
@@ -2652,7 +3277,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/127652182"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-mary-wright",
@@ -2671,7 +3300,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/127652182"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-john-t-spillane",
@@ -2683,14 +3316,18 @@ export const family = {
       "birthDate": "1906-10-23",
       "deathDate": "1981-08-18",
       "confirmed": true,
-      "notes": "Born in Taunton, Massachusetts. Died in Harwich, Massachusetts. Married Ella May Flannery.",
+      "notes": "Born in Taunton, Massachusetts. Died in Harwich, Massachusetts. Married Ella May Flannery. Married Ella May Flannery in 1927; sons Thomas Joseph (1928–2011), John Francis \"Jack\" (1930–2020) and William.",
       "links": [
         {
           "type": "source",
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/210491097"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-nora-may-spillane",
@@ -2709,7 +3346,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/122609710"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-thomas-j-spillane-jr",
@@ -2721,14 +3362,18 @@ export const family = {
       "birthDate": "1913-05-06",
       "deathDate": "1971-11-22",
       "confirmed": true,
-      "notes": "Born in Taunton, Massachusetts. Married Evelyn M. Malone.",
+      "notes": "Born in Taunton, Massachusetts. Married Evelyn M. Malone. Wife Evelyn M. (Malone) Spillane; daughter Margaret Ann \"Peggy\" Demers (1941–2026).",
       "links": [
         {
           "type": "source",
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/127653006"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-robert-spillane",
@@ -2747,7 +3392,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/127652942"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-martha-page",
@@ -2766,7 +3415,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.findagrave.com/memorial/122064684"
         }
-      ]
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-evelyn-fuls",
@@ -2785,7 +3438,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-abaigeal-fuls",
@@ -2804,7 +3461,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-emmaline-fuls",
@@ -2823,7 +3484,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-addison-fuls",
@@ -2842,7 +3507,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-amanda-levesque",
@@ -2861,7 +3530,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-alexander-levesque",
@@ -2880,7 +3553,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-harold-watkins",
@@ -2899,7 +3576,11 @@ export const family = {
           "label": "Source",
           "url": "https://www.patrickquinnfuneralsandcremations.com/obituaries/Wanda-W-Yelle?obId=43020853"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     },
     {
       "id": "obit-mary-watkins",
@@ -2918,7 +3599,747 @@ export const family = {
           "label": "Source",
           "url": "https://www.patrickquinnfuneralsandcremations.com/obituaries/Wanda-W-Yelle?obId=43020853"
         }
-      ]
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-barney-t-mcsherry",
+      "firstName": "Barney",
+      "lastName": "McSherry",
+      "displayName": "Bernard Thomas \"Barney\" McSherry",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1889-08",
+      "deathDate": "1957",
+      "confirmed": true,
+      "notes": "Father of Bernard P. \"Barney\" McSherry (b. 1916, Du Quoin). SSA NUMIDENT for Bernard P. McSherry (SSN issued Illinois; b. 10 Nov 1916 DuQuoin, Perry Co.; d. 28 Jul 1996, last residence ZIP 62260 Millstadt) names parents Bernard T. McSherry and Philomena Metten. Find a Grave: Barney Thomas McSherry, 8 Aug 1889 – 1957, Sacred Heart Cemetery, Du Quoin (Sec./Lot D 7 5), beside Philomena (D 7 6). SSA claim record gives 18 Aug 1889 (day differs). Birthplace not found.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Bernard P. McSherry 1916",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_5.html"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave search – Barney Thomas McSherry, Sacred Heart Cemetery, Du Quoin",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Barney&lastname=McSherry"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Barney McSherry / Mary P. King",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_4.html"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-philomena-metten",
+      "firstName": "Philomena",
+      "lastName": "McSherry",
+      "displayName": "Philomena Bernadina \"Minnie\" McSherry (Metten)",
+      "birthSurname": "Metten",
+      "sex": "female",
+      "birthDate": "1887-07-29",
+      "deathDate": "1987-06-15",
+      "confirmed": true,
+      "notes": "Mother of Bernard P. \"Barney\" McSherry (b. 1916) per his SSA NUMIDENT record. Find a Grave: Philomena Bernadina \"Minnie\" Metten McSherry, 29 Jul 1887 – 15 Jun 1987, Sacred Heart Cemetery, Du Quoin (D 7 6), next to Barney Thomas McSherry. SSDI: Minnie McSherry, b. 28 Jul 1887, d. Jun 1987, last residence Joplin, MO (ZIP 64801). Birthplace not found.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Bernard P. McSherry 1916",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_5.html"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave search – Philomena Bernadina \"Minnie\" Metten McSherry",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Philomena&lastname=McSherry"
+        },
+        {
+          "type": "source",
+          "label": "SSDI (SortedByName) – Minnie McSherry 1887–1987",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_30.html"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-mary-pat-king",
+      "firstName": "Mary",
+      "lastName": "King",
+      "displayName": "Mary Patricia \"Mary Pat\" King (McSherry)",
+      "birthSurname": "McSherry",
+      "sex": "female",
+      "birthDate": "1923-10-11",
+      "deathDate": "2007-06-14",
+      "confirmed": true,
+      "notes": "Born in Du Quoin, Perry County, Illinois. SSA NUMIDENT names parents Barney McSherry and Minnie Metten (= Barney Thomas and Philomena \"Minnie\" McSherry). Died 14 Jun 2007, last residence Joplin, MO. Buried Conception, Nodaway County, Missouri (Find a Grave: Mary Patricia McSherry King). Sister of Bernard P. \"Barney\" McSherry.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Barney McSherry / Mary P. King",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_4.html"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave search – Mary Patricia McSherry King",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Mary%20Patricia&lastname=King&birthyear=1923&deathyear=2007"
+        }
+      ],
+      "birthplace": "Du Quoin, Perry County, Illinois, USA",
+      "birthplaceLat": 38.0114393,
+      "birthplaceLon": -89.2361935,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r26-dennis-durst",
+      "firstName": "Dennis",
+      "lastName": "Durst",
+      "displayName": "Dennis N. Durst",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Father of Terri Leann Durst with Karen Y. Ronsse, per Terri's SSA NUMIDENT record. Karen's former partner (no marriage record found).",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Karen Y. Ronsse / Terri L. Durst",
+          "url": "https://sortedbyname.com/letter_r/ronsse/index_2.html"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-joseph-yelle-diel",
+      "firstName": "Joseph",
+      "lastName": "Yelle",
+      "displayName": "Joseph Yelle (Diel)",
+      "birthSurname": "Diel",
+      "sex": "male",
+      "birthDate": "1824-04-30",
+      "deathDate": "1890",
+      "confirmed": true,
+      "notes": "Born in Saint-Constant (La Prairie), Lower Canada; son of André Diel/Yelle and Marie-Josephe Lussier. Married Marie Eulalie Beaulieu on 20 Oct 1851 at Saint-Isidore, La Prairie. Father of Hormidas Yelle: Hormidas's 1879 Taunton marriage record names him as child of Joseph & Eulalie (cited on WikiTree). Death year 1890 from Find a Grave family link.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Joseph (Diel) Yelle, cites baptism & 1851 marriage",
+          "url": "https://www.wikitree.com/wiki/Diel-273"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Hormidas Yelle, cites 1879 Taunton marriage record (child of Joseph & Eulalie)",
+          "url": "https://www.wikitree.com/wiki/Yelle-71"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Hormidas Yelle (parents listed)",
+          "url": "https://www.findagrave.com/memorial/111449206"
+        }
+      ],
+      "birthplace": "Saint-Constant, La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.3724897,
+      "birthplaceLon": -73.5704589,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r26-eulalie-beaulieu",
+      "firstName": "Eulalie",
+      "lastName": "Yelle",
+      "displayName": "Marie Eulalie Yelle (Beaulieu)",
+      "birthSurname": "Beaulieu",
+      "sex": "female",
+      "birthDate": "1833-08-17",
+      "deathDate": "1901",
+      "confirmed": true,
+      "notes": "Born at Saint-Laurent, Île d'Orléans, Lower Canada (WikiTree); Find a Grave gives 1834–1901. Mother of Hormidas Yelle (1879 Taunton marriage record: child of Joseph & Eulalie).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Hormidas Yelle, cites 1879 Taunton marriage record (child of Joseph & Eulalie)",
+          "url": "https://www.wikitree.com/wiki/Yelle-71"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Joseph (Diel) Yelle, cites baptism & 1851 marriage",
+          "url": "https://www.wikitree.com/wiki/Diel-273"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Hormidas Yelle (parents listed)",
+          "url": "https://www.findagrave.com/memorial/111449206"
+        }
+      ],
+      "birthplace": "Saint-Laurent, Île d'Orléans, Quebec, Canada",
+      "birthplaceLat": 46.8602081,
+      "birthplaceLon": -71.0065238,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r26-james-leo-conroy-sr",
+      "firstName": "James",
+      "lastName": "Conroy",
+      "displayName": "James Leo Conroy",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1902-05-29",
+      "deathDate": "1990-09-28",
+      "confirmed": true,
+      "notes": "Husband of Loretta (Yelle) Conroy; called Leo J. Conroy in his son's obituary. Buried at Saint Francis Old Cemetery, Taunton.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Loretta Yelle Conroy (spouse listed)",
+          "url": "https://www.findagrave.com/memorial/111448841"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – J. Leo Conroy (2015)",
+          "url": "http://currentobituary.com/obit/151621"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-j-leo-conroy",
+      "firstName": "Leo",
+      "lastName": "Conroy",
+      "displayName": "James \"Leo\" Conroy",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1940-05-13",
+      "deathDate": "2015-02-07",
+      "confirmed": true,
+      "notes": "Born in Taunton, Massachusetts, son of Leo J. Conroy and Loretta (Yelle) Conroy. Teacher in Taunton for over 35 years. Died in Berkley, Massachusetts.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – J. Leo Conroy (2015)",
+          "url": "http://currentobituary.com/obit/151621"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Loretta Yelle Conroy (child listed)",
+          "url": "https://www.findagrave.com/memorial/111448841"
+        }
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r26-janet-dooley",
+      "firstName": "Janet",
+      "lastName": "Dooley",
+      "displayName": "Janet Dooley (Conroy)",
+      "birthSurname": "Conroy",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Sister of J. Leo Conroy, so daughter of Leo J. and Loretta (Yelle) Conroy. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – J. Leo Conroy (2015)",
+          "url": "http://currentobituary.com/obit/151621"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-louise-dufour-yelle",
+      "firstName": "Louise",
+      "lastName": "Yelle",
+      "displayName": "Louise E. Yelle (Dufour)",
+      "birthSurname": "Dufour",
+      "sex": "female",
+      "birthDate": "1921-03-20",
+      "deathDate": "2013-03-07",
+      "confirmed": true,
+      "notes": "Born in Taunton, Massachusetts, daughter of Eugene and Alice (Guite) Dufour. Wife of Raymond P. Yelle for 72 years.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – Louise E. Yelle (2013)",
+          "url": "https://www.currentobituary.com/obit/123539"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – Raymond P. Yelle (2012)",
+          "url": "https://www.currentobituary.com/obit/113267"
+        }
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r26-raymond-yelle-jr",
+      "firstName": "Raymond",
+      "lastName": "Yelle",
+      "displayName": "Raymond P. Yelle Jr.",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Son of Raymond P. and Louise E. (Dufour) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – Raymond P. Yelle (2012)",
+          "url": "https://www.currentobituary.com/obit/113267"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – Louise E. Yelle (2013)",
+          "url": "https://www.currentobituary.com/obit/123539"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-robert-a-yelle",
+      "firstName": "Robert",
+      "lastName": "Yelle",
+      "displayName": "Robert A. Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Son of Raymond P. and Louise E. (Dufour) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – Raymond P. Yelle (2012)",
+          "url": "https://www.currentobituary.com/obit/113267"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – Louise E. Yelle (2013)",
+          "url": "https://www.currentobituary.com/obit/123539"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-stephen-yelle",
+      "firstName": "Stephen",
+      "lastName": "Yelle",
+      "displayName": "Stephen R. Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Son of Raymond P. and Louise E. (Dufour) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – Raymond P. Yelle (2012)",
+          "url": "https://www.currentobituary.com/obit/113267"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – Louise E. Yelle (2013)",
+          "url": "https://www.currentobituary.com/obit/123539"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-alyce-flynn",
+      "firstName": "Alyce",
+      "lastName": "Flynn",
+      "displayName": "Alyce L. Flynn (Yelle)",
+      "birthSurname": "Yelle",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Daughter of Raymond P. and Louise E. (Dufour) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – Raymond P. Yelle (2012)",
+          "url": "https://www.currentobituary.com/obit/113267"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – Louise E. Yelle (2013)",
+          "url": "https://www.currentobituary.com/obit/123539"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-roberta-qualey",
+      "firstName": "Roberta",
+      "lastName": "Qualey",
+      "displayName": "Roberta A. Qualey (Yelle)",
+      "birthSurname": "Yelle",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Daughter of Raymond P. and Louise E. (Dufour) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – Raymond P. Yelle (2012)",
+          "url": "https://www.currentobituary.com/obit/113267"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – Louise E. Yelle (2013)",
+          "url": "https://www.currentobituary.com/obit/123539"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-maria-ohearne-yelle",
+      "firstName": "Maria",
+      "lastName": "Yelle",
+      "displayName": "Maria Louise Yelle (O'Hearne)",
+      "birthSurname": "O'Hearne",
+      "sex": "female",
+      "birthDate": "1930-07-17",
+      "deathDate": "2023-05-21",
+      "confirmed": true,
+      "notes": "Wife of G. Roger Yelle; married 4 Jul 1955. Buried at Saint Joseph Cemetery, Taunton.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – G. Roger Yelle (with Taunton Gazette obituary, 2021)",
+          "url": "https://www.findagrave.com/memorial/255150382"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – Raymond P. Yelle (2012)",
+          "url": "https://www.currentobituary.com/obit/113267"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-michael-yelle",
+      "firstName": "Michael",
+      "lastName": "Yelle",
+      "displayName": "Michael Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Son of G. Roger and Maria (O'Hearne) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – G. Roger Yelle (with Taunton Gazette obituary, 2021)",
+          "url": "https://www.findagrave.com/memorial/255150382"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-roger-yelle-jr",
+      "firstName": "Roger",
+      "lastName": "Yelle",
+      "displayName": "Roger Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Son of G. Roger and Maria (O'Hearne) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – G. Roger Yelle (with Taunton Gazette obituary, 2021)",
+          "url": "https://www.findagrave.com/memorial/255150382"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-mary-bonzek",
+      "firstName": "Mary",
+      "lastName": "Bonzek",
+      "displayName": "Mary Bonzek (Yelle)",
+      "birthSurname": "Yelle",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Daughter of G. Roger and Maria (O'Hearne) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – G. Roger Yelle (with Taunton Gazette obituary, 2021)",
+          "url": "https://www.findagrave.com/memorial/255150382"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-ruth-boisse",
+      "firstName": "Ruth",
+      "lastName": "Boisse",
+      "displayName": "Ruth Boisse (Yelle)",
+      "birthSurname": "Yelle",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Daughter of G. Roger and Maria (O'Hearne) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – G. Roger Yelle (with Taunton Gazette obituary, 2021)",
+          "url": "https://www.findagrave.com/memorial/255150382"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-john-yelle",
+      "firstName": "John",
+      "lastName": "Yelle",
+      "displayName": "John Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Son of G. Roger and Maria (O'Hearne) Yelle. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – G. Roger Yelle (with Taunton Gazette obituary, 2021)",
+          "url": "https://www.findagrave.com/memorial/255150382"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-ella-flannery-spillane",
+      "firstName": "Ella",
+      "lastName": "Spillane",
+      "displayName": "Ella May Spillane (Flannery)",
+      "birthSurname": "Flannery",
+      "sex": "female",
+      "birthDate": "1908-05-16",
+      "deathDate": "1985-12-31",
+      "confirmed": true,
+      "notes": "Wife of John Thomas Spillane (married 1927). Buried at Island Pond Cemetery, Harwich, Massachusetts.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – John Thomas Spillane (spouse listed)",
+          "url": "https://www.findagrave.com/memorial/210491097"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – John F. \"Jack\" Spillane (2020)",
+          "url": "https://www.legacy.com/us/obituaries/thesunchronicle/name/john-spillane-obituary?id=8497229"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-thomas-j-spillane-1928",
+      "firstName": "Thomas",
+      "lastName": "Spillane",
+      "displayName": "Thomas Joseph Spillane",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1928-05-27",
+      "deathDate": "2011-10-12",
+      "confirmed": true,
+      "notes": "Son of John Thomas and Ella May (Flannery) Spillane. Of Hyannis. Buried at Island Pond Cemetery, Harwich.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – John Thomas Spillane (child listed)",
+          "url": "https://www.findagrave.com/memorial/210491097"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – John F. \"Jack\" Spillane (2020)",
+          "url": "https://www.legacy.com/us/obituaries/thesunchronicle/name/john-spillane-obituary?id=8497229"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-jack-spillane",
+      "firstName": "Jack",
+      "lastName": "Spillane",
+      "displayName": "John Francis \"Jack\" Spillane",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1930",
+      "deathDate": "2020-05-21",
+      "confirmed": true,
+      "notes": "Born in Taunton to John T. and Ella Spillane. Korean War Marine sergeant; retired Brookline Deputy Fire Chief. Died at home in Norfolk, Massachusetts.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – John F. \"Jack\" Spillane (2020)",
+          "url": "https://www.legacy.com/us/obituaries/thesunchronicle/name/john-spillane-obituary?id=8497229"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – John Thomas Spillane (child listed)",
+          "url": "https://www.findagrave.com/memorial/210491097"
+        }
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r26-william-spillane",
+      "firstName": "William",
+      "lastName": "Spillane",
+      "displayName": "William Spillane",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Brother of Jack Spillane, so son of John T. and Ella Spillane. Living or status unknown; listed by name and relationship only, as published in an obituary.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – John F. \"Jack\" Spillane (2020)",
+          "url": "https://www.legacy.com/us/obituaries/thesunchronicle/name/john-spillane-obituary?id=8497229"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-evelyn-malone-spillane",
+      "firstName": "Evelyn",
+      "lastName": "Spillane",
+      "displayName": "Evelyn M. Spillane (Malone)",
+      "birthSurname": "Malone",
+      "sex": "female",
+      "birthDate": "1916-10-31",
+      "deathDate": "2006-11-08",
+      "confirmed": true,
+      "notes": "Wife of Thomas J. Spillane (1913–1971). Buried in Taunton (St. Mark, Lot 74).",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Thomas J. Spillane (spouse listed)",
+          "url": "https://www.findagrave.com/memorial/127653006"
+        },
+        {
+          "type": "obituary",
+          "label": "Obituary – Margaret Ann Demers (2026)",
+          "url": "https://www.echovita.com/us/obituaries/tx/double-oak/margaret-ann-demers-21509792"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r26-peggy-spillane-demers",
+      "firstName": "Margaret",
+      "lastName": "Demers",
+      "displayName": "Margaret Ann \"Peggy\" Demers (Spillane)",
+      "birthSurname": "Spillane",
+      "sex": "female",
+      "birthDate": "1941-07-22",
+      "deathDate": "2026-05-07",
+      "confirmed": true,
+      "notes": "Daughter of Thomas and Evelyn Spillane of Taunton. Died in Double Oak, Texas. Find a Grave lists burial in Dallas, Dallas County, Texas (Section 48, Site 1114). The obituary website's auto-text says she was born in \"Peggy, Texas\", which looks like an error, so her birthplace is left blank.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Obituary – Margaret Ann Demers (2026)",
+          "url": "https://www.echovita.com/us/obituaries/tx/double-oak/margaret-ann-demers-21509792"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Thomas J. Spillane (child listed)",
+          "url": "https://www.findagrave.com/memorial/127653006"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     }
   ],
   "marriages": [
@@ -3378,7 +4799,7 @@ export const family = {
         "obit-hormidas-yelle",
         "obit-rosenna-yelle"
       ],
-      "startDate": "",
+      "startDate": "1879-07-26",
       "endDate": "",
       "status": "married"
     },
@@ -3417,6 +4838,86 @@ export const family = {
       "spouses": [
         "obit-harold-watkins",
         "obit-mary-watkins"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r26-barney-minnie",
+      "spouses": [
+        "r26-barney-t-mcsherry",
+        "r26-philomena-metten"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r26-karen-dennis",
+      "spouses": [
+        "fe-PSI7K",
+        "r26-dennis-durst"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "ex-partner"
+    },
+    {
+      "id": "m-r26-joseph-eulalie",
+      "spouses": [
+        "r26-joseph-yelle-diel",
+        "r26-eulalie-beaulieu"
+      ],
+      "startDate": "1851-10-20",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r26-loretta-leo",
+      "spouses": [
+        "obit-loretta-conroy",
+        "r26-james-leo-conroy-sr"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r26-raymond-louise",
+      "spouses": [
+        "obit-raymond-yelle",
+        "r26-louise-dufour-yelle"
+      ],
+      "startDate": "1940",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r26-roger-maria",
+      "spouses": [
+        "obit-roger-yelle",
+        "r26-maria-ohearne-yelle"
+      ],
+      "startDate": "1955-07-04",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r26-johnt-ella",
+      "spouses": [
+        "obit-john-t-spillane",
+        "r26-ella-flannery-spillane"
+      ],
+      "startDate": "1927",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r26-thomasj-evelyn",
+      "spouses": [
+        "obit-thomas-j-spillane-jr",
+        "r26-evelyn-malone-spillane"
       ],
       "startDate": "",
       "endDate": "",
@@ -4363,16 +5864,6 @@ export const family = {
       "marriageId": ""
     },
     {
-      "childId": "obit-terri",
-      "parentIds": [
-        "fe-PSI7K"
-      ],
-      "parentRoles": [
-        "mother"
-      ],
-      "marriageId": ""
-    },
-    {
       "childId": "obit-barbara-ladd",
       "parentIds": [
         "fe-OT3QN",
@@ -4769,6 +6260,246 @@ export const family = {
         "mother"
       ],
       "marriageId": "obit-m-harold-mary"
+    },
+    {
+      "childId": "obit-terri",
+      "parentIds": [
+        "fe-PSI7K",
+        "r26-dennis-durst"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-karen-dennis"
+    },
+    {
+      "childId": "fe-NPNI4",
+      "parentIds": [
+        "r26-philomena-metten",
+        "r26-barney-t-mcsherry"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-barney-minnie"
+    },
+    {
+      "childId": "r26-mary-pat-king",
+      "parentIds": [
+        "r26-philomena-metten",
+        "r26-barney-t-mcsherry"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-barney-minnie"
+    },
+    {
+      "childId": "obit-hormidas-yelle",
+      "parentIds": [
+        "r26-eulalie-beaulieu",
+        "r26-joseph-yelle-diel"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-joseph-eulalie"
+    },
+    {
+      "childId": "r26-j-leo-conroy",
+      "parentIds": [
+        "obit-loretta-conroy",
+        "r26-james-leo-conroy-sr"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-loretta-leo"
+    },
+    {
+      "childId": "r26-janet-dooley",
+      "parentIds": [
+        "obit-loretta-conroy",
+        "r26-james-leo-conroy-sr"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-loretta-leo"
+    },
+    {
+      "childId": "r26-raymond-yelle-jr",
+      "parentIds": [
+        "r26-louise-dufour-yelle",
+        "obit-raymond-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-raymond-louise"
+    },
+    {
+      "childId": "r26-robert-a-yelle",
+      "parentIds": [
+        "r26-louise-dufour-yelle",
+        "obit-raymond-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-raymond-louise"
+    },
+    {
+      "childId": "r26-stephen-yelle",
+      "parentIds": [
+        "r26-louise-dufour-yelle",
+        "obit-raymond-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-raymond-louise"
+    },
+    {
+      "childId": "r26-alyce-flynn",
+      "parentIds": [
+        "r26-louise-dufour-yelle",
+        "obit-raymond-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-raymond-louise"
+    },
+    {
+      "childId": "r26-roberta-qualey",
+      "parentIds": [
+        "r26-louise-dufour-yelle",
+        "obit-raymond-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-raymond-louise"
+    },
+    {
+      "childId": "r26-michael-yelle",
+      "parentIds": [
+        "r26-maria-ohearne-yelle",
+        "obit-roger-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-roger-maria"
+    },
+    {
+      "childId": "r26-roger-yelle-jr",
+      "parentIds": [
+        "r26-maria-ohearne-yelle",
+        "obit-roger-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-roger-maria"
+    },
+    {
+      "childId": "r26-mary-bonzek",
+      "parentIds": [
+        "r26-maria-ohearne-yelle",
+        "obit-roger-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-roger-maria"
+    },
+    {
+      "childId": "r26-ruth-boisse",
+      "parentIds": [
+        "r26-maria-ohearne-yelle",
+        "obit-roger-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-roger-maria"
+    },
+    {
+      "childId": "r26-john-yelle",
+      "parentIds": [
+        "r26-maria-ohearne-yelle",
+        "obit-roger-yelle"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-roger-maria"
+    },
+    {
+      "childId": "r26-thomas-j-spillane-1928",
+      "parentIds": [
+        "r26-ella-flannery-spillane",
+        "obit-john-t-spillane"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-johnt-ella"
+    },
+    {
+      "childId": "r26-jack-spillane",
+      "parentIds": [
+        "r26-ella-flannery-spillane",
+        "obit-john-t-spillane"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-johnt-ella"
+    },
+    {
+      "childId": "r26-william-spillane",
+      "parentIds": [
+        "r26-ella-flannery-spillane",
+        "obit-john-t-spillane"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-johnt-ella"
+    },
+    {
+      "childId": "r26-peggy-spillane-demers",
+      "parentIds": [
+        "r26-evelyn-malone-spillane",
+        "obit-thomas-j-spillane-jr"
+      ],
+      "parentRoles": [
+        "mother",
+        "father"
+      ],
+      "marriageId": "m-r26-thomasj-evelyn"
     }
   ]
 };
