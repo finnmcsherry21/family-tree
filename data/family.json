@@ -480,15 +480,20 @@
       "displayName": "Benjamin H. Davis",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "1890",
+      "birthDate": "1890-07-06",
       "deathDate": "1978-04-13",
       "confirmed": true,
-      "notes": "Rev., ordained United Methodist minister for 37 years (Pacific Northwest Conference); WWI Army veteran. Died in Bellingham, Washington, aged 87. Buried at Greenacres Memorial Park, Ferndale.",
+      "notes": "Rev., ordained United Methodist minister for 37 years (Pacific Northwest Conference); WWI Army veteran. Died in Bellingham, Washington, aged 87. Buried at Greenacres Memorial Park, Ferndale. Kansas United Methodist Archives (Baker University) holds a pastor file for Ben H. Davis, \"b. July 6, 1890\".",
       "links": [
         {
           "type": "source",
           "label": "Obituary (Bellingham Herald, 1978)",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathsDavis.htm"
+        },
+        {
+          "type": "source",
+          "label": "Kansas United Methodist Archives – Ben H. Davis",
+          "url": "https://bakeruarchives.libraryhost.com/repositories/2/resources/2156"
         }
       ],
       "birthplace": "",
@@ -2930,7 +2935,7 @@
       "birthDate": "1858-06",
       "deathDate": "1934-03-05",
       "confirmed": true,
-      "notes": "Born in Saint-Philémon, Quebec. Died in Taunton, Massachusetts. Son of Joseph (Diel) Yelle and Marie Eulalie Beaulieu. Married Rosanna Petelle 26 Jul 1879 in Taunton. In Alfred, Prescott Co., Ontario in 1891; Taunton in 1900 and 1910; Raynham, MA in 1920 and 1930 (census, per WikiTree).",
+      "notes": "Born in Saint-Philémon, Quebec. Died in Taunton, Massachusetts. Son of Joseph (Diel) Yelle and Marie Eulalie Beaulieu. Married Rosanna Petelle 26 Jul 1879 in Taunton. In Alfred, Prescott Co., Ontario in 1891; Taunton in 1900 and 1910; Raynham, MA in 1920 and 1930 (census, per WikiTree). Children confirmed by records: Eugene Joseph (b. 1882, Lowell; SS-5 names his parents), Yvonne (b. 1895, Canada; NUMIDENT names her parents), and Henry (1901; MA death record cited on WikiTree).",
       "links": [
         {
           "type": "source",
@@ -2941,6 +2946,16 @@
           "type": "source",
           "label": "WikiTree – Hormidas Yelle, cites 1879 Taunton marriage record (child of Joseph & Eulalie)",
           "url": "https://www.wikitree.com/wiki/Yelle-71"
+        },
+        {
+          "type": "source",
+          "label": "SSA SS-5 – Eugene Joseph Yelle",
+          "url": "https://sortedbyname.com/letter_y/yelle/index_6.html"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Yvonne Yelle Sutton",
+          "url": "https://sortedbyname.com/letter_y/yelle/index_2.html"
         }
       ],
       "birthplace": "Saint-Philémon, Chaudière-Appalaches, Quebec, Canada",
@@ -3055,7 +3070,7 @@
       "birthDate": "1910-04-06",
       "deathDate": "2004-02-05",
       "confirmed": true,
-      "notes": "Born in Taunton, Massachusetts. Married Hector Demers (1909–1990).",
+      "notes": "Born in Taunton, Massachusetts. Married Hector Demers (1909–1990). Husband Hector Demers (1909–1990); son Richard Paul Demers (1936–2002), per Richard's SSA NUMIDENT and Find a Grave.",
       "links": [
         {
           "type": "source",
@@ -3066,6 +3081,11 @@
           "type": "source",
           "label": "Source",
           "url": "https://www.currentobituary.com/obit/113267"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Richard P. Demers (parents)",
+          "url": "https://sortedbyname.com/letter_d/demers/index_57.html"
         }
       ],
       "birthplace": "Taunton, Bristol County, Massachusetts, USA",
@@ -3780,11 +3800,21 @@
           "type": "findagrave",
           "label": "Find a Grave – Hormidas Yelle (parents listed)",
           "url": "https://www.findagrave.com/memorial/111449206"
+        },
+        {
+          "type": "source",
+          "label": "Eulalie's 1833 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99S-6QP3"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Eulalie Beaulieu",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-1675"
         }
       ],
-      "birthplace": "Saint-Laurent, Île d'Orléans, Quebec, Canada",
-      "birthplaceLat": 46.8602081,
-      "birthplaceLon": -71.0065238,
+      "birthplace": "Saint-Laurent, Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5088774,
+      "birthplaceLon": -73.6875187,
       "birthplacePrecision": "city"
     },
     {
@@ -4294,7 +4324,7 @@
       "birthDate": "1916-10-31",
       "deathDate": "2006-11-08",
       "confirmed": true,
-      "notes": "Wife of Thomas J. Spillane (1913–1971). Buried in Taunton (St. Mark, Lot 74).",
+      "notes": "Wife of Thomas J. Spillane (1913–1971). Buried in Taunton (St. Mark, Lot 74). SSA NUMIDENT: born 31 Oct 1916 in South Yarmouth, MA; daughter of William A. Malone and Stephanie Sowinski.",
       "links": [
         {
           "type": "findagrave",
@@ -4305,12 +4335,17 @@
           "type": "obituary",
           "label": "Obituary – Margaret Ann Demers (2026)",
           "url": "https://www.echovita.com/us/obituaries/tx/double-oak/margaret-ann-demers-21509792"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Evelyn Malone Spillane",
+          "url": "https://sortedbyname.com/letter_s/spillane/index_15.html"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "South Yarmouth, Barnstable County, Massachusetts, USA",
+      "birthplaceLat": 41.6669123,
+      "birthplaceLon": -70.1852228,
+      "birthplacePrecision": "city"
     },
     {
       "id": "r26-peggy-spillane-demers",
@@ -4339,6 +4374,379 @@
       "birthplaceLat": null,
       "birthplaceLon": null,
       "birthplacePrecision": ""
+    },
+    {
+      "id": "r3-andre-diel-yelle",
+      "firstName": "André",
+      "lastName": "Yelle",
+      "displayName": "André Yelle (Diel)",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1795-01-06",
+      "deathDate": "1872-06-02",
+      "confirmed": true,
+      "notes": "Father of Joseph (Diel) Yelle. Joseph's 1 May 1824 baptism at Saint-Constant reads \"Joseph DIEL, fils de Andre Diel et de Josette Lhuissier\". His 20 Oct 1851 marriage at Saint-Isidore reads \"Joseph Hyelle, fils majeur de André Hyelle et de défunte Josephte Lussier\". André was baptized 6 Jan 1795 at Saint-Constant, son of André Vielle and Marie-Louise Berthiaume. He married Marie-Josephte Lussier at Saint-Constant on 19 Feb 1816, remarried Emerentienne Miville dit Deschênes in 1854, and was buried at Saint-Isidore, Laprairie, on 4 Jun 1872. The surname is spelled Diel, Vielle, Hyelle or Yelle in different records.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Joseph's 1824 baptism (Généalogie Québec / Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/2619439"
+        },
+        {
+          "type": "source",
+          "label": "Joseph & Eulalie 1851 marriage record (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-99SB-K"
+        },
+        {
+          "type": "source",
+          "label": "André's 1795 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-MKP7"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – André (Vielle) Diel",
+          "url": "https://www.wikitree.com/wiki/Vielle-9"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Joseph (Diel) Yelle",
+          "url": "https://www.wikitree.com/wiki/Diel-273"
+        }
+      ],
+      "birthplace": "Saint-Constant, La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.3724897,
+      "birthplaceLon": -73.5704589,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r3-marie-josephte-lussier",
+      "firstName": "Marie-Josephte",
+      "lastName": "Yelle",
+      "displayName": "Marie-Josephte Yelle (Lussier)",
+      "birthSurname": "Lussier",
+      "sex": "female",
+      "birthDate": "1797-03-23",
+      "deathDate": "1851-04-26",
+      "confirmed": true,
+      "notes": "Mother of Joseph (Diel) Yelle. Named as \"Josette Lhuissier\" in his 1824 baptism and as the late (\"défunte\") Josephte Lussier in his Oct 1851 marriage record, which fits her death on 26 Apr 1851 at Saint-Isidore-de-Laprairie. Born 23 Mar 1797 at Saint-Constant, daughter of Jean-Timothée Lussier and Marie-Madeleine Dussault. Married André Diel/Yelle on 19 Feb 1816 at Saint-Constant.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Joseph's 1824 baptism (Généalogie Québec / Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/2619439"
+        },
+        {
+          "type": "source",
+          "label": "Joseph & Eulalie 1851 marriage record (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-99SB-K"
+        },
+        {
+          "type": "source",
+          "label": "Quebec Parish Registers index – Marie Josette Lussier 1797 (FamilySearch)",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X43R-PN1B"
+        },
+        {
+          "type": "source",
+          "label": "1816 marriage (Généalogie Québec / Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/5704664"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Josephe Lussier",
+          "url": "https://www.wikitree.com/wiki/Lussier-706"
+        }
+      ],
+      "birthplace": "Saint-Constant, La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.3724897,
+      "birthplaceLon": -73.5704589,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r3-joseph-beaulieu",
+      "firstName": "Joseph",
+      "lastName": "Beaulieu",
+      "displayName": "Joseph Beaulieu",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1810-01-07",
+      "deathDate": "1886-04-21",
+      "confirmed": true,
+      "notes": "Father of Marie Eulalie Beaulieu. Her baptism on 18 Aug 1833 reads \"fille d'Joseph Beaulieu et de Cecile Paillefer\". Her 1851 marriage record names \"Joseph Beaulieu et de Cecile Payser\". Joseph was baptized 8 Jan 1810 at Notre-Dame de Montréal, son of Pierre Beaulieu and Marie-Anne Groulx. He married Cécile Payfer at Saint-Eustache on 28 Oct 1832, and the record names her parents as Louis Payfer and Marie-Josephe Robineau. The 1886 Montréal death date comes from WikiTree.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Eulalie's 1833 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99S-6QP3"
+        },
+        {
+          "type": "source",
+          "label": "Joseph & Eulalie 1851 marriage record (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-99SB-K"
+        },
+        {
+          "type": "source",
+          "label": "Joseph Beaulieu's 1810 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-L99Q-Z9BG"
+        },
+        {
+          "type": "source",
+          "label": "1832 Beaulieu–Payfer marriage (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-8993-DDKK"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Joseph Beaulieu",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-680"
+        }
+      ],
+      "birthplace": "Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5031824,
+      "birthplaceLon": -73.5698065,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r3-cecile-payfer",
+      "firstName": "Marguerite-Cécile",
+      "lastName": "Beaulieu",
+      "displayName": "Marguerite-Cécile Beaulieu (Payfer)",
+      "birthSurname": "Payfer",
+      "sex": "female",
+      "birthDate": "1810-11-21",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Mother of Marie Eulalie Beaulieu, named as Cecile Paillefer in Eulalie's 1833 baptism and as Cecile Payser in her 1851 marriage record. Married Joseph Beaulieu at Saint-Eustache on 28 Oct 1832. Daughter of Louis Payfer and Marie-Josephe Robineau, per that marriage record. Her birth date and place (Sainte-Geneviève, Pierrefonds) come from WikiTree, which cites no record for them. Death not found.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Eulalie's 1833 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99S-6QP3"
+        },
+        {
+          "type": "source",
+          "label": "Joseph & Eulalie 1851 marriage record (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-99SB-K"
+        },
+        {
+          "type": "source",
+          "label": "1832 Beaulieu–Payfer marriage (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-8993-DDKK"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Marguerite Cecile Payfer",
+          "url": "https://www.wikitree.com/wiki/Payfer-9"
+        }
+      ],
+      "birthplace": "Sainte-Geneviève (Pierrefonds), Montréal, Quebec, Canada",
+      "birthplaceLat": 45.4804749,
+      "birthplaceLon": -73.8701544,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r3-eugene-joseph-yelle",
+      "firstName": "Eugene",
+      "lastName": "Yelle",
+      "displayName": "Eugene Joseph Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1882-04-24",
+      "deathDate": "1976-03-15",
+      "confirmed": true,
+      "notes": "Son of Hormidas and Rosenna (Petelle) Yelle, and brother of Arthur Joseph Yelle. His Social Security application (Form SS-5, Apr 1937, Railroad Retirement account) gives birth 24 Apr 1882 in Lowell, Middlesex Co., MA, and names his parents as \"Harmidas J. Yelle\" and \"Rosana M. Petell\". Find a Grave lists Eugene Joseph Yelle (24 Apr 1882 – 15 Mar 1976) among Hormidas's children. He is buried at Southern Memorial Park, North Miami, FL.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA SS-5 (SortedByName) – Eugene Joseph Yelle",
+          "url": "https://sortedbyname.com/letter_y/yelle/index_6.html"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave search – Eugene Joseph Yelle 1882–1976",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Eugene&lastname=Yelle&birthyear=1882&deathyear=1976"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Hormidas Yelle (children list)",
+          "url": "https://www.findagrave.com/memorial/111449206"
+        }
+      ],
+      "birthplace": "Lowell, Middlesex County, Massachusetts, USA",
+      "birthplaceLat": 42.6414437,
+      "birthplaceLon": -71.3085329,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r3-yvonne-yelle-sutton",
+      "firstName": "Yvonne",
+      "lastName": "Sutton",
+      "displayName": "Yvonne Sutton (Yelle)",
+      "birthSurname": "Yelle",
+      "sex": "female",
+      "birthDate": "1895-02-23",
+      "deathDate": "1989-02-15",
+      "confirmed": true,
+      "notes": "Daughter of Hormidas and Rosenna (Petelle) Yelle. Her SSA NUMIDENT record (Yvonne Y. Sutton, also Yvonne Yelle Sutton) gives birth 23 Feb 1895 in Canada and death 15 Feb 1989, and names her parents as \"Almidas Yelle\" and \"Rose A. Petelle\". Hormidas is also spelled \"Almedas\" in the 1900 and 1910 censuses. The family was in Alfred, Ontario, in 1891 and her brother Napoleon was born in St. Thomas, Ontario, in 1898, so she was probably born in Ontario, but no record says so. Find a Grave: Yvonne Yelle Sutton (1896–1989), Mount Wollaston Cemetery, Quincy, MA. Wife of Harry L. Sutton.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Yvonne Yelle Sutton",
+          "url": "https://sortedbyname.com/letter_y/yelle/index_2.html"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave search – Yvonne Yelle Sutton",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Yvonne&lastname=Sutton&deathyear=1989"
+        }
+      ],
+      "birthplace": "Canada",
+      "birthplaceLat": 61.0666922,
+      "birthplaceLon": -107.991707,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r3-harry-l-sutton",
+      "firstName": "Harry",
+      "lastName": "Sutton",
+      "displayName": "Harry L. Sutton",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Husband of Yvonne (Yelle) Sutton. Their daughter Barbara Ann Sutton O'Neil's SSA NUMIDENT names her parents as Harry L. Sutton and Yvonne Yelle. Dates and birthplace not found; Find a Grave has several Harry L. Suttons and none could be matched with confidence.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Barbara Sutton O'Neil (parents)",
+          "url": "https://sortedbyname.com/letter_y/yelle/index_15.html"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r3-barbara-sutton-oneil",
+      "firstName": "Barbara",
+      "lastName": "O'Neil",
+      "displayName": "Barbara Ann O'Neil (Sutton)",
+      "birthSurname": "Sutton",
+      "sex": "female",
+      "birthDate": "1931-04-07",
+      "deathDate": "2005-02-11",
+      "confirmed": true,
+      "notes": "Daughter of Harry L. Sutton and Yvonne Yelle. Her SSA NUMIDENT (Barbara S. O'Neil, also Barbara Sutton O'Neil and Barbara Ann Sutton) gives birth 7 Apr 1931 in Newton, MA, and death 11 Feb 2005. Find a Grave: Barbara O'Neil (7 Apr 1931 – 11 Feb 2005) is buried at Mount Wollaston Cemetery, Quincy, the same cemetery as Yvonne Yelle Sutton.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Barbara Sutton O'Neil",
+          "url": "https://sortedbyname.com/letter_y/yelle/index_15.html"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave search – Barbara O'Neil 1931–2005",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Barbara&lastname=O'Neil&birthyear=1931&deathyear=2005"
+        }
+      ],
+      "birthplace": "Newton, Middlesex County, Massachusetts, USA",
+      "birthplaceLat": 42.3300435,
+      "birthplaceLon": -71.194862,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r3-henry-yelle-1901",
+      "firstName": "Henry",
+      "lastName": "Yelle",
+      "displayName": "Henry Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1901-07-23",
+      "deathDate": "1901-11-07",
+      "confirmed": true,
+      "notes": "Infant son of Hormidas and Rosenna (Petelle) Yelle. WikiTree cites the Massachusetts death record (1841–1915 series) for \"Hormidas's son Henry Yelle\", who died 7 Nov 1901 in Taunton. Find a Grave lists Henry Yelle (23 Jul 1901 – 7 Nov 1901, Taunton) among Hormidas's children. The Massachusetts vital records index has a Henry Yelle born 1901 in Taunton (vol. 508 p. 365) and died 1901 in Taunton (vol. 516 p. 380). The family lived in Taunton in 1900 and 1910.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Hormidas Yelle (cites MA death record of son Henry)",
+          "url": "https://www.wikitree.com/wiki/Yelle-71"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave search – Henry Yelle 1901",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Henry&lastname=Yelle&birthyear=1901&deathyear=1901"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Hormidas Yelle (children list)",
+          "url": "https://www.findagrave.com/memorial/111449206"
+        }
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r3-hector-demers",
+      "firstName": "Hector",
+      "lastName": "Demers",
+      "displayName": "Hector Demers",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1909-02-01",
+      "deathDate": "1990-04-30",
+      "confirmed": true,
+      "notes": "Husband of Yvette (Yelle) Demers. Their son Richard Paul Demers's SSA NUMIDENT names his parents as Hector Demers and Yvette M. Yelle. Find a Grave links Hector Demers (1 Feb 1909 – 30 Apr 1990, Saint Francis Old Cemetery, Taunton) to Yvette as her spouse. The SSA index has the same dates with a last residence in Taunton (ZIP 02780). Birthplace not found.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Demers",
+          "url": "https://sortedbyname.com/letter_d/demers/index_57.html"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave search – Hector Demers 1909–1990",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Hector&lastname=Demers&birthyear=1909&deathyear=1990"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Yvette Yelle Demers (spouse link)",
+          "url": "https://www.findagrave.com/memorial/108037860"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r3-richard-p-demers",
+      "firstName": "Richard",
+      "lastName": "Demers",
+      "displayName": "Richard Paul Demers",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1936-10-18",
+      "deathDate": "2002-08-26",
+      "confirmed": true,
+      "notes": "Son of Hector Demers and Yvette M. Yelle. His SSA NUMIDENT (SS-5 Jul 1950) gives birth 18 Oct 1936 in Taunton, Bristol Co., MA, and death 26 Aug 2002. Find a Grave: Richard Demers (18 Oct 1936 – 26 Aug 2002), buried in Bourne, MA.",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT (SortedByName) – Richard P. Demers",
+          "url": "https://sortedbyname.com/letter_d/demers/index_57.html"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave search – Richard Demers 1936–2002",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Richard&lastname=Demers&birthyear=1936&deathyear=2002"
+        }
+      ],
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     }
   ],
   "marriages": [
@@ -4917,6 +5325,46 @@
       "spouses": [
         "obit-thomas-j-spillane-jr",
         "r26-evelyn-malone-spillane"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r3-andre-mariejosephte",
+      "spouses": [
+        "r3-andre-diel-yelle",
+        "r3-marie-josephte-lussier"
+      ],
+      "startDate": "1816-02-19",
+      "endDate": "1851-04-26",
+      "status": "widowed"
+    },
+    {
+      "id": "m-r3-joseph-cecile",
+      "spouses": [
+        "r3-joseph-beaulieu",
+        "r3-cecile-payfer"
+      ],
+      "startDate": "1832-10-28",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r3-harry-yvonne",
+      "spouses": [
+        "r3-harry-l-sutton",
+        "r3-yvonne-yelle-sutton"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r3-hector-yvette",
+      "spouses": [
+        "r3-hector-demers",
+        "obit-yvette-demers"
       ],
       "startDate": "",
       "endDate": "",
@@ -6499,6 +6947,90 @@
         "father"
       ],
       "marriageId": "m-r26-thomasj-evelyn"
+    },
+    {
+      "childId": "r26-joseph-yelle-diel",
+      "parentIds": [
+        "r3-andre-diel-yelle",
+        "r3-marie-josephte-lussier"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r3-andre-mariejosephte"
+    },
+    {
+      "childId": "r26-eulalie-beaulieu",
+      "parentIds": [
+        "r3-joseph-beaulieu",
+        "r3-cecile-payfer"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r3-joseph-cecile"
+    },
+    {
+      "childId": "r3-eugene-joseph-yelle",
+      "parentIds": [
+        "obit-hormidas-yelle",
+        "obit-rosenna-yelle"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "obit-m-hormidas-rosenna"
+    },
+    {
+      "childId": "r3-yvonne-yelle-sutton",
+      "parentIds": [
+        "obit-hormidas-yelle",
+        "obit-rosenna-yelle"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "obit-m-hormidas-rosenna"
+    },
+    {
+      "childId": "r3-henry-yelle-1901",
+      "parentIds": [
+        "obit-hormidas-yelle",
+        "obit-rosenna-yelle"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "obit-m-hormidas-rosenna"
+    },
+    {
+      "childId": "r3-barbara-sutton-oneil",
+      "parentIds": [
+        "r3-harry-l-sutton",
+        "r3-yvonne-yelle-sutton"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r3-harry-yvonne"
+    },
+    {
+      "childId": "r3-richard-p-demers",
+      "parentIds": [
+        "r3-hector-demers",
+        "obit-yvette-demers"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r3-hector-yvette"
     }
   ]
 }

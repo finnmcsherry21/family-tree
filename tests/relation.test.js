@@ -23,6 +23,32 @@ const cases = {
   "obit-harold-watkins": "father of Wanda W. Yelle (Watkins) (wife or partner of your great-uncle Paul J. Yelle)",
 };
 
+const newRelatives = {
+  "r3-andre-diel-yelle": "5th-great-grandfather",
+  "r3-marie-josephte-lussier": "5th-great-grandmother",
+  "r3-joseph-beaulieu": "5th-great-grandfather",
+  "r3-cecile-payfer": "5th-great-grandmother",
+  "r3-eugene-joseph-yelle": "great-great-granduncle",
+  "r3-yvonne-yelle-sutton": "great-great-grandaunt",
+  "r3-harry-l-sutton": "husband of your great-great-grandaunt Yvonne Sutton (Yelle)",
+  "r3-barbara-sutton-oneil": "first cousin three times removed",
+  "r3-henry-yelle-1901": "great-great-granduncle",
+  "r3-hector-demers": "husband of your great-grandaunt Yvette Demers (Yelle)",
+  "r3-richard-p-demers": "first cousin twice removed",
+};
+
+test("the eleven new relatives are in the tree and match their relations", () => {
+  assert.equal(Object.keys(newRelatives).length, 11);
+  for (const [id, expected] of Object.entries(newRelatives)) {
+    const person = family.people.find((item) => item.id === id);
+    assert.ok(person, id);
+    assert.equal(relationTo(family, id), expected, person.displayName || id);
+  }
+  const known = family.people.filter((person) => person.birthplace && person.birthplaceLat != null);
+  assert.equal(family.people.length, 203);
+  assert.equal(known.length, 51);
+});
+
 test("relation to Finn matches the checked family cases", () => {
   for (const [id, expected] of Object.entries(cases)) {
     assert.equal(relationTo(family, id), expected, id);
