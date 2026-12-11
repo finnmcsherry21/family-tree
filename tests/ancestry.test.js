@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { ancestryBreakdown, colorForOrigin, originFromPlace } from "../js/ancestry.js";
 import { analyzeLayout } from "../js/geometry.js";
 import { LAYOUT, layoutTree } from "../js/layout.js";
-import { bloodRelativeIds, findOldestAncestor, siblingsOf } from "../js/model.js";
+import { bloodRelativeIds, findOldestAncestor, mcsherryLineIds, siblingsOf } from "../js/model.js";
 
 const family = JSON.parse(readFileSync(new URL("../data/family.json", import.meta.url), "utf8"));
 
@@ -170,6 +170,30 @@ test("the blood-relatives tree has no overlaps and solid parent lines", () => {
   assert.equal(layout.lines.some((line) => (line.kind === "stem" || line.kind === "bus") && line.dashed), false);
   assert.equal(layout.cards.some((card) => card.id === "fe-IOZMY"), false);
   assert.equal(layout.cards.some((card) => card.id === "fe-START"), true);
+});
+
+test("the McSherry line keeps the paternal chain, McSherry siblings and children, and their spouses", () => {
+  const line = mcsherryLineIds(family, "fe-START");
+  for (const id of ["fe-START", "fe-G4MKU", "fe-MAEX6", "fe-BY9MG", "fe-NPNI4", "r26-barney-t-mcsherry", "fe-XTZ6Z"]) {
+    assert.equal(line.has(id), true, id);
+  }
+  assert.equal(line.has("obit-thomas-spillane"), false);
+  assert.equal(line.has("ie-john-spillane"), false);
+  const visible = line;
+  const doc = {
+    ...family,
+    people: family.people.filter((person) => visible.has(person.id)),
+    marriages: family.marriages.filter((marriage) => marriage.spouses.every((id) => visible.has(id))),
+    childLinks: family.childLinks
+      .filter((link) => visible.has(link.childId))
+      .map((link) => ({ ...link, parentIds: link.parentIds.filter((id) => visible.has(id)) }))
+      .filter((link) => link.parentIds.length),
+  };
+  const layout = layoutTree(doc, { includeUnconfirmed: true });
+  const report = analyzeLayout(layout, LAYOUT.cardW, LAYOUT.cardH);
+  assert.equal(report.cardOverlaps, 0);
+  assert.equal(report.collinearOverlaps, 0);
+  assert.equal(layout.lines.some((lineItem) => (lineItem.kind === "stem" || lineItem.kind === "bus") && lineItem.dashed), false);
 });
 
 test("Finn McSherry's brother is listed as a full sibling", () => {

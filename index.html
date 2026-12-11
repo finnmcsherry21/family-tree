@@ -26,14 +26,18 @@
       <div class="tabs" role="tablist">
         <button type="button" id="tab-tree" class="tab on" role="tab" aria-selected="true">Tree</button>
         <button type="button" id="tab-map" class="tab" role="tab" aria-selected="false">Map</button>
+        <button type="button" id="tab-search" class="tab" role="tab" aria-selected="false">Search</button>
       </div>
       <div class="tools">
-        <label class="check" for="show-unconfirmed">
-          <input id="show-unconfirmed" type="checkbox">
-          <span>Show unconfirmed</span>
-        </label>
         <button type="button" id="oldest-ancestor">Oldest Ancestor</button>
-        <button type="button" id="blood-only" aria-pressed="false">Blood relatives only</button>
+        <label class="check" for="blood-only">
+          <input id="blood-only" type="checkbox">
+          <span>Blood relatives only</span>
+        </label>
+        <label class="check" for="mcsherry-line">
+          <input id="mcsherry-line" type="checkbox">
+          <span>McSherry line</span>
+        </label>
         <button type="button" id="add-person" class="primary">Add person</button>
         <button type="button" id="import-open">Import</button>
         <button type="button" id="export-json">Export</button>
@@ -55,6 +59,17 @@
         </div>
       </div>
       <div id="map-people" hidden></div>
+    </section>
+    <section id="search-view" hidden>
+      <div class="query-page">
+        <div id="query-presets" class="query-presets"></div>
+        <div id="query-filters" class="query-filters"></div>
+        <div class="query-actions">
+          <button type="button" id="query-run" class="primary">Search</button>
+          <button type="button" id="query-reset">Reset</button>
+        </div>
+        <div id="query-output"></div>
+      </div>
     </section>
     <main id="viewport">
       <div id="world"></div>

@@ -484,7 +484,7 @@ export const family = {
       "birthDate": "1890-07-06",
       "deathDate": "1978-04-13",
       "confirmed": true,
-      "notes": "Rev., ordained United Methodist minister for 37 years (Pacific Northwest Conference); WWI Army veteran. Died in Bellingham, Washington, aged 87. Buried at Greenacres Memorial Park, Ferndale. Kansas United Methodist Archives (Baker University) holds a pastor file for Ben H. Davis, \"b. July 6, 1890\".",
+      "notes": "Rev., ordained United Methodist minister for 37 years (Pacific Northwest Conference); WWI Army veteran. Died in Bellingham, Washington, aged 87. Buried at Greenacres Memorial Park, Ferndale. Kansas United Methodist Archives (Baker University) holds a pastor file for Ben H. Davis, \"b. July 6, 1890\". VA veterans' records document WWI U.S. Army service from 6 Jun 1917 to 16 Jun 1919.",
       "links": [
         {
           "type": "source",
@@ -2346,7 +2346,7 @@ export const family = {
       "birthDate": "1875-02-22",
       "deathDate": "1930-07-03",
       "confirmed": true,
-      "notes": "Born in County Cork, Ireland. Laborer. Died in Taunton, Massachusetts. Married 14 Feb 1906 in Taunton (MA marriage index vol 562 p 332).",
+      "notes": "Born in County Cork, Ireland. Laborer. Died in Taunton, Massachusetts. Married 14 Feb 1906 in Taunton (MA marriage index vol 562 p 332). His 1875 birth register confirms birth on 22 Feb 1875 at Ringabella (Ballyfeard district, Kinsale Union, County Cork) to John Spillane (labourer) and Honora Revatto.",
       "links": [
         {
           "type": "source",
@@ -2357,12 +2357,17 @@ export const family = {
           "type": "findagrave",
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/127652107"
+        },
+        {
+          "type": "source",
+          "label": "Irish Civil Birth 1875 (GR-ID 9113106)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9113106"
         }
       ],
-      "birthplace": "County Cork, Ireland",
-      "birthplaceLat": 51.9175359,
-      "birthplaceLon": -8.5859773,
-      "birthplacePrecision": "county"
+      "birthplace": "Ringabella, Ballyfeard, Kinsale, County Cork, Ireland",
+      "birthplaceLat": 51.7667,
+      "birthplaceLon": -8.3167,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-ellen-spillane",
@@ -2371,10 +2376,10 @@ export const family = {
       "displayName": "Ellen Josephine Spillane (Wright)",
       "birthSurname": "Wright",
       "sex": "female",
-      "birthDate": "1876",
+      "birthDate": "1875-02-03",
       "deathDate": "1965-03-30",
       "confirmed": true,
-      "notes": "Born in County Wexford, Ireland. Also known as Nellie. Died in Taunton, Massachusetts. Round 6: her Find a Grave memorial names her siblings Frances M. (Wright) Donovan, John P. Wright and Anastasia M. (Wright) Makin (added).",
+      "notes": "Born in County Wexford, Ireland. Also known as Nellie. Died in Taunton, Massachusetts. Round 6: her Find a Grave memorial names her siblings Frances M. (Wright) Donovan, John P. Wright and Anastasia M. (Wright) Makin (added). Civil birth register: born 3 Feb 1875 on Green Street, Wexford, not 1876.",
       "links": [
         {
           "type": "source",
@@ -2385,12 +2390,17 @@ export const family = {
           "type": "findagrave",
           "label": "Find a Grave",
           "url": "https://www.findagrave.com/memorial/127652182"
+        },
+        {
+          "type": "source",
+          "label": "Irish Civil Birth 1875 (GR-ID 9127080)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9127080"
         }
       ],
-      "birthplace": "County Wexford, Ireland",
-      "birthplaceLat": 52.4601875,
-      "birthplaceLon": -6.6065155,
-      "birthplacePrecision": "county"
+      "birthplace": "Green Street, Wexford, County Wexford, Ireland",
+      "birthplaceLat": 52.3369,
+      "birthplaceLon": -6.4633,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-peter-ronsse-sr",
@@ -7998,6 +8008,210 @@ export const family = {
       "birthplaceLat": 52.865196,
       "birthplaceLon": -7.97946,
       "birthplacePrecision": "country"
+    },
+    {
+      "birthDate": "",
+      "deathDate": "",
+      "birthSurname": "",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1871 (GR-ID 2766672)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-2766672"
+        },
+        {
+          "type": "source",
+          "label": "Irish Civil Birth 1875 (GR-ID 9113106)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9113106"
+        }
+      ],
+      "id": "ie-john-spillane",
+      "firstName": "John",
+      "lastName": "Spillane",
+      "displayName": "John Spillane",
+      "sex": "male",
+      "birthplace": "Ringabella, Kinsale, County Cork, Ireland",
+      "birthplaceLat": 51.7667,
+      "birthplaceLon": -8.3167,
+      "birthplacePrecision": "city",
+      "notes": "Farm labourer. Resided at Ringabella in the 11 Feb 1871 marriage at the RC Chapel of Minane Bridge, Ballyfeard, Kinsale, County Cork, and in his son Thomas's 1875 birth. Married Honora Revatto."
+    },
+    {
+      "birthDate": "",
+      "deathDate": "",
+      "birthSurname": "Revatto",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1871 (GR-ID 2766672)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-2766672"
+        },
+        {
+          "type": "source",
+          "label": "Irish Civil Birth 1875 (GR-ID 9113106)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9113106"
+        }
+      ],
+      "id": "ie-honora-revatto",
+      "firstName": "Honora",
+      "lastName": "Spillane",
+      "displayName": "Honora Spillane (Revatto)",
+      "sex": "female",
+      "birthplace": "Ringabella, Kinsale, County Cork, Ireland",
+      "birthplaceLat": 51.7667,
+      "birthplaceLon": -8.3167,
+      "birthplacePrecision": "county",
+      "notes": "Resided at Ringabella at her 11 Feb 1871 marriage. The register spells the surname Revatto, Ruatto, or Rivalls. Mother of Thomas Joseph Spillane."
+    },
+    {
+      "birthDate": "",
+      "deathDate": "",
+      "birthSurname": "",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1871 (GR-ID 2766672)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-2766672"
+        }
+      ],
+      "id": "ie-william-spillane",
+      "firstName": "William",
+      "lastName": "Spillane",
+      "displayName": "William Spillane",
+      "sex": "male",
+      "birthplace": "County Cork, Ireland",
+      "birthplaceLat": 51.9175359,
+      "birthplaceLon": -8.5859773,
+      "birthplacePrecision": "county",
+      "notes": "Farm labourer. Named as the father of John Spillane on the 11 Feb 1871 Minane Bridge marriage register."
+    },
+    {
+      "birthDate": "",
+      "deathDate": "",
+      "birthSurname": "",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1871 (GR-ID 2766672)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-2766672"
+        }
+      ],
+      "id": "ie-william-revatto",
+      "firstName": "William",
+      "lastName": "Revatto",
+      "displayName": "William Revatto",
+      "sex": "male",
+      "birthplace": "County Cork, Ireland",
+      "birthplaceLat": 51.9175359,
+      "birthplaceLon": -8.5859773,
+      "birthplacePrecision": "county",
+      "notes": "Farm labourer. Named as the father of Honora Revatto on the 11 Feb 1871 Minane Bridge marriage register."
+    },
+    {
+      "birthDate": "",
+      "deathDate": "",
+      "birthSurname": "",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1869 (GR-ID 3087980)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-3087980"
+        },
+        {
+          "type": "source",
+          "label": "Irish Civil Birth 1875 (GR-ID 9127080)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9127080"
+        }
+      ],
+      "id": "ie-john-wright",
+      "firstName": "John",
+      "lastName": "Wright",
+      "displayName": "John Wright",
+      "sex": "male",
+      "birthplace": "County Wexford, Ireland",
+      "birthplaceLat": 52.4601875,
+      "birthplaceLon": -6.6065155,
+      "birthplacePrecision": "county",
+      "notes": "Labourer. Resided at Grantstown in 1869 and on Green Street, Wexford in 1875. Married Mary Kinsella on 14 Nov 1869 at the RC Chapel of Taghmon, County Wexford."
+    },
+    {
+      "birthDate": "",
+      "deathDate": "",
+      "birthSurname": "Kinsella",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1869 (GR-ID 3087980)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-3087980"
+        },
+        {
+          "type": "source",
+          "label": "Irish Civil Birth 1875 (GR-ID 9127080)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9127080"
+        }
+      ],
+      "id": "ie-mary-kinsella",
+      "firstName": "Mary",
+      "lastName": "Wright",
+      "displayName": "Mary Wright (Kinsella)",
+      "sex": "female",
+      "birthplace": "County Wexford, Ireland",
+      "birthplaceLat": 52.4601875,
+      "birthplaceLon": -6.6065155,
+      "birthplacePrecision": "county",
+      "notes": "Resided at Grantstown in 1869 and on Green Street, Wexford in 1875. Married John Wright on 14 Nov 1869 at Taghmon."
+    },
+    {
+      "birthDate": "",
+      "deathDate": "",
+      "birthSurname": "",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1869 (GR-ID 3087980)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-3087980"
+        }
+      ],
+      "id": "ie-joseph-wright",
+      "firstName": "Joseph",
+      "lastName": "Wright",
+      "displayName": "Joseph Wright",
+      "sex": "male",
+      "birthplace": "County Wexford, Ireland",
+      "birthplaceLat": 52.4601875,
+      "birthplaceLon": -6.6065155,
+      "birthplacePrecision": "county",
+      "notes": "Labourer. Named as the father of John Wright on the 14 Nov 1869 Taghmon marriage register."
+    },
+    {
+      "birthDate": "",
+      "deathDate": "",
+      "birthSurname": "",
+      "confirmed": true,
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1869 (GR-ID 3087980)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-3087980"
+        }
+      ],
+      "id": "ie-james-kinsella",
+      "firstName": "James",
+      "lastName": "Kinsella",
+      "displayName": "James Kinsella",
+      "sex": "male",
+      "birthplace": "County Wexford, Ireland",
+      "birthplaceLat": 52.4601875,
+      "birthplaceLon": -6.6065155,
+      "birthplacePrecision": "county",
+      "notes": "Labourer. Named as the father of Mary Kinsella on the 14 Nov 1869 Taghmon marriage register."
     }
   ],
   "marriages": [
@@ -9200,6 +9414,26 @@ export const family = {
       "startDate": "",
       "endDate": "",
       "status": "married"
+    },
+    {
+      "id": "ie-m-spillane-revatto",
+      "spouses": [
+        "ie-john-spillane",
+        "ie-honora-revatto"
+      ],
+      "startDate": "1871-02-11",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "ie-m-wright-kinsella",
+      "spouses": [
+        "ie-john-wright",
+        "ie-mary-kinsella"
+      ],
+      "startDate": "1869-11-14",
+      "endDate": "",
+      "status": "married"
     }
   ],
   "childLinks": [
@@ -10360,26 +10594,26 @@ export const family = {
     {
       "childId": "obit-thomas-spillane",
       "parentIds": [
-        "obit-john-spillane-sr",
-        "obit-nora-spillane"
+        "ie-john-spillane",
+        "ie-honora-revatto"
       ],
       "parentRoles": [
         "father",
         "mother"
       ],
-      "marriageId": "obit-m-john-nora"
+      "marriageId": "ie-m-spillane-revatto"
     },
     {
       "childId": "obit-ellen-spillane",
       "parentIds": [
-        "obit-john-wright",
-        "obit-mary-wright"
+        "ie-john-wright",
+        "ie-mary-kinsella"
       ],
       "parentRoles": [
         "father",
         "mother"
       ],
-      "marriageId": "obit-m-john-mary-wright"
+      "marriageId": "ie-m-wright-kinsella"
     },
     {
       "childId": "obit-john-t-spillane",
@@ -11524,38 +11758,38 @@ export const family = {
     {
       "childId": "r6-frances-m-wright-donovan",
       "parentIds": [
-        "obit-john-wright",
-        "obit-mary-wright"
+        "ie-john-wright",
+        "ie-mary-kinsella"
       ],
       "parentRoles": [
         "father",
         "mother"
       ],
-      "marriageId": "obit-m-john-mary-wright"
+      "marriageId": "ie-m-wright-kinsella"
     },
     {
       "childId": "r6-john-p-wright",
       "parentIds": [
-        "obit-john-wright",
-        "obit-mary-wright"
+        "ie-john-wright",
+        "ie-mary-kinsella"
       ],
       "parentRoles": [
         "father",
         "mother"
       ],
-      "marriageId": "obit-m-john-mary-wright"
+      "marriageId": "ie-m-wright-kinsella"
     },
     {
       "childId": "r6-anastasia-m-wright-makin",
       "parentIds": [
-        "obit-john-wright",
-        "obit-mary-wright"
+        "ie-john-wright",
+        "ie-mary-kinsella"
       ],
       "parentRoles": [
         "father",
         "mother"
       ],
-      "marriageId": "obit-m-john-mary-wright"
+      "marriageId": "ie-m-wright-kinsella"
     },
     {
       "childId": "r26-james-leo-conroy-sr",
@@ -11592,6 +11826,46 @@ export const family = {
         "mother"
       ],
       "marriageId": "m-r6-patrick-callahan--catherine-gilboy-callahan"
+    },
+    {
+      "childId": "ie-john-spillane",
+      "parentIds": [
+        "ie-william-spillane"
+      ],
+      "parentRoles": [
+        "father"
+      ],
+      "marriageId": ""
+    },
+    {
+      "childId": "ie-honora-revatto",
+      "parentIds": [
+        "ie-william-revatto"
+      ],
+      "parentRoles": [
+        "father"
+      ],
+      "marriageId": ""
+    },
+    {
+      "childId": "ie-john-wright",
+      "parentIds": [
+        "ie-joseph-wright"
+      ],
+      "parentRoles": [
+        "father"
+      ],
+      "marriageId": ""
+    },
+    {
+      "childId": "ie-mary-kinsella",
+      "parentIds": [
+        "ie-james-kinsella"
+      ],
+      "parentRoles": [
+        "father"
+      ],
+      "marriageId": ""
     }
   ]
 };

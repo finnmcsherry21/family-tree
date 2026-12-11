@@ -2,7 +2,8 @@ import { sample } from "../data/sample.js";
 import { layoutTree, LAYOUT } from "./layout.js";
 import { relationTo } from "./relation.js";
 import { ancestryBreakdown, colorForOrigin } from "./ancestry.js";
-import { bloodRelativeIds, findOldestAncestor } from "./model.js";
+import { bloodRelativeIds, findOldestAncestor, mcsherryLineIds } from "./model.js";
+import { EMPTY_QUERY, describeQuery, runSearch } from "./search.js";
 import { createBirthplaceMap } from "./map.js";
 import { connectorPaths } from "./geometry.js";
 import {
@@ -28,15 +29,14 @@ import { parseGedcom } from "./parse-gedcom.js";
 import { parseFamilyEchoHtml } from "./parse-familyecho.js";
 
 const STORAGE_KEY = "kindred.v1";
-const SHOW_KEY = "kindred.showUnconfirmed";
 
 const state = {
   doc: null,
   origin: "sample",
   dirty: false,
   selectedId: null,
-  showUnconfirmed: localStorage.getItem(SHOW_KEY) === "1",
   bloodOnly: false,
+  mcsherryOnly: false,
   layout: null,
   view: { tx: 40, ty: 40, scale: 1 },
   fitted: false,
@@ -47,7 +47,6 @@ const world = document.querySelector("#world");
 const panel = document.querySelector("#panel");
 const searchInput = document.querySelector("#search");
 const searchResults = document.querySelector("#search-results");
-const showUnconfirmed = document.querySelector("#show-unconfirmed");
 const editor = document.querySelector("#editor");
 const importer = document.querySelector("#importer");
 
@@ -91,10 +90,6 @@ function statusLabel(status) {
   return labels[status] || status || "Partnership";
 }
 
-function visiblePeople() {
-  return state.doc.people.filter((person) => state.showUnconfirmed || person.confirmed !== false);
-}
-
 function persist() {
   localStorage.setItem(STORAGE_KEY, JSON.stringify({ origin: state.origin, doc: state.doc }));
   state.dirty = true;
@@ -103,14 +98,15 @@ function persist() {
 
 function renderStatus() {
   const people = state.doc.people;
-  const hidden = people.filter((person) => person.confirmed === false).length;
-  const shown = state.showUnconfirmed ? people.length : people.length - hidden;
   const where = state.dirty ? "Edited copy saved in this browser." : (
     state.origin === "sample" ? "Showing the fictional sample." : "Loaded from the family file. Edits stay in this browser until you export."
   );
-  const hiddenText = hidden ? ` ${hidden} unconfirmed ${state.showUnconfirmed ? "shown" : "hidden"}.` : "";
-  const bloodText = state.bloodOnly && state.layout ? ` Showing ${state.layout.cards.length} blood relatives.` : "";
-  document.querySelector("#status-line").textContent = `${shown} people.${hiddenText}${bloodText} ${where}`;
+  let filterText = "";
+  if (state.layout && (state.bloodOnly || state.mcsherryOnly)) {
+    const label = state.bloodOnly && state.mcsherryOnly ? "in both filters" : state.mcsherryOnly ? "on the McSherry line" : "blood relatives";
+    filterText = ` Showing ${state.layout.cards.length} ${label}.`;
+  }
+  document.querySelector("#status-line").textContent = `${people.length} people.${filterText} ${where}`;
   document.querySelector("#subtitle").textContent = state.doc.title || "Family tree";
   const banner = document.querySelector("#banner");
   if (state.origin === "sample") {
@@ -122,10 +118,21 @@ function renderStatus() {
   }
 }
 
+function activeIds() {
+  const focus = state.doc.focusId || "fe-START";
+  let ids = null;
+  if (state.bloodOnly) ids = bloodRelativeIds(state.doc, focus);
+  if (state.mcsherryOnly) {
+    const line = mcsherryLineIds(state.doc, focus);
+    ids = ids ? new Set([...ids].filter((id) => line.has(id))) : line;
+  }
+  return ids;
+}
+
 function layoutSource() {
-  if (!state.bloodOnly) return state.doc;
-  const blood = bloodRelativeIds(state.doc, state.doc.focusId || "fe-START");
-  const visible = new Set(state.doc.people.filter((person) => blood.has(person.id) && (state.showUnconfirmed || person.confirmed !== false)).map((person) => person.id));
+  const ids = activeIds();
+  if (!ids) return state.doc;
+  const visible = new Set(state.doc.people.filter((person) => ids.has(person.id)).map((person) => person.id));
   return {
     ...state.doc,
     people: state.doc.people.filter((person) => visible.has(person.id)),
@@ -138,7 +145,7 @@ function layoutSource() {
 }
 
 function renderTree(refit) {
-  state.layout = layoutTree(layoutSource(), { includeUnconfirmed: state.bloodOnly ? true : state.showUnconfirmed });
+  state.layout = layoutTree(layoutSource(), { includeUnconfirmed: true });
   world.replaceChildren();
   world.style.width = `${state.layout.width}px`;
   world.style.height = `${state.layout.height}px`;
@@ -279,15 +286,10 @@ function zoomAt(nextScale, clientX, clientY) {
 function selectPerson(id, { pan = true, fromSearch = false, zoom = false } = {}) {
   const person = personById(id);
   if (!person) return;
-  if (state.bloodOnly && !bloodRelativeIds(state.doc, state.doc.focusId || "fe-START").has(id)) {
+  if ((state.bloodOnly || state.mcsherryOnly) && !activeIds().has(id)) {
     state.bloodOnly = false;
-    syncBloodButton();
-    renderTree(false);
-  }
-  if (person.confirmed === false && !state.showUnconfirmed) {
-    state.showUnconfirmed = true;
-    showUnconfirmed.checked = true;
-    localStorage.setItem(SHOW_KEY, "1");
+    state.mcsherryOnly = false;
+    syncFilterChecks();
     renderTree(false);
   }
   state.selectedId = id;
@@ -857,12 +859,15 @@ function birthplaceLine(person) {
 function showView(mode) {
   const mapView = document.querySelector("#map-view");
   const tree = document.querySelector("#viewport");
+  const searchView = document.querySelector("#search-view");
   mapView.hidden = mode !== "map";
   tree.hidden = mode !== "tree";
-  document.querySelector("#tab-tree").classList.toggle("on", mode === "tree");
-  document.querySelector("#tab-tree").setAttribute("aria-selected", mode === "tree" ? "true" : "false");
-  document.querySelector("#tab-map").classList.toggle("on", mode === "map");
-  document.querySelector("#tab-map").setAttribute("aria-selected", mode === "map" ? "true" : "false");
+  searchView.hidden = mode !== "search";
+  for (const [id, view] of [["tab-tree", "tree"], ["tab-map", "map"], ["tab-search", "search"]]) {
+    const tab = document.querySelector(`#${id}`);
+    tab.classList.toggle("on", mode === view);
+    tab.setAttribute("aria-selected", mode === view ? "true" : "false");
+  }
   if (mode === "map") {
     closePanel();
     birthMap.show();
@@ -871,11 +876,190 @@ function showView(mode) {
   }
 }
 
-function syncBloodButton() {
-  const button = document.querySelector("#blood-only");
-  if (!button) return;
-  button.classList.toggle("on", state.bloodOnly);
-  button.setAttribute("aria-pressed", state.bloodOnly ? "true" : "false");
+function syncFilterChecks() {
+  const blood = document.querySelector("#blood-only");
+  const line = document.querySelector("#mcsherry-line");
+  if (blood) blood.checked = state.bloodOnly;
+  if (line) line.checked = state.mcsherryOnly;
+}
+
+function applyTreeFilter() {
+  if (state.selectedId && !activeIds()?.has(state.selectedId) && (state.bloodOnly || state.mcsherryOnly)) closePanel();
+  renderTree(true);
+  showView("tree");
+}
+
+let queryState = { ...EMPTY_QUERY };
+
+function mountQueryPage() {
+  const presets = [
+    { label: "Born in Ireland", query: { origin: "Ireland", sort: "oldest", display: "list" } },
+    { label: "French men who married", query: { origin: "France", sex: "male", family: "married", sort: "name", display: "list" } },
+    { label: "Oldest woman in America", query: { origin: "United States", sex: "female", sort: "oldest", display: "top1" } },
+    { label: "Born before 1700", query: { era: "before-1700", sort: "oldest", display: "list" } },
+    { label: "Military & war ancestors", query: { relationship: "ancestors", family: "military", sort: "oldest", display: "list" } },
+  ];
+  const presetRow = document.querySelector("#query-presets");
+  presetRow.replaceChildren(...presets.map((preset) => el("button", {
+    type: "button",
+    class: "preset",
+    text: preset.label,
+    onclick: () => {
+      queryState = { ...EMPTY_QUERY, ...preset.query };
+      syncQueryControls();
+      paintQuery();
+    },
+  })));
+  const fields = [
+    ["relationship", "Relationship", [["any", "Any"], ["blood", "Blood relatives only"], ["ancestors", "Direct ancestors only"], ["inlaws", "In-laws / non-blood"], ["living", "Living"], ["deceased", "Deceased"]]],
+    ["sex", "Sex", [["any", "Any"], ["female", "Female"], ["male", "Male"]]],
+    ["origin", "Birthplace", [["any", "Any"], ["Ireland", "Ireland"], ["France", "France"], ["Québec / French", "Québec / French"], ["Canada", "Canada"], ["United States", "United States"], ["England", "England"]]],
+    ["era", "Birth year", [["any", "Any"], ["before-1700", "Born before 1700"], ["1700s", "1700–1799"], ["1800s", "1800–1899"], ["1900-1949", "1900–1949"], ["1950+", "1950 or later"]]],
+    ["family", "Family", [["any", "Any"], ["married", "Married"], ["unmarried", "No marriage recorded"], ["children", "Has children"], ["siblings", "Has siblings"], ["military", "Military / war service"]]],
+    ["sort", "Sort by", [["oldest", "Oldest first"], ["youngest", "Youngest first"], ["longest", "Longest-lived"], ["children", "Most children"], ["siblings", "Most siblings"], ["generation", "Deepest generation"], ["name", "Name A–Z"]]],
+    ["display", "Show", [["list", "Count and list"], ["count", "Count only"], ["top1", "Top match"]]],
+  ];
+  const filters = document.querySelector("#query-filters");
+  filters.replaceChildren();
+  for (const [key, label, options] of fields) {
+    filters.append(menuField(key, label, options));
+  }
+  filters.append(el("label", { class: "query-text" }, [
+    el("span", { text: "Town, county, or surname" }),
+    el("input", { id: "query-place", type: "search", placeholder: "Optional", autocomplete: "off" }),
+  ]));
+  filters.append(el("label", { class: "query-text" }, [
+    el("span", { text: "Born after" }),
+    el("input", { id: "query-after", type: "number", inputmode: "numeric", placeholder: "1700", min: "1000", max: "2100" }),
+  ]));
+  filters.append(el("label", { class: "query-text" }, [
+    el("span", { text: "Born before" }),
+    el("input", { id: "query-before", type: "number", inputmode: "numeric", placeholder: "1900", min: "1000", max: "2100" }),
+  ]));
+  document.querySelector("#query-run").addEventListener("click", () => {
+    readQueryInputs();
+    paintQuery();
+  });
+  document.querySelector("#query-reset").addEventListener("click", () => {
+    queryState = { ...EMPTY_QUERY };
+    syncQueryControls();
+    document.querySelector("#query-output").replaceChildren();
+  });
+  document.addEventListener("click", (event) => {
+    if (!event.target.closest(".menu")) closeMenus();
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMenus();
+  });
+}
+
+function menuField(key, label, options) {
+  const current = options.find((item) => item[0] === queryState[key]) || options[0];
+  const button = el("button", {
+    type: "button",
+    class: "menu-button",
+    "aria-haspopup": "listbox",
+    "aria-expanded": "false",
+    onclick: (event) => {
+      event.stopPropagation();
+      const open = button.getAttribute("aria-expanded") === "true";
+      closeMenus();
+      button.setAttribute("aria-expanded", open ? "false" : "true");
+      list.hidden = open;
+    },
+  }, [
+    el("span", { class: "menu-k", text: label }),
+    el("span", { class: "menu-v", text: current[1] }),
+  ]);
+  const list = el("div", { class: "menu-list", role: "listbox", hidden: true });
+  for (const [value, text] of options) {
+    const option = el("button", {
+      type: "button",
+      class: "menu-option",
+      role: "option",
+      text,
+      onclick: (event) => {
+        event.stopPropagation();
+        queryState[key] = value;
+        button.querySelector(".menu-v").textContent = text;
+        list.hidden = true;
+        button.setAttribute("aria-expanded", "false");
+      },
+    });
+    option.dataset.value = value;
+    list.append(option);
+  }
+  button.addEventListener("keydown", (event) => {
+    const items = [...list.querySelectorAll(".menu-option")];
+    if (event.key === "ArrowDown" || event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      list.hidden = false;
+      button.setAttribute("aria-expanded", "true");
+      items[0]?.focus();
+    }
+  });
+  list.addEventListener("keydown", (event) => {
+    const items = [...list.querySelectorAll(".menu-option")];
+    const index = items.indexOf(document.activeElement);
+    if (event.key === "ArrowDown") {
+      event.preventDefault();
+      items[Math.min(items.length - 1, index + 1)]?.focus();
+    } else if (event.key === "ArrowUp") {
+      event.preventDefault();
+      items[Math.max(0, index - 1)]?.focus();
+    } else if (event.key === "Enter" || event.key === " ") {
+      event.preventDefault();
+      document.activeElement?.click();
+      button.focus();
+    }
+  });
+  return el("div", { class: "menu", "data-key": key }, [button, list]);
+}
+
+function closeMenus() {
+  for (const list of document.querySelectorAll(".menu-list")) list.hidden = true;
+  for (const button of document.querySelectorAll(".menu-button")) button.setAttribute("aria-expanded", "false");
+}
+
+function syncQueryControls() {
+  for (const menu of document.querySelectorAll(".menu")) {
+    const key = menu.dataset.key;
+    const chosen = menu.querySelector(`.menu-option[data-value="${CSS.escape(queryState[key])}"]`);
+    if (chosen) menu.querySelector(".menu-v").textContent = chosen.textContent;
+  }
+  document.querySelector("#query-place").value = queryState.place || "";
+  document.querySelector("#query-after").value = queryState.bornAfter || "";
+  document.querySelector("#query-before").value = queryState.bornBefore || "";
+}
+
+function readQueryInputs() {
+  queryState.place = document.querySelector("#query-place").value.trim();
+  queryState.bornAfter = document.querySelector("#query-after").value.trim();
+  queryState.bornBefore = document.querySelector("#query-before").value.trim();
+}
+
+function paintQuery() {
+  readQueryInputs();
+  const result = runSearch(state.doc, queryState);
+  const output = document.querySelector("#query-output");
+  const rows = queryState.display === "count" ? [] : result.people;
+  output.replaceChildren(
+    el("p", { class: "query-count", text: `${result.total} matching ${result.total === 1 ? "relative" : "relatives"}` }),
+    el("p", { class: "query-summary", text: describeQuery(queryState) }),
+    rows.length ? el("ul", { class: "query-list" }, rows.map((person) => el("li", {}, [
+      el("button", {
+        type: "button",
+        class: "query-person",
+        onclick: () => {
+          showView("tree");
+          selectPerson(person.id, { zoom: true });
+        },
+      }, [
+        el("span", { class: "place-name", text: personLabel(person) }),
+        el("span", { class: "place-meta", text: [relationTo(state.doc, person.id), lifespan(person), person.birthplace].filter(Boolean).join(" · ") }),
+      ]),
+    ]))) : null,
+  );
 }
 
 function showOldestAncestor() {
@@ -895,23 +1079,20 @@ function bind() {
       selectPerson(id);
     },
   });
-  showUnconfirmed.checked = state.showUnconfirmed;
-  showUnconfirmed.addEventListener("change", () => {
-    state.showUnconfirmed = showUnconfirmed.checked;
-    localStorage.setItem(SHOW_KEY, state.showUnconfirmed ? "1" : "0");
-    if (!state.showUnconfirmed && personById(state.selectedId)?.confirmed === false) closePanel();
-    renderTree(false);
-  });
+  syncFilterChecks();
   document.querySelector("#oldest-ancestor").addEventListener("click", showOldestAncestor);
-  document.querySelector("#blood-only").addEventListener("click", () => {
-    state.bloodOnly = !state.bloodOnly;
-    syncBloodButton();
-    if (state.bloodOnly && state.selectedId && !bloodRelativeIds(state.doc, state.doc.focusId || "fe-START").has(state.selectedId)) closePanel();
-    renderTree(true);
-    showView("tree");
+  document.querySelector("#blood-only").addEventListener("change", (event) => {
+    state.bloodOnly = event.target.checked;
+    applyTreeFilter();
+  });
+  document.querySelector("#mcsherry-line").addEventListener("change", (event) => {
+    state.mcsherryOnly = event.target.checked;
+    applyTreeFilter();
   });
   document.querySelector("#tab-tree").addEventListener("click", () => showView("tree"));
   document.querySelector("#tab-map").addEventListener("click", () => showView("map"));
+  document.querySelector("#tab-search").addEventListener("click", () => showView("search"));
+  mountQueryPage();
   document.querySelector("#add-person").addEventListener("click", () => openEditor(null));
   document.querySelector("#export-json").addEventListener("click", exportJson);
   document.querySelector("#reset-tree").addEventListener("click", () => {

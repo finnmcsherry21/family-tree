@@ -639,6 +639,52 @@ export function bloodRelativeIds(doc, personId = doc.focusId || "fe-START") {
   return blood;
 }
 
+function isMcSherryName(person) {
+  return /mcsherry/i.test(`${person?.lastName || ""} ${person?.birthSurname || ""}`);
+}
+
+export function mcsherryLineIds(doc, personId = doc.focusId || "fe-START") {
+  const byId = new Map((doc.people || []).map((person) => [person.id, person]));
+  const linkByChild = new Map();
+  for (const link of doc.childLinks || []) linkByChild.set(link.childId, link);
+  const chain = [];
+  const seen = new Set();
+  let current = personId;
+  while (current && byId.has(current) && !seen.has(current)) {
+    seen.add(current);
+    chain.push(current);
+    const link = linkByChild.get(current);
+    if (!link) break;
+    const explicit = (link.parentIds || []).find((id, index) => String(link.parentRoles?.[index] || "").toLowerCase() === "father");
+    const male = (link.parentIds || []).find((id) => byId.get(id)?.sex === "male");
+    current = explicit || male || "";
+  }
+  const ids = new Set(chain);
+  const addSpouses = (id) => {
+    for (const marriage of doc.marriages || []) {
+      if (!marriage.spouses?.includes(id)) continue;
+      for (const spouseId of marriage.spouses) if (byId.has(spouseId)) ids.add(spouseId);
+    }
+  };
+  for (const id of chain) {
+    addSpouses(id);
+    for (const sibling of siblingsOf(doc, id)) {
+      const person = byId.get(sibling.id);
+      if (!isMcSherryName(person)) continue;
+      ids.add(sibling.id);
+      addSpouses(sibling.id);
+    }
+    for (const link of doc.childLinks || []) {
+      if (!(link.parentIds || []).includes(id)) continue;
+      const child = byId.get(link.childId);
+      if (!isMcSherryName(child)) continue;
+      ids.add(link.childId);
+      addSpouses(link.childId);
+    }
+  }
+  return ids;
+}
+
 export function siblingsOf(doc, personId) {
   const mine = childLinkOf(doc, personId);
   const myParents = [...new Set(mine?.parentIds || [])].filter(Boolean);
