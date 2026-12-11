@@ -1,0 +1,44 @@
+# Crawl the static app with buttonmash. The target is a local server that
+# substitutes tests/fixtures/fake-family.json for /data/family.json.
+# Do not point this job at GitHub Pages or the real family file.
+name: buttonmash
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  buttonmash:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Serve fictional family data
+        run: |
+          nohup node scripts/serve-fake.mjs > "$RUNNER_TEMP/fake-server.log" 2>&1 &
+          echo $! > "$RUNNER_TEMP/fake-server.pid"
+
+      - name: Wait for the fictional tree
+        run: |
+          for _ in $(seq 1 50); do
+            if curl -fsS -D - http://127.0.0.1:4173/data/family.json -o /tmp/family.json | grep -qi 'x-family-source: fake' \
+              && grep -q '"title": "Fictional crawl family"' /tmp/family.json \
+              && ! grep -q '"id": "fe-START"' /tmp/family.json; then
+              exit 0
+            fi
+            sleep 0.2
+          done
+          echo "The fake-data server did not serve the fictional fixture." >&2
+          exit 1
+
+      - name: Crawl with buttonmash
+        uses: cj-vana/buttonmash@v0.5.0
+        with:
+          target: http://127.0.0.1:4173/
+          args: --seed kindred-fake-1 --config buttonmash.config.json

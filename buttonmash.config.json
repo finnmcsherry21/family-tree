@@ -1,0 +1,26 @@
+{
+  "seed": "kindred-fake-1",
+  "budget": {
+    "maxActions": 400,
+    "maxDurationMs": 240000,
+    "maxPages": 8,
+    "throttleMs": 80
+  },
+  "guardrails": {
+    "billing": { "mode": "refuse" },
+    "blockMedia": false,
+    "destructive": {
+      "enabled": true,
+      "allow": true
+    }
+  },
+  "detectors": {
+    "ignoreHttpStatuses": [401, 403],
+    "ignorePatterns": ["ResizeObserver loop"]
+  },
+  "failOn": "high",
+  "report": {
+    "outDir": "buttonmash-report",
+    "formats": ["json", "junit", "html"]
+  }
+}

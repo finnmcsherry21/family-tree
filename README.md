@@ -51,6 +51,8 @@ npm test
 
 The tests cover the CSV parser, the GEDCOM parser, the Family Echo converter, and the tree layout. They use made-up names only.
 
+`npm run test:buttonmash` crawls the app with [buttonmash](https://github.com/cj-vana/buttonmash) (seed `kindred-fake-1`). It serves `tests/fixtures/fake-family.json` in place of `/data/family.json` and never reads the real tree. Reset, Delete, and other destructive-looking controls are clicked on that fictional copy (`guardrails.destructive.allow` in `buttonmash.config.json`). The same crawl runs in CI on pushes and pull requests. Do not point buttonmash at the GitHub Pages site.
+
 ## Privacy
 
 This repository and the GitHub Pages site are public, by Finn's choice. They include the real family tree in `data/family.json` and `data/family.js`. The fictional sample in `data/sample.json` is only a fallback when those files are missing.
