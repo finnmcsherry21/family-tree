@@ -572,6 +572,73 @@ export function childrenOf(doc, personId) {
   return doc.childLinks.filter((link) => link.parentIds.includes(personId));
 }
 
+function parentMap(doc) {
+  const ids = new Set((doc.people || []).map((person) => person.id));
+  const parents = new Map((doc.people || []).map((person) => [person.id, []]));
+  const children = new Map((doc.people || []).map((person) => [person.id, []]));
+  for (const link of doc.childLinks || []) {
+    const known = [...new Set(link.parentIds || [])].filter((id) => ids.has(id));
+    if (parents.has(link.childId)) parents.set(link.childId, known);
+    for (const id of known) children.get(id)?.push(link.childId);
+  }
+  return { parents, children };
+}
+
+function birthYearOf(person) {
+  const year = Number(String(person?.birthDate || "").slice(0, 4));
+  return year >= 1000 && year <= 2200 ? year : null;
+}
+
+export function findOldestAncestor(doc, personId = doc.focusId || "fe-START") {
+  const { parents } = parentMap(doc);
+  const byId = new Map((doc.people || []).map((person) => [person.id, person]));
+  const depth = new Map([[personId, 0]]);
+  const queue = [personId];
+  while (queue.length) {
+    const id = queue.shift();
+    for (const parentId of parents.get(id) || []) {
+      if (depth.has(parentId)) continue;
+      depth.set(parentId, depth.get(id) + 1);
+      queue.push(parentId);
+    }
+  }
+  let best = null;
+  for (const [id, generation] of depth) {
+    if (id === personId) continue;
+    const year = birthYearOf(byId.get(id));
+    if (year == null) continue;
+    if (!best || year < best.year || (year === best.year && generation > best.generation)) {
+      best = { id, year, generation };
+    }
+  }
+  return best ? best.id : "";
+}
+
+export function bloodRelativeIds(doc, personId = doc.focusId || "fe-START") {
+  const { parents, children } = parentMap(doc);
+  const ancestors = new Set([personId]);
+  const up = [personId];
+  while (up.length) {
+    const id = up.pop();
+    for (const parentId of parents.get(id) || []) {
+      if (ancestors.has(parentId)) continue;
+      ancestors.add(parentId);
+      up.push(parentId);
+    }
+  }
+  const blood = new Set(ancestors);
+  const down = [...ancestors];
+  while (down.length) {
+    const id = down.pop();
+    for (const childId of children.get(id) || []) {
+      if (blood.has(childId)) continue;
+      blood.add(childId);
+      down.push(childId);
+    }
+  }
+  return blood;
+}
+
 export function siblingsOf(doc, personId) {
   const mine = childLinkOf(doc, personId);
   const myParents = [...new Set(mine?.parentIds || [])].filter(Boolean);

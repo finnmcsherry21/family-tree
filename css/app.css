@@ -139,6 +139,7 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
   padding: 8px 12px;
 }
 .tools button:hover, .dialog-foot button:hover, .zoom button:hover { border-color: rgba(214, 224, 234, 0.4); }
+.tools button.on { background: rgba(56, 189, 248, 0.16); border-color: rgba(125, 211, 252, 0.85); color: #e0f2fe; }
 .primary { background: #d7e2ec !important; color: #12161c !important; border-color: #d7e2ec !important; }
 .danger { color: var(--copper) !important; }
 .check { display: flex; align-items: center; gap: 6px; font-size: 14px; color: var(--muted); user-select: none; }

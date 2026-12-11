@@ -2,7 +2,9 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
 import { ancestryBreakdown, colorForOrigin, originFromPlace } from "../js/ancestry.js";
-import { siblingsOf } from "../js/model.js";
+import { analyzeLayout } from "../js/geometry.js";
+import { LAYOUT, layoutTree } from "../js/layout.js";
+import { bloodRelativeIds, findOldestAncestor, siblingsOf } from "../js/model.js";
 
 const family = JSON.parse(readFileSync(new URL("../data/family.json", import.meta.url), "utf8"));
 
@@ -51,7 +53,7 @@ test("recorded parents split the chart, and a single recorded parent carries the
   assert.equal(both.slices.some((slice) => slice.label === "Undocumented"), false);
   const one = ancestryBreakdown(doc, "only");
   assert.equal(shares(one).France, 1);
-  assert.equal(one.documentedShare, 1);
+  assert.ok(one.documentedShare > 0 && one.documentedShare < 1);
   const none = ancestryBreakdown(doc, "blank");
   assert.equal(none.slices.length, 0);
   assert.equal(none.documentedShare, 0);
@@ -70,9 +72,9 @@ test("a birthplace along the way does not replace an earlier documented origin",
     ],
   };
   const result = ancestryBreakdown(doc, "child");
-  assert.equal(shares(result).France, 1);
-  assert.equal(shares(result)["United States"], undefined);
-  assert.equal(result.documentedShare, 1);
+  assert.equal(shares(result).France, 0.5);
+  assert.equal(shares(result)["United States"], 0.5);
+  assert.equal(result.documentedShare, 0.5);
 });
 
 test("Finn's chart shows known origins only, scaled to the full ring", () => {
@@ -80,8 +82,12 @@ test("Finn's chart shows known origins only, scaled to the full ring", () => {
   assert.ok(result.documentedShare > 0 && result.documentedShare <= 1);
   assert.equal(result.slices.some((slice) => slice.label === "Undocumented"), false);
   assert.equal(result.slices.reduce((sum, slice) => sum + Math.round(slice.percent * 10), 0), 1000);
+  const ireland = result.slices.find((slice) => slice.label === "Ireland");
+  assert.ok(ireland && ireland.percent > 0);
+  assert.ok(result.documentedShare > 0.5);
   const labels = result.slices.map((slice) => slice.label);
-  assert.ok(labels.includes("France") || labels.includes("Québec / French"));
+  assert.ok(labels.includes("Québec / French"));
+  assert.ok(labels.includes("United States"));
   const pierre = ancestryBreakdown(family, "r4-desjardins-105");
   assert.equal(shares(pierre).France, 1);
 });
@@ -108,6 +114,61 @@ test("full siblings share both parents, and a different second parent is a half-
   const loneKinds = Object.fromEntries(siblingsOf(doc, "lone").map((row) => [row.id, row.kind]));
   assert.equal(loneKinds.also, "full");
   assert.equal(loneKinds.finn, "half");
+});
+
+test("the oldest ancestor is Finn's earliest-born direct ancestor", () => {
+  const id = findOldestAncestor(family, "fe-START");
+  const person = family.people.find((item) => item.id === id);
+  assert.equal(person.birthDate.slice(0, 4), "1678");
+  const ancestors = new Set();
+  const parents = new Map(family.people.map((item) => [item.id, []]));
+  for (const link of family.childLinks) {
+    if (parents.has(link.childId)) parents.set(link.childId, link.parentIds);
+  }
+  const queue = ["fe-START"];
+  while (queue.length) {
+    const current = queue.shift();
+    for (const parentId of parents.get(current) || []) {
+      if (ancestors.has(parentId)) continue;
+      ancestors.add(parentId);
+      queue.push(parentId);
+    }
+  }
+  assert.equal(ancestors.has(id), true);
+  for (const ancestorId of ancestors) {
+    const year = Number(String(family.people.find((item) => item.id === ancestorId)?.birthDate || "").slice(0, 4));
+    if (year) assert.ok(year >= 1678);
+  }
+});
+
+test("blood relatives keep Finn's family and leave out married-in spouses", () => {
+  const blood = bloodRelativeIds(family, "fe-START");
+  for (const id of ["fe-START", "fe-G4MKU", "fe-MAEX6", "fe-XTZ6Z", "obit-thomas-spillane", "obit-ellen-spillane"]) {
+    assert.equal(blood.has(id), true, id);
+  }
+  assert.equal(blood.has("fe-IOZMY"), false);
+  assert.equal(blood.has("obit-betty-davis"), false);
+});
+
+test("the blood-relatives tree has no overlaps and solid parent lines", () => {
+  const blood = bloodRelativeIds(family, "fe-START");
+  const visible = new Set(family.people.filter((person) => blood.has(person.id)).map((person) => person.id));
+  const doc = {
+    ...family,
+    people: family.people.filter((person) => visible.has(person.id)),
+    marriages: family.marriages.filter((marriage) => marriage.spouses.every((id) => visible.has(id))),
+    childLinks: family.childLinks
+      .filter((link) => visible.has(link.childId))
+      .map((link) => ({ ...link, parentIds: link.parentIds.filter((id) => visible.has(id)) }))
+      .filter((link) => link.parentIds.length),
+  };
+  const layout = layoutTree(doc, { includeUnconfirmed: true });
+  const report = analyzeLayout(layout, LAYOUT.cardW, LAYOUT.cardH);
+  assert.equal(report.cardOverlaps, 0);
+  assert.equal(report.collinearOverlaps, 0);
+  assert.equal(layout.lines.some((line) => (line.kind === "stem" || line.kind === "bus") && line.dashed), false);
+  assert.equal(layout.cards.some((card) => card.id === "fe-IOZMY"), false);
+  assert.equal(layout.cards.some((card) => card.id === "fe-START"), true);
 });
 
 test("Finn McSherry's brother is listed as a full sibling", () => {

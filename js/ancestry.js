@@ -71,22 +71,32 @@ export function ancestryBreakdown(doc, personId) {
   const weights = new Map();
   const add = (label, weight) => weights.set(label, (weights.get(label) || 0) + weight);
 
+  function attribute(person, weight) {
+    const origin = originFromPlace(person?.birthplace);
+    add(origin, weight);
+    return origin === "Undocumented" ? 0 : weight;
+  }
+
   function walk(id, weight, seen) {
-    if (weight <= 1e-12) return;
+    if (weight <= 1e-12) return 0;
     const person = byId.get(id);
     if (!person || seen.has(id)) {
       add("Undocumented", weight);
-      return;
+      return 0;
     }
     const nextSeen = new Set(seen);
     nextSeen.add(id);
     const known = (parents.get(id) || []).filter((parentId) => !nextSeen.has(parentId));
-    if (known.length === 0) {
-      add(originFromPlace(person.birthplace), weight);
-      return;
+    if (known.length === 0) return attribute(person, weight);
+    const slots = Math.max(known.length, 2);
+    const share = weight / slots;
+    let documented = 0;
+    for (const parentId of known) {
+      const contributed = walk(parentId, share, nextSeen);
+      documented += contributed > 1e-9 ? contributed : attribute(person, share);
     }
-    const share = weight / known.length;
-    for (const parentId of known) walk(parentId, share, nextSeen);
+    if (slots > known.length) documented += attribute(person, share * (slots - known.length));
+    return documented;
   }
 
   if (!byId.has(personId)) {

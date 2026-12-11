@@ -2,6 +2,7 @@ import { sample } from "../data/sample.js";
 import { layoutTree, LAYOUT } from "./layout.js";
 import { relationTo } from "./relation.js";
 import { ancestryBreakdown, colorForOrigin } from "./ancestry.js";
+import { bloodRelativeIds, findOldestAncestor } from "./model.js";
 import { createBirthplaceMap } from "./map.js";
 import { connectorPaths } from "./geometry.js";
 import {
@@ -35,6 +36,7 @@ const state = {
   dirty: false,
   selectedId: null,
   showUnconfirmed: localStorage.getItem(SHOW_KEY) === "1",
+  bloodOnly: false,
   layout: null,
   view: { tx: 40, ty: 40, scale: 1 },
   fitted: false,
@@ -107,7 +109,8 @@ function renderStatus() {
     state.origin === "sample" ? "Showing the fictional sample." : "Loaded from the family file. Edits stay in this browser until you export."
   );
   const hiddenText = hidden ? ` ${hidden} unconfirmed ${state.showUnconfirmed ? "shown" : "hidden"}.` : "";
-  document.querySelector("#status-line").textContent = `${shown} people.${hiddenText} ${where}`;
+  const bloodText = state.bloodOnly && state.layout ? ` Showing ${state.layout.cards.length} blood relatives.` : "";
+  document.querySelector("#status-line").textContent = `${shown} people.${hiddenText}${bloodText} ${where}`;
   document.querySelector("#subtitle").textContent = state.doc.title || "Family tree";
   const banner = document.querySelector("#banner");
   if (state.origin === "sample") {
@@ -119,8 +122,23 @@ function renderStatus() {
   }
 }
 
+function layoutSource() {
+  if (!state.bloodOnly) return state.doc;
+  const blood = bloodRelativeIds(state.doc, state.doc.focusId || "fe-START");
+  const visible = new Set(state.doc.people.filter((person) => blood.has(person.id) && (state.showUnconfirmed || person.confirmed !== false)).map((person) => person.id));
+  return {
+    ...state.doc,
+    people: state.doc.people.filter((person) => visible.has(person.id)),
+    marriages: state.doc.marriages.filter((marriage) => marriage.spouses.every((id) => visible.has(id))),
+    childLinks: state.doc.childLinks
+      .filter((link) => visible.has(link.childId))
+      .map((link) => ({ ...link, parentIds: (link.parentIds || []).filter((id) => visible.has(id)) }))
+      .filter((link) => link.parentIds.length),
+  };
+}
+
 function renderTree(refit) {
-  state.layout = layoutTree(state.doc, { includeUnconfirmed: state.showUnconfirmed });
+  state.layout = layoutTree(layoutSource(), { includeUnconfirmed: state.bloodOnly ? true : state.showUnconfirmed });
   world.replaceChildren();
   world.style.width = `${state.layout.width}px`;
   world.style.height = `${state.layout.height}px`;
@@ -258,9 +276,14 @@ function zoomAt(nextScale, clientX, clientY) {
   applyView();
 }
 
-function selectPerson(id, { pan = true, fromSearch = false } = {}) {
+function selectPerson(id, { pan = true, fromSearch = false, zoom = false } = {}) {
   const person = personById(id);
   if (!person) return;
+  if (state.bloodOnly && !bloodRelativeIds(state.doc, state.doc.focusId || "fe-START").has(id)) {
+    state.bloodOnly = false;
+    syncBloodButton();
+    renderTree(false);
+  }
   if (person.confirmed === false && !state.showUnconfirmed) {
     state.showUnconfirmed = true;
     showUnconfirmed.checked = true;
@@ -272,7 +295,7 @@ function selectPerson(id, { pan = true, fromSearch = false } = {}) {
     card.classList.toggle("selected", card.dataset.id === id);
   });
   renderPanel();
-  if (pan) centerOn(id, { zoom: fromSearch, animate: fromSearch });
+  if (pan) centerOn(id, { zoom: fromSearch || zoom, animate: fromSearch || zoom });
   if (fromSearch) {
     flashCard(id);
     searchInput.value = "";
@@ -848,6 +871,20 @@ function showView(mode) {
   }
 }
 
+function syncBloodButton() {
+  const button = document.querySelector("#blood-only");
+  if (!button) return;
+  button.classList.toggle("on", state.bloodOnly);
+  button.setAttribute("aria-pressed", state.bloodOnly ? "true" : "false");
+}
+
+function showOldestAncestor() {
+  const id = findOldestAncestor(state.doc, state.doc.focusId || "fe-START");
+  if (!id) return;
+  showView("tree");
+  selectPerson(id, { zoom: true });
+}
+
 function bind() {
   birthMap = createBirthplaceMap({
     getDoc: () => state.doc,
@@ -864,6 +901,14 @@ function bind() {
     localStorage.setItem(SHOW_KEY, state.showUnconfirmed ? "1" : "0");
     if (!state.showUnconfirmed && personById(state.selectedId)?.confirmed === false) closePanel();
     renderTree(false);
+  });
+  document.querySelector("#oldest-ancestor").addEventListener("click", showOldestAncestor);
+  document.querySelector("#blood-only").addEventListener("click", () => {
+    state.bloodOnly = !state.bloodOnly;
+    syncBloodButton();
+    if (state.bloodOnly && state.selectedId && !bloodRelativeIds(state.doc, state.doc.focusId || "fe-START").has(state.selectedId)) closePanel();
+    renderTree(true);
+    showView("tree");
   });
   document.querySelector("#tab-tree").addEventListener("click", () => showView("tree"));
   document.querySelector("#tab-map").addEventListener("click", () => showView("map"));
