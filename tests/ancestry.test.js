@@ -2,6 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { readFileSync } from "node:fs";
 import { ancestryBreakdown, colorForOrigin, originFromPlace } from "../js/ancestry.js";
+import { relationTo } from "../js/relation.js";
 import { analyzeLayout } from "../js/geometry.js";
 import { LAYOUT, layoutTree } from "../js/layout.js";
 import { bloodRelativeIds, findOldestAncestor, mcsherryLineIds, siblingsOf } from "../js/model.js";
@@ -83,7 +84,7 @@ test("Finn's chart shows known origins only, scaled to the full ring", () => {
   assert.equal(result.slices.some((slice) => slice.label === "Undocumented"), false);
   assert.equal(result.slices.reduce((sum, slice) => sum + Math.round(slice.percent * 10), 0), 1000);
   const ireland = result.slices.find((slice) => slice.label === "Ireland");
-  assert.ok(ireland && ireland.percent > 0);
+  assert.ok(ireland && ireland.percent >= 18);
   assert.ok(result.documentedShare > 0.5);
   const labels = result.slices.map((slice) => slice.label);
   assert.ok(labels.includes("Québec / French"));
@@ -179,6 +180,10 @@ test("the McSherry line keeps the paternal chain, McSherry siblings and children
   }
   assert.equal(line.has("obit-thomas-spillane"), false);
   assert.equal(line.has("ie-john-spillane"), false);
+  for (const id of ["r7-patrick-mcsharry-1853", "r7-bridget-rooney-mcsherry", "r7-james-mcsherry-1881", "r7-pat-mcsherry-1882", "r7-anna-delia-mcsherry-mahoney", "r7-philip-mcsherry-1887", "r7-edward-mahoney"]) {
+    assert.equal(line.has(id), true, id);
+  }
+  assert.equal(relationTo(family, "r7-patrick-mcsharry-1853"), "3rd-great-grandfather");
   const visible = line;
   const doc = {
     ...family,

@@ -3646,7 +3646,7 @@
       "birthDate": "1889-08",
       "deathDate": "1957",
       "confirmed": true,
-      "notes": "Father of Bernard P. \"Barney\" McSherry (b. 1916, Du Quoin). SSA NUMIDENT for Bernard P. McSherry (SSN issued Illinois; b. 10 Nov 1916 DuQuoin, Perry Co.; d. 28 Jul 1996, last residence ZIP 62260 Millstadt) names parents Bernard T. McSherry and Philomena Metten. Find a Grave: Barney Thomas McSherry, 8 Aug 1889 – 1957, Sacred Heart Cemetery, Du Quoin (Sec./Lot D 7 5), beside Philomena (D 7 6). SSA claim record gives 18 Aug 1889 (day differs). Birthplace not found. Round 6: SSA NUMIDENT claim record (Barney McSherry, SSN 351-12-3442 issued in Illinois; life claim 21 Nov 1955, Mt. Vernon, IL district office) gives birth 18 Aug 1889; Find a Grave gives 8 Aug 1889, so the tree keeps 1889-08. He does not appear in the complete USGenWeb transcriptions of the 1900 or 1910 Perry County census (all Du Quoin districts are covered), so he arrived in Du Quoin between 1910 and 1916; birthplace still undocumented.",
+      "notes": "Father of Bernard P. \"Barney\" McSherry (b. 1916, Du Quoin). SSA NUMIDENT for Bernard P. McSherry (SSN issued Illinois; b. 10 Nov 1916 DuQuoin, Perry Co.; d. 28 Jul 1996, last residence ZIP 62260 Millstadt) names parents Bernard T. McSherry and Philomena Metten. Find a Grave: Barney Thomas McSherry, 8 Aug 1889 – 1957, Sacred Heart Cemetery, Du Quoin (Sec./Lot D 7 5), beside Philomena (D 7 6). SSA claim record gives 18 Aug 1889 (day differs). Born in Scranton Township, Osage County, Kansas, per Find a Grave memorial 59004655. No record is cited there, so treat this as moderately sourced. Round 7: parents identified as Patrick McSherry/McSharry (1853–1890, b. Co. Leitrim, Ireland) and Bridget Rooney. 1895 Kansas State Census, City of Scranton, Osage Co. (vol. 273 p. 8): Bernard McSherry, 5, born Kansas, in the household of widow Bridgett McSherry (34, Ireland) with James 14, Patrick 12, Annie 10 and Philip 8. Annie (Anna D.) and Patrick (Pat) are documented children of Patrick McSherry and Bridget Rooney (SSA NUMIDENT; Anna's obituary, born Scranton 1884), and Philip is buried on Patrick McSharry's stone at Mt. Calvary, Scranton. Brother Pat also settled in southern Illinois (SSA claim, Mt Vernon IL office; buried Carbondale 1962). Barney's own SSA claim (SSN 351-12-3442, Mt Vernon IL office 1955) gives b. 18 Aug 1889 but no parents. A direct document naming Barney's parents (his SS-5, death certificate or 1957 obituary) is still to be found.",
       "links": [
         {
           "type": "source",
@@ -3672,12 +3672,17 @@
           "type": "source",
           "label": "USGenWeb – Perry Co., IL 1910 census index (no McSherry)",
           "url": "https://www.us-census.org/pub/usgenweb/census/il/perry/1910/_indx-m.txt"
+        },
+        {
+          "type": "source",
+          "label": "1895 Kansas State Census index (KSHS) – McSherry, City of Scranton, Osage Co., vol. 273 p. 8",
+          "url": "https://www.kansashistory.gov/genealogy/genealogy_censuses/search/surname:McSherry/fname:/city:/county:/submit:SEARCH"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Scranton Township, Osage County, Kansas, USA",
+      "birthplaceLat": 38.7797,
+      "birthplaceLon": -95.7364,
+      "birthplacePrecision": "city"
     },
     {
       "id": "r26-philomena-metten",
@@ -8211,6 +8216,227 @@
       "birthplaceLon": -6.6065155,
       "birthplacePrecision": "county",
       "notes": "Labourer. Named as the father of Mary Kinsella on the 14 Nov 1869 Taghmon marriage register."
+    },
+    {
+      "id": "r7-patrick-mcsharry-1853",
+      "firstName": "Patrick",
+      "lastName": "McSherry",
+      "displayName": "Patrick McSherry (McSharry)",
+      "birthSurname": "McSherry",
+      "sex": "male",
+      "birthDate": "1853-02-06",
+      "deathDate": "1890-08-13",
+      "confirmed": true,
+      "notes": "Father of Bernard Thomas \"Barney\" McSherry. Coal-town Irish immigrant to Scranton, Osage County, Kansas. Gravestone at Mt. Calvary Catholic Cemetery, Scranton (spelled McSharry): b. 6 Feb 1853, d. 13 Aug 1890, aged 37y 6m 7d, 'born in Leitrim Co, Ire'. His son Philip (d. 1904) is on the same stone. Named as father, with Bridget Rooney, in the SSA NUMIDENT records of his children Pat (b. 1882) and Anna D. (b. 1884, Scranton). He died when Barney was 1, which is why the 1895 Kansas census shows widow Bridgett heading the household. Parents in Ireland not yet found (pre-1864, needs Leitrim Catholic parish registers).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Mt. Calvary Catholic Cemetery, Scranton, KS – tombstone transcription (read 12 Sep 1982)",
+          "url": "https://www.interment.net/data/us/ks/osage/mt_calvary1.htm"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Patrick McSharry (1853–1890), Mount Calvary Catholic Cemetery, Scranton",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Patrick&lastname=McSharry&deathyear=1890"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Pat McSherry (SSN 343-05-4362), b. 26 Oct 1882, parents Patrick McSherry & Briget Rooney",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_32.html"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Anna D. Mahoney (SSN 514-52-8938), parents Patrick McSherry & Bridget Rooney",
+          "url": "https://sortedbyname.com/letter_m/mahoney/index_20.html"
+        },
+        {
+          "type": "obituary",
+          "label": "Anna Delia Mahoney obituary (Chanute, KS, Dec 1988) – Genealogy Trails",
+          "url": "https://genealogytrails.com/kan/neosho/obitsm.html"
+        }
+      ],
+      "birthplace": "County Leitrim, Ireland",
+      "birthplaceLat": 54.1167,
+      "birthplaceLon": -8,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r7-bridget-rooney-mcsherry",
+      "firstName": "Bridget",
+      "lastName": "McSherry",
+      "displayName": "Bridget McSherry (Rooney)",
+      "birthSurname": "Rooney",
+      "sex": "female",
+      "birthDate": "1861",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Mother of Bernard Thomas \"Barney\" McSherry. Maiden name Rooney per the SSA NUMIDENT records of her children Pat (1882) and Anna D. (1884) and Anna's 1988 obituary ('daughter of Patrick and Bridget Rooney McSherry'). 1895 Kansas State Census, City of Scranton, Osage Co. (vol. 273 p. 8): Bridgett McSherry, 34, born Ireland, widowed head of a household with James 14, Patrick 12, Annie 10, Philip 8 and Bernard 5. Birth year ~1861 from that census. Death not yet found.",
+      "links": [
+        {
+          "type": "source",
+          "label": "1895 Kansas State Census index (KSHS) – McSherry, City of Scranton, Osage Co., vol. 273 p. 8",
+          "url": "https://www.kansashistory.gov/genealogy/genealogy_censuses/search/surname:McSherry/fname:/city:/county:/submit:SEARCH"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Pat McSherry (SSN 343-05-4362), b. 26 Oct 1882, parents Patrick McSherry & Briget Rooney",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_32.html"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Anna D. Mahoney (SSN 514-52-8938), parents Patrick McSherry & Bridget Rooney",
+          "url": "https://sortedbyname.com/letter_m/mahoney/index_20.html"
+        },
+        {
+          "type": "obituary",
+          "label": "Anna Delia Mahoney obituary (Chanute, KS, Dec 1988) – Genealogy Trails",
+          "url": "https://genealogytrails.com/kan/neosho/obitsm.html"
+        }
+      ],
+      "birthplace": "Ireland",
+      "birthplaceLat": 53.4129,
+      "birthplaceLon": -8.2439,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r7-james-mcsherry-1881",
+      "firstName": "James",
+      "lastName": "McSherry",
+      "displayName": "James McSherry",
+      "birthSurname": "McSherry",
+      "sex": "male",
+      "birthDate": "1881",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Eldest child in the 1895 Kansas State Census household of widow Bridgett McSherry, City of Scranton, Osage Co.: James, 14, born Kansas. Brother of Barney McSherry. Later life not yet traced.",
+      "links": [
+        {
+          "type": "source",
+          "label": "1895 Kansas State Census index (KSHS) – McSherry, City of Scranton, Osage Co., vol. 273 p. 8",
+          "url": "https://www.kansashistory.gov/genealogy/genealogy_censuses/search/surname:McSherry/fname:/city:/county:/submit:SEARCH"
+        }
+      ],
+      "birthplace": "Kansas, USA",
+      "birthplaceLat": 38.4937,
+      "birthplaceLon": -98.3804,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r7-pat-mcsherry-1882",
+      "firstName": "Pat",
+      "lastName": "McSherry",
+      "displayName": "Patrick \"Pat\" McSherry",
+      "birthSurname": "McSherry",
+      "sex": "male",
+      "birthDate": "1882-10-26",
+      "deathDate": "1962-05-24",
+      "confirmed": true,
+      "notes": "Brother of Barney McSherry. SSA NUMIDENT: Pat McSherry, SSN 343-05-4362 (Illinois), b. 26 Oct 1882, son of Patrick McSherry and Briget Rooney; life claim 4 Nov 1950 at the Mt Vernon, Illinois office (the same district office as Barney's 1955 claim). 1895 Kansas census: Patrick, 12, born Kansas, in mother Bridgett's household in Scranton. Find a Grave: Patrick McSherry, 26 Oct 1882 – 24 May 1962, Oakland Cemetery, Carbondale, Jackson Co., IL (Carbondale is where Barney's grandson Pat was born in 1939).",
+      "links": [
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Pat McSherry (SSN 343-05-4362), b. 26 Oct 1882, parents Patrick McSherry & Briget Rooney",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_32.html"
+        },
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Patrick McSherry (26 Oct 1882 – 24 May 1962), Oakland Cemetery, Carbondale, IL",
+          "url": "https://www.findagrave.com/memorial/search?firstname=Pat&lastname=McSherry&birthyear=1882"
+        },
+        {
+          "type": "source",
+          "label": "1895 Kansas State Census index (KSHS) – McSherry, City of Scranton, Osage Co., vol. 273 p. 8",
+          "url": "https://www.kansashistory.gov/genealogy/genealogy_censuses/search/surname:McSherry/fname:/city:/county:/submit:SEARCH"
+        }
+      ],
+      "birthplace": "Kansas, USA",
+      "birthplaceLat": 38.4937,
+      "birthplaceLon": -98.3804,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r7-anna-delia-mcsherry-mahoney",
+      "firstName": "Anna",
+      "lastName": "Mahoney",
+      "displayName": "Anna Delia Mahoney (McSherry)",
+      "birthSurname": "McSherry",
+      "sex": "female",
+      "birthDate": "1884-12-27",
+      "deathDate": "1988-12-10",
+      "confirmed": true,
+      "notes": "Sister of Barney McSherry. Born 27 Dec 1884 at Scranton, KS, daughter of Patrick and Bridget Rooney McSherry (obituary and SSA NUMIDENT, SSN 514-52-8938). Teacher (Emporia State), taught in Arizona; returned to Scranton 1909; married Edward Mahoney 4 Sep 1909; farmed near Eureka from 1932, moved to Chanute 1937. Died 10 Dec 1988 at Chanute, aged 103; buried St. Patrick's Cemetery, Chanute. Obituary says she was predeceased by three sisters and four brothers (four brothers = James, Pat, Philip and Barney).",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Anna Delia Mahoney obituary (Chanute, KS, Dec 1988) – Genealogy Trails",
+          "url": "https://genealogytrails.com/kan/neosho/obitsm.html"
+        },
+        {
+          "type": "source",
+          "label": "SSA NUMIDENT – Anna D. Mahoney (SSN 514-52-8938), parents Patrick McSherry & Bridget Rooney",
+          "url": "https://sortedbyname.com/letter_m/mahoney/index_20.html"
+        },
+        {
+          "type": "source",
+          "label": "1895 Kansas State Census index (KSHS) – McSherry, City of Scranton, Osage Co., vol. 273 p. 8",
+          "url": "https://www.kansashistory.gov/genealogy/genealogy_censuses/search/surname:McSherry/fname:/city:/county:/submit:SEARCH"
+        }
+      ],
+      "birthplace": "Scranton, Osage County, Kansas, USA",
+      "birthplaceLat": 38.7797,
+      "birthplaceLon": -95.7364,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r7-philip-mcsherry-1887",
+      "firstName": "Philip",
+      "lastName": "McSherry",
+      "displayName": "Philip McSherry (McSharry)",
+      "birthSurname": "McSherry",
+      "sex": "male",
+      "birthDate": "1887-01-21",
+      "deathDate": "1904-03-07",
+      "confirmed": true,
+      "notes": "Brother of Barney McSherry. 1895 Kansas census: Philip, 8, born Kansas, in Bridgett McSherry's Scranton household. Gravestone at Mt. Calvary Catholic Cemetery, Scranton: Philip McSharry, d. 7 Mar 1904, aged 17y 1m 15d, same stone as Patrick McSharry (so born ~21 Jan 1887, calculated).",
+      "links": [
+        {
+          "type": "source",
+          "label": "1895 Kansas State Census index (KSHS) – McSherry, City of Scranton, Osage Co., vol. 273 p. 8",
+          "url": "https://www.kansashistory.gov/genealogy/genealogy_censuses/search/surname:McSherry/fname:/city:/county:/submit:SEARCH"
+        },
+        {
+          "type": "source",
+          "label": "Mt. Calvary Catholic Cemetery, Scranton, KS – tombstone transcription (read 12 Sep 1982)",
+          "url": "https://www.interment.net/data/us/ks/osage/mt_calvary1.htm"
+        }
+      ],
+      "birthplace": "Kansas, USA",
+      "birthplaceLat": 38.4937,
+      "birthplaceLon": -98.3804,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r7-edward-mahoney",
+      "firstName": "Edward",
+      "lastName": "Mahoney",
+      "displayName": "Edward Mahoney",
+      "birthSurname": "Mahoney",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "1955-06-01",
+      "confirmed": true,
+      "notes": "Husband of Anna Delia McSherry (married 4 Sep 1909, per her obituary); died 1 Jun 1955.",
+      "links": [
+        {
+          "type": "obituary",
+          "label": "Anna Delia Mahoney obituary (Chanute, KS, Dec 1988) – Genealogy Trails",
+          "url": "https://genealogytrails.com/kan/neosho/obitsm.html"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
     }
   ],
   "marriages": [
@@ -9431,6 +9657,26 @@
         "ie-mary-kinsella"
       ],
       "startDate": "1869-11-14",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r7-patrick-mcsharry--bridget-rooney",
+      "spouses": [
+        "r7-patrick-mcsharry-1853",
+        "r7-bridget-rooney-mcsherry"
+      ],
+      "startDate": "",
+      "endDate": "1890-08-13",
+      "status": "married"
+    },
+    {
+      "id": "m-r7-edward-mahoney--anna-mcsherry",
+      "spouses": [
+        "r7-edward-mahoney",
+        "r7-anna-delia-mcsherry-mahoney"
+      ],
+      "startDate": "1909-09-04",
       "endDate": "",
       "status": "married"
     }
@@ -11865,6 +12111,66 @@
         "father"
       ],
       "marriageId": ""
+    },
+    {
+      "childId": "r26-barney-t-mcsherry",
+      "parentIds": [
+        "r7-patrick-mcsharry-1853",
+        "r7-bridget-rooney-mcsherry"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r7-patrick-mcsharry--bridget-rooney"
+    },
+    {
+      "childId": "r7-james-mcsherry-1881",
+      "parentIds": [
+        "r7-patrick-mcsharry-1853",
+        "r7-bridget-rooney-mcsherry"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r7-patrick-mcsharry--bridget-rooney"
+    },
+    {
+      "childId": "r7-pat-mcsherry-1882",
+      "parentIds": [
+        "r7-patrick-mcsharry-1853",
+        "r7-bridget-rooney-mcsherry"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r7-patrick-mcsharry--bridget-rooney"
+    },
+    {
+      "childId": "r7-anna-delia-mcsherry-mahoney",
+      "parentIds": [
+        "r7-patrick-mcsharry-1853",
+        "r7-bridget-rooney-mcsherry"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r7-patrick-mcsharry--bridget-rooney"
+    },
+    {
+      "childId": "r7-philip-mcsherry-1887",
+      "parentIds": [
+        "r7-patrick-mcsharry-1853",
+        "r7-bridget-rooney-mcsherry"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r7-patrick-mcsharry--bridget-rooney"
     }
   ]
 }
