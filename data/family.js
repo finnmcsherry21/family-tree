@@ -756,7 +756,7 @@ export const family = {
       "birthDate": "1915-01-14",
       "deathDate": "2000-05-03",
       "confirmed": true,
-      "notes": "First name Helen; went by Louise. Buried at Mount Evergreen Cemetery, Millstadt, Illinois.",
+      "notes": "First name Helen; went by Louise. Buried at Mount Evergreen Cemetery, Millstadt, Illinois. Round 6: SSA record Helen L. McSherry, SSN 333-10-5205 (issued in Illinois), b. 14 Jan 1915, d. 3 May 2000; life claim 20 Oct 1976 at the East St. Louis, IL office. The available extract gives no birthplace or parents.",
       "links": [
         {
           "type": "findagrave",
@@ -767,6 +767,11 @@ export const family = {
           "type": "source",
           "label": "Belleville News-Democrat obituary index",
           "url": "https://stclair-ilgs.org/collections/newspaper/indexes/bnd-1994-2001-m/"
+        },
+        {
+          "type": "source",
+          "label": "SortedByName – McSherry (SSA NUMIDENT, Helen L.)",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_16.html"
         }
       ],
       "birthplace": "",
@@ -1143,23 +1148,6 @@ export const family = {
       "birthplacePrecision": ""
     },
     {
-      "id": "fe-TWKN3",
-      "firstName": "",
-      "lastName": "",
-      "displayName": "",
-      "birthSurname": "",
-      "sex": "unknown",
-      "birthDate": "",
-      "deathDate": "",
-      "confirmed": false,
-      "notes": "",
-      "links": [],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
-    },
-    {
       "id": "fe-MQ5PD",
       "firstName": "Jenny",
       "lastName": "Mello",
@@ -1458,23 +1446,6 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": [],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
-    },
-    {
-      "id": "fe-Y71LC",
-      "firstName": "___",
-      "lastName": "Moody",
-      "displayName": "___ Moody",
-      "birthSurname": "",
-      "sex": "male",
-      "birthDate": "",
-      "deathDate": "",
-      "confirmed": false,
       "notes": "",
       "links": [],
       "birthplace": "",
@@ -2403,7 +2374,7 @@ export const family = {
       "birthDate": "1876",
       "deathDate": "1965-03-30",
       "confirmed": true,
-      "notes": "Born in County Wexford, Ireland. Also known as Nellie. Died in Taunton, Massachusetts.",
+      "notes": "Born in County Wexford, Ireland. Also known as Nellie. Died in Taunton, Massachusetts. Round 6: her Find a Grave memorial names her siblings Frances M. (Wright) Donovan, John P. Wright and Anastasia M. (Wright) Makin (added).",
       "links": [
         {
           "type": "source",
@@ -2431,12 +2402,17 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Bangor, then Butte County, California.",
+      "notes": "Bangor, then Butte County, California. Round 6: named as Peter H. Ronsse (father) in the SSA NUMIDENT of Peter Harry Ronsse Jr. (b. 24 Mar 1916, Bangor, CA). No NUMIDENT, grave or census extract for Peter Sr. himself was found.",
       "links": [
         {
           "type": "source",
           "label": "SS records",
           "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        },
+        {
+          "type": "source",
+          "label": "SortedByName – Ronsse (SSA NUMIDENT)",
+          "url": "https://sortedbyname.com/letter_r/ronsse/index_2.html"
         }
       ],
       "birthplace": "",
@@ -2454,7 +2430,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Butte County, California.",
+      "notes": "Butte County, California. Round 6: maiden name Rotterdam (Emily R. Rotterdam) per her son's SSA NUMIDENT.",
       "links": [
         {
           "type": "source",
@@ -2465,6 +2441,11 @@ export const family = {
           "type": "source",
           "label": "1950 census",
           "url": "https://1950census.archives.gov"
+        },
+        {
+          "type": "source",
+          "label": "SortedByName – Rotterdam (SSA NUMIDENT)",
+          "url": "https://sortedbyname.com/letter_r/rotterdam.html"
         }
       ],
       "birthplace": "",
@@ -3656,7 +3637,7 @@ export const family = {
       "birthDate": "1889-08",
       "deathDate": "1957",
       "confirmed": true,
-      "notes": "Father of Bernard P. \"Barney\" McSherry (b. 1916, Du Quoin). SSA NUMIDENT for Bernard P. McSherry (SSN issued Illinois; b. 10 Nov 1916 DuQuoin, Perry Co.; d. 28 Jul 1996, last residence ZIP 62260 Millstadt) names parents Bernard T. McSherry and Philomena Metten. Find a Grave: Barney Thomas McSherry, 8 Aug 1889 – 1957, Sacred Heart Cemetery, Du Quoin (Sec./Lot D 7 5), beside Philomena (D 7 6). SSA claim record gives 18 Aug 1889 (day differs). Birthplace not found.",
+      "notes": "Father of Bernard P. \"Barney\" McSherry (b. 1916, Du Quoin). SSA NUMIDENT for Bernard P. McSherry (SSN issued Illinois; b. 10 Nov 1916 DuQuoin, Perry Co.; d. 28 Jul 1996, last residence ZIP 62260 Millstadt) names parents Bernard T. McSherry and Philomena Metten. Find a Grave: Barney Thomas McSherry, 8 Aug 1889 – 1957, Sacred Heart Cemetery, Du Quoin (Sec./Lot D 7 5), beside Philomena (D 7 6). SSA claim record gives 18 Aug 1889 (day differs). Birthplace not found. Round 6: SSA NUMIDENT claim record (Barney McSherry, SSN 351-12-3442 issued in Illinois; life claim 21 Nov 1955, Mt. Vernon, IL district office) gives birth 18 Aug 1889; Find a Grave gives 8 Aug 1889, so the tree keeps 1889-08. He does not appear in the complete USGenWeb transcriptions of the 1900 or 1910 Perry County census (all Du Quoin districts are covered), so he arrived in Du Quoin between 1910 and 1916; birthplace still undocumented.",
       "links": [
         {
           "type": "source",
@@ -3672,6 +3653,16 @@ export const family = {
           "type": "source",
           "label": "SSA NUMIDENT (SortedByName) – Barney McSherry / Mary P. King",
           "url": "https://sortedbyname.com/letter_m/mcsherry/index_4.html"
+        },
+        {
+          "type": "source",
+          "label": "SortedByName – McSherry (SSA NUMIDENT, Barney b. 18 Aug 1889)",
+          "url": "https://sortedbyname.com/letter_m/mcsherry/index_4.html"
+        },
+        {
+          "type": "source",
+          "label": "USGenWeb – Perry Co., IL 1910 census index (no McSherry)",
+          "url": "https://www.us-census.org/pub/usgenweb/census/il/perry/1910/_indx-m.txt"
         }
       ],
       "birthplace": "",
@@ -3689,7 +3680,7 @@ export const family = {
       "birthDate": "1887-07-29",
       "deathDate": "1987-06-15",
       "confirmed": true,
-      "notes": "Mother of Bernard P. \"Barney\" McSherry (b. 1916) per his SSA NUMIDENT record. Find a Grave: Philomena Bernadina \"Minnie\" Metten McSherry, 29 Jul 1887 – 15 Jun 1987, Sacred Heart Cemetery, Du Quoin (D 7 6), next to Barney Thomas McSherry. SSDI: Minnie McSherry, b. 28 Jul 1887, d. Jun 1987, last residence Joplin, MO (ZIP 64801). Birthplace not found.",
+      "notes": "Mother of Bernard P. \"Barney\" McSherry (b. 1916) per his SSA NUMIDENT record. Find a Grave: Philomena Bernadina \"Minnie\" Metten McSherry, 29 Jul 1887 – 15 Jun 1987, Sacred Heart Cemetery, Du Quoin (D 7 6), next to Barney Thomas McSherry. SSDI: Minnie McSherry, b. 28 Jul 1887, d. Jun 1987, last residence Joplin, MO (ZIP 64801). Birthplace not found. Round 6: SSA NUMIDENT entries for both children (Bernard P., b. 1916; Mary Patricia, b. 1923) name her as Philomena / Minnie Metten. A John Henry Metten (b. 2 Oct 1878, Du Quoin, IL; SSA claim) lived in Du Quoin in 1900 and 1910 with parents born in Ohio, but no record linking him to Philomena was found, so he is not added. Philomena does not appear in the 1900 or 1910 Perry County census transcriptions.",
       "links": [
         {
           "type": "source",
@@ -3705,6 +3696,11 @@ export const family = {
           "type": "source",
           "label": "SSDI (SortedByName) – Minnie McSherry 1887–1987",
           "url": "https://sortedbyname.com/letter_m/mcsherry/index_30.html"
+        },
+        {
+          "type": "source",
+          "label": "SortedByName – Metten (SSA NUMIDENT)",
+          "url": "https://sortedbyname.com/letter_m/metten/index_7.html"
         }
       ],
       "birthplace": "",
@@ -6129,6 +6125,1879 @@ export const family = {
       "birthplaceLat": 46.8875461,
       "birthplaceLon": -71.0748734,
       "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-proulx-2",
+      "firstName": "Jean",
+      "lastName": "Proulx",
+      "displayName": "Jean Proulx",
+      "birthSurname": "Proulx",
+      "sex": "male",
+      "birthDate": "1651",
+      "deathDate": "1711-05-21",
+      "confirmed": true,
+      "notes": "Father of Jean François Proulx; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Vertou, Bretagne, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Proulx-2",
+          "url": "https://www.wikitree.com/wiki/Proulx-2"
+        }
+      ],
+      "birthplace": "Vertou, Bretagne, France",
+      "birthplaceLat": 47.168521,
+      "birthplaceLon": -1.472224,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-boyer-28",
+      "firstName": "Antoine",
+      "lastName": "Boyer",
+      "displayName": "Antoine Boyer",
+      "birthSurname": "Boyer",
+      "sex": "male",
+      "birthDate": "1671-04-10",
+      "deathDate": "1747-03-27",
+      "confirmed": true,
+      "notes": "Father of Marie-Jeanne Boyer; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: La Prairie, Canada, Nouvelle-France. Military: captain of the Saint-Lambert militia (1729), per WikiTree bio.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Boyer-28",
+          "url": "https://www.wikitree.com/wiki/Boyer-28"
+        }
+      ],
+      "birthplace": "La Prairie, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.417547,
+      "birthplaceLon": -73.489143,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-cousineau-38",
+      "firstName": "Marie Jeanne",
+      "lastName": "Cousineau",
+      "displayName": "Marie Jeanne Cousineau",
+      "birthSurname": "Cousineau",
+      "sex": "female",
+      "birthDate": "1691-10-02",
+      "deathDate": "1775-01-13",
+      "confirmed": true,
+      "notes": "Mother of Jean Baptiste Groulx; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Cousineau-38",
+          "url": "https://www.wikitree.com/wiki/Cousineau-38"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-cousineau-41",
+      "firstName": "Marie Louise",
+      "lastName": "Cousineau",
+      "displayName": "Marie Louise Cousineau",
+      "birthSurname": "Cousineau",
+      "sex": "female",
+      "birthDate": "1697-04-26",
+      "deathDate": "1775-01-09",
+      "confirmed": true,
+      "notes": "Mother of Cunegonde Langevin; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Cousineau-41",
+          "url": "https://www.wikitree.com/wiki/Cousineau-41"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-lauzon-15",
+      "firstName": "Michel",
+      "lastName": "Lauzon",
+      "displayName": "Michel Lauzon",
+      "birthSurname": "Lauzon",
+      "sex": "male",
+      "birthDate": "1673-02-19",
+      "deathDate": "1749-11-08",
+      "confirmed": true,
+      "notes": "Father of Marie Catherine Lauzon; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Lauzon-15",
+          "url": "https://www.wikitree.com/wiki/Lauzon-15"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-petit-31",
+      "firstName": "Marie Gertrude",
+      "lastName": "Petit",
+      "displayName": "Marie Gertrude Petit",
+      "birthSurname": "Petit",
+      "sex": "female",
+      "birthDate": "1669-06-29",
+      "deathDate": "1737-12-21",
+      "confirmed": true,
+      "notes": "Mother of Marie Sénécal; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Trois-Rivières, Canada, Nouvelle France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Petit-31",
+          "url": "https://www.wikitree.com/wiki/Petit-31"
+        }
+      ],
+      "birthplace": "Trois-Rivières, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.343232,
+      "birthplaceLon": -72.542849,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-damois-1",
+      "firstName": "Marie",
+      "lastName": "Damois",
+      "displayName": "Marie Damois",
+      "birthSurname": "Damois",
+      "sex": "female",
+      "birthDate": "1649",
+      "deathDate": "1708-12-20",
+      "confirmed": true,
+      "notes": "Mother of Marie Thérèse Faucher; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Elbeuf, Normandie, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Damois-1",
+          "url": "https://www.wikitree.com/wiki/Damois-1"
+        }
+      ],
+      "birthplace": "Elbeuf, Normandie, France",
+      "birthplaceLat": 49.287109,
+      "birthplaceLon": 1.0109,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-coiteux-1",
+      "firstName": "Marie Anne",
+      "lastName": "Coiteux",
+      "displayName": "Marie Anne Coiteux",
+      "birthSurname": "Coiteux",
+      "sex": "female",
+      "birthDate": "1687-02-12",
+      "deathDate": "1726-05-22",
+      "confirmed": true,
+      "notes": "Mother of Marie Catherine Lauzon; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Contrecoeur, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Coiteux-1",
+          "url": "https://www.wikitree.com/wiki/Coiteux-1"
+        }
+      ],
+      "birthplace": "Contrecoeur, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.857378,
+      "birthplaceLon": -73.237431,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-bouvier-5",
+      "firstName": "Pierre",
+      "lastName": "Bouvier",
+      "displayName": "Pierre Bouvier",
+      "birthSurname": "Bouvier",
+      "sex": "male",
+      "birthDate": "1675-10-12",
+      "deathDate": "1715-03-16",
+      "confirmed": true,
+      "notes": "Father of Marie Anne Bouvier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Québec, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Bouvier-5",
+          "url": "https://www.wikitree.com/wiki/Bouvier-5"
+        }
+      ],
+      "birthplace": "Québec, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.813743,
+      "birthplaceLon": -71.208406,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-dupaul-5",
+      "firstName": "Pierre",
+      "lastName": "Dupaul",
+      "displayName": "Pierre Dupaul",
+      "birthSurname": "Dupaul",
+      "sex": "male",
+      "birthDate": "1660",
+      "deathDate": "1724-02",
+      "confirmed": true,
+      "notes": "Father of Augustin Dupaul; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Dupaul-5",
+          "url": "https://www.wikitree.com/wiki/Dupaul-5"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.603354,
+      "birthplaceLon": 1.888334,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r5-leblond-5",
+      "firstName": "Marguerite",
+      "lastName": "Leblond",
+      "displayName": "Marguerite Leblond",
+      "birthSurname": "Leblond",
+      "sex": "female",
+      "birthDate": "1677",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Mother of Augustin Dupaul; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Leblond-5",
+          "url": "https://www.wikitree.com/wiki/Leblond-5"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.603354,
+      "birthplaceLon": 1.888334,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r5-meusnier-1",
+      "firstName": "Marie",
+      "lastName": "Meusnier",
+      "displayName": "Marie Meusnier",
+      "birthSurname": "Meusnier",
+      "sex": "female",
+      "birthDate": "1685-12-17",
+      "deathDate": "1743-02-11",
+      "confirmed": true,
+      "notes": "Mother of Marie Anne Bouvier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Sainte-Anne-de-Beaupré, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Meusnier-1",
+          "url": "https://www.wikitree.com/wiki/Meusnier-1"
+        }
+      ],
+      "birthplace": "Sainte-Anne-de-Beaupré, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 47.02608,
+      "birthplaceLon": -70.925336,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-faucher-11",
+      "firstName": "Marie Thérèse",
+      "lastName": "Faucher",
+      "displayName": "Marie Thérèse Faucher",
+      "birthSurname": "Faucher",
+      "sex": "female",
+      "birthDate": "1688-12-24",
+      "deathDate": "1749-05-10",
+      "confirmed": true,
+      "notes": "Mother of Marie Louise Prou; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Neuville, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Faucher-11",
+          "url": "https://www.wikitree.com/wiki/Faucher-11"
+        }
+      ],
+      "birthplace": "Neuville, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.698199,
+      "birthplaceLon": -71.584854,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-lussier-9",
+      "firstName": "Jacques",
+      "lastName": "Lussier",
+      "displayName": "Jacques Lussier",
+      "birthSurname": "Lussier",
+      "sex": "male",
+      "birthDate": "1646",
+      "deathDate": "1713-03-15",
+      "confirmed": true,
+      "notes": "Father of Jacques Lussier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Paris, Île-de-France, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Lussier-9",
+          "url": "https://www.wikitree.com/wiki/Lussier-9"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.85889,
+      "birthplaceLon": 2.320041,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-clerice-1",
+      "firstName": "Catherine",
+      "lastName": "Clerice",
+      "displayName": "Catherine Clerice",
+      "birthSurname": "Clerice",
+      "sex": "female",
+      "birthDate": "1653",
+      "deathDate": "1715-03-01",
+      "confirmed": true,
+      "notes": "Mother of Jacques Lussier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Paris, Île-de-France, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Clerice-1",
+          "url": "https://www.wikitree.com/wiki/Clerice-1"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.85889,
+      "birthplaceLon": 2.320041,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-picard-82",
+      "firstName": "Marie Anne",
+      "lastName": "Picard",
+      "displayName": "Marie Anne Picard",
+      "birthSurname": "Picard",
+      "sex": "female",
+      "birthDate": "1663-11-03",
+      "deathDate": "1697-02-04",
+      "confirmed": true,
+      "notes": "Mother of Charles Diel; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Picard-82",
+          "url": "https://www.wikitree.com/wiki/Picard-82"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-aubry-5",
+      "firstName": "Marie Anne",
+      "lastName": "Aubry",
+      "displayName": "Marie Anne Aubry",
+      "birthSurname": "Aubry",
+      "sex": "female",
+      "birthDate": "1654",
+      "deathDate": "1707-01-29",
+      "confirmed": true,
+      "notes": "Mother of Jacques Caille; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Paris, Île-de-France, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Aubry-5",
+          "url": "https://www.wikitree.com/wiki/Aubry-5"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.85889,
+      "birthplaceLon": 2.320041,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-perron-34",
+      "firstName": "Anne",
+      "lastName": "Perron",
+      "displayName": "Anne Perron",
+      "birthSurname": "Perron",
+      "sex": "female",
+      "birthDate": "1676-03-19",
+      "deathDate": "1735-09-20",
+      "confirmed": true,
+      "notes": "Mother of Joseph Éthier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: L'Ange-Gardien, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Perron-34",
+          "url": "https://www.wikitree.com/wiki/Perron-34"
+        }
+      ],
+      "birthplace": "L'Ange-Gardien, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.916738,
+      "birthplaceLon": -71.091499,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-maranda-11",
+      "firstName": "Jean",
+      "lastName": "Maranda",
+      "displayName": "Jean Maranda",
+      "birthSurname": "Maranda",
+      "sex": "male",
+      "birthDate": "1661-12-27",
+      "deathDate": "1724-09-03",
+      "confirmed": true,
+      "notes": "Father of Marie Louise Maranda; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Sainte-Catherine, La Flotte, Aunis, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Maranda-11",
+          "url": "https://www.wikitree.com/wiki/Maranda-11"
+        }
+      ],
+      "birthplace": "La Flotte, Île de Ré, Aunis, France",
+      "birthplaceLat": 46.182914,
+      "birthplaceLon": -1.318396,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-perras-7",
+      "firstName": "Marie",
+      "lastName": "Perras",
+      "displayName": "Marie Perras",
+      "birthSurname": "Perras",
+      "sex": "female",
+      "birthDate": "1673-02-02",
+      "deathDate": "1736-05-09",
+      "confirmed": true,
+      "notes": "Mother of Marie-Jeanne Boyer; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: La Prairie, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Perras-7",
+          "url": "https://www.wikitree.com/wiki/Perras-7"
+        }
+      ],
+      "birthplace": "La Prairie, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.417547,
+      "birthplaceLon": -73.489143,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-roy-308",
+      "firstName": "Marie Anne",
+      "lastName": "Roy",
+      "displayName": "Marie Anne Roy",
+      "birthSurname": "Roy",
+      "sex": "female",
+      "birthDate": "1672",
+      "deathDate": "1744-07-04",
+      "confirmed": true,
+      "notes": "Mother of Marie Josephe Babeu; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: La Prairie, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Roy-308",
+          "url": "https://www.wikitree.com/wiki/Roy-308"
+        }
+      ],
+      "birthplace": "La Prairie, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.417547,
+      "birthplaceLon": -73.489143,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-faucher-24",
+      "firstName": "Léonard",
+      "lastName": "Faucher",
+      "displayName": "Léonard Faucher",
+      "birthSurname": "Faucher",
+      "sex": "male",
+      "birthDate": "1642-05-14",
+      "deathDate": "1726-04-15",
+      "confirmed": true,
+      "notes": "Father of Marie Thérèse Faucher; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Limoges, Limousin, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Faucher-24",
+          "url": "https://www.wikitree.com/wiki/Faucher-24"
+        }
+      ],
+      "birthplace": "Limoges, Limousin, France",
+      "birthplaceLat": 45.835424,
+      "birthplaceLon": 1.264485,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-ethier-46",
+      "firstName": "André",
+      "lastName": "Éthier",
+      "displayName": "André Éthier",
+      "birthSurname": "Éthier",
+      "sex": "male",
+      "birthDate": "1678-03-06",
+      "deathDate": "1708-11-01",
+      "confirmed": true,
+      "notes": "Father of Joseph Éthier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Lachenaie, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Éthier-46",
+          "url": "https://www.wikitree.com/wiki/Éthier-46"
+        }
+      ],
+      "birthplace": "Lachenaie (Terrebonne), Québec, Canada",
+      "birthplaceLat": 45.702283,
+      "birthplaceLon": -73.553542,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-plumereau-3",
+      "firstName": "Jeanne",
+      "lastName": "Plumereau",
+      "displayName": "Jeanne Plumereau",
+      "birthSurname": "Plumereau",
+      "sex": "female",
+      "birthDate": "1675",
+      "deathDate": "1759-08-18",
+      "confirmed": true,
+      "notes": "Mother of Antoine Boudrias; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Chambly, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Plumereau-3",
+          "url": "https://www.wikitree.com/wiki/Plumereau-3"
+        }
+      ],
+      "birthplace": "Chambly, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.448347,
+      "birthplaceLon": -73.293694,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-proulx-195",
+      "firstName": "Jean",
+      "lastName": "Proulx",
+      "displayName": "Jean Proulx",
+      "birthSurname": "Proulx",
+      "sex": "male",
+      "birthDate": "1633-11-13",
+      "deathDate": "1703-12-09",
+      "confirmed": true,
+      "notes": "Father of François Prou; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Poitiers (St-Jean-Baptiste), Poitou, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Proulx-195",
+          "url": "https://www.wikitree.com/wiki/Proulx-195"
+        }
+      ],
+      "birthplace": "Poitiers, Poitou, France",
+      "birthplaceLat": 46.58026,
+      "birthplaceLon": 0.340196,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-pinel-7",
+      "firstName": "Catherine",
+      "lastName": "Pinel",
+      "displayName": "Catherine Pinel",
+      "birthSurname": "Pinel",
+      "sex": "female",
+      "birthDate": "1658-04-07",
+      "deathDate": "1723-06-13",
+      "confirmed": true,
+      "notes": "Mother of François Prou; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Québec, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pinel-7",
+          "url": "https://www.wikitree.com/wiki/Pinel-7"
+        }
+      ],
+      "birthplace": "Québec, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.813743,
+      "birthplaceLon": -71.208406,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-lefebvre-289",
+      "firstName": "Marie Françoise",
+      "lastName": "Lefebvre",
+      "displayName": "Marie Françoise Lefebvre",
+      "birthSurname": "Lefebvre",
+      "sex": "female",
+      "birthDate": "1669-10-07",
+      "deathDate": "1748-07-14",
+      "confirmed": true,
+      "notes": "Mother of Marie Madeleine Constantineau; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Québec, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Lefebvre-289",
+          "url": "https://www.wikitree.com/wiki/Lefebvre-289"
+        }
+      ],
+      "birthplace": "Québec, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.813743,
+      "birthplaceLon": -71.208406,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-paradis-106",
+      "firstName": "Marie",
+      "lastName": "Paradis",
+      "displayName": "Marie Paradis",
+      "birthSurname": "Paradis",
+      "sex": "female",
+      "birthDate": "1671-05-10",
+      "deathDate": "1702-08-20",
+      "confirmed": true,
+      "notes": "Mother of Marie Louise Maranda; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Sainte-Famille, Île d'Orléans, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Paradis-106",
+          "url": "https://www.wikitree.com/wiki/Paradis-106"
+        }
+      ],
+      "birthplace": "Sainte-Famille, Île d'Orléans, Québec, Canada",
+      "birthplaceLat": 46.972946,
+      "birthplaceLon": -70.962721,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-constantineau-28",
+      "firstName": "Pierre",
+      "lastName": "Constantineau",
+      "displayName": "Pierre Constantineau",
+      "birthSurname": "Constantineau",
+      "sex": "male",
+      "birthDate": "1664",
+      "deathDate": "1736-06-22",
+      "confirmed": true,
+      "notes": "Father of Marie Madeleine Constantineau; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Île-de-Ré, Aunis, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Constantineau-28",
+          "url": "https://www.wikitree.com/wiki/Constantineau-28"
+        }
+      ],
+      "birthplace": "Île de Ré, Aunis, France",
+      "birthplaceLat": 46.200538,
+      "birthplaceLon": -1.40028,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r5-prevost-140",
+      "firstName": "Marie Jeanne",
+      "lastName": "Prévost",
+      "displayName": "Marie Jeanne Prévost",
+      "birthSurname": "Prévost",
+      "sex": "female",
+      "birthDate": "1687-01-13",
+      "deathDate": "1755-02-22",
+      "confirmed": true,
+      "notes": "Mother of Nicolas Devoyaux-Dit-Laframboise; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Beauport, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Prévost-140",
+          "url": "https://www.wikitree.com/wiki/Prévost-140"
+        }
+      ],
+      "birthplace": "Beauport, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.898349,
+      "birthplaceLon": -71.206289,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-langevin-33",
+      "firstName": "Antoine",
+      "lastName": "Langevin",
+      "displayName": "Antoine Langevin",
+      "birthSurname": "Langevin",
+      "sex": "male",
+      "birthDate": "1685-02-16",
+      "deathDate": "1777-04-11",
+      "confirmed": true,
+      "notes": "Father of Cunegonde Langevin; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Langevin-33",
+          "url": "https://www.wikitree.com/wiki/Langevin-33"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-brien-57",
+      "firstName": "Louis",
+      "lastName": "Brien",
+      "displayName": "Louis Brien",
+      "birthSurname": "Brien",
+      "sex": "male",
+      "birthDate": "1646-04-24",
+      "deathDate": "1708-06-17",
+      "confirmed": true,
+      "notes": "Father of Anne Brien; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: La Chapelle près Ploermel, Bretagne, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Brien-57",
+          "url": "https://www.wikitree.com/wiki/Brien-57"
+        }
+      ],
+      "birthplace": "near Ploërmel, Bretagne (La Chapelle), France",
+      "birthplaceLat": 47.932379,
+      "birthplaceLon": -2.39808,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r5-bouvier-35",
+      "firstName": "Suzanne",
+      "lastName": "Bouvier",
+      "displayName": "Suzanne Bouvier",
+      "birthSurname": "Bouvier",
+      "sex": "female",
+      "birthDate": "1664-06-24",
+      "deathDate": "1736-04-19",
+      "confirmed": true,
+      "notes": "Mother of Anne Brien; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Bouvier-35",
+          "url": "https://www.wikitree.com/wiki/Bouvier-35"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-toupin-23",
+      "firstName": "Jean Baptiste",
+      "lastName": "Toupin",
+      "displayName": "Jean Baptiste Toupin",
+      "birthSurname": "Toupin",
+      "sex": "male",
+      "birthDate": "1648-12-10",
+      "deathDate": "1700-11-24",
+      "confirmed": true,
+      "notes": "Father of Jean-François Dussault; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Québec, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Toupin-23",
+          "url": "https://www.wikitree.com/wiki/Toupin-23"
+        }
+      ],
+      "birthplace": "Québec, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.813743,
+      "birthplaceLon": -71.208406,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-diel-29",
+      "firstName": "Charles",
+      "lastName": "Diel",
+      "displayName": "Charles Diel",
+      "birthSurname": "Diel",
+      "sex": "male",
+      "birthDate": "1653",
+      "deathDate": "1725",
+      "confirmed": true,
+      "notes": "Father of Charles Diel; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Dieppe, Saint-Rémy, Normandie, France. Military: soldier of the Carignan-Salières Regiment (1665–1668), per WikiTree bio.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Diel-29",
+          "url": "https://www.wikitree.com/wiki/Diel-29"
+        }
+      ],
+      "birthplace": "Dieppe, Normandie, France",
+      "birthplaceLat": 49.924618,
+      "birthplaceLon": 1.079144,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-auger-109",
+      "firstName": "Jean Baptiste",
+      "lastName": "Auger",
+      "displayName": "Jean Baptiste Auger",
+      "birthSurname": "Auger",
+      "sex": "male",
+      "birthDate": "1670-02-19",
+      "deathDate": "1726-10-31",
+      "confirmed": true,
+      "notes": "Father of Marie Geneviève Auger; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Auger-109",
+          "url": "https://www.wikitree.com/wiki/Auger-109"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-bon-18",
+      "firstName": "Marie Françoise",
+      "lastName": "Bon",
+      "displayName": "Marie Françoise Bon",
+      "birthSurname": "Bon",
+      "sex": "female",
+      "birthDate": "1679",
+      "deathDate": "1749-03-05",
+      "confirmed": true,
+      "notes": "Mother of Marie Geneviève Auger; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Saint-Ours, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Bon-18",
+          "url": "https://www.wikitree.com/wiki/Bon-18"
+        }
+      ],
+      "birthplace": "Saint-Ours, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.887954,
+      "birthplaceLon": -73.150256,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-babeu-4",
+      "firstName": "André",
+      "lastName": "Babeu",
+      "displayName": "André Babeu",
+      "birthSurname": "Babeu",
+      "sex": "male",
+      "birthDate": "1657-01-26",
+      "deathDate": "1722-11-01",
+      "confirmed": true,
+      "notes": "Father of Marie Josephe Babeu; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Saint-Georges-d'Oléron, Aunis, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Babeu-4",
+          "url": "https://www.wikitree.com/wiki/Babeu-4"
+        }
+      ],
+      "birthplace": "Saint-Georges-d'Oléron, Aunis, France",
+      "birthplaceLat": 45.979068,
+      "birthplaceLon": -1.331642,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-fleury-213",
+      "firstName": "Marie",
+      "lastName": "Fleury",
+      "displayName": "Marie Fleury",
+      "birthSurname": "Fleury",
+      "sex": "female",
+      "birthDate": "1673-05-12",
+      "deathDate": "1752-03-15",
+      "confirmed": true,
+      "notes": "Mother of Jean François Proulx; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Sillery, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Fleury-213",
+          "url": "https://www.wikitree.com/wiki/Fleury-213"
+        }
+      ],
+      "birthplace": "Sillery (Québec City), Québec, Canada",
+      "birthplaceLat": 46.779778,
+      "birthplaceLon": -71.250165,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-auger-275",
+      "firstName": "Jean",
+      "lastName": "Auger",
+      "displayName": "Jean Auger",
+      "birthSurname": "Auger",
+      "sex": "male",
+      "birthDate": "1664-04-13",
+      "deathDate": "1703-01-14",
+      "confirmed": true,
+      "notes": "Father of Marie Barbe Auger; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Auger-275",
+          "url": "https://www.wikitree.com/wiki/Auger-275"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-caille-44",
+      "firstName": "Antoine",
+      "lastName": "Caille",
+      "displayName": "Antoine Caille",
+      "birthSurname": "Caille",
+      "sex": "male",
+      "birthDate": "1651",
+      "deathDate": "1703-03-31",
+      "confirmed": true,
+      "notes": "Father of Jacques Caille; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: La Rochelle, Aunis, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Caille-44",
+          "url": "https://www.wikitree.com/wiki/Caille-44"
+        }
+      ],
+      "birthplace": "La Rochelle, Aunis, France",
+      "birthplaceLat": 46.159732,
+      "birthplaceLon": -1.151595,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-bouchard-463",
+      "firstName": "René",
+      "lastName": "Bouchard",
+      "displayName": "René Bouchard",
+      "birthSurname": "Bouchard",
+      "sex": "male",
+      "birthDate": "1662-03-16",
+      "deathDate": "1736-05-13",
+      "confirmed": true,
+      "notes": "Father of Marie-Anne Bouchard; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Lavau, Bretagne, France. Military: 1690s donation à cause de mort made as he left to fight the Iroquois in the king's service (militia), per WikiTree bio.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Bouchard-463",
+          "url": "https://www.wikitree.com/wiki/Bouchard-463"
+        }
+      ],
+      "birthplace": "Lavau(-sur-Loire), Bretagne, France",
+      "birthplaceLat": 47.306847,
+      "birthplaceLon": -1.966515,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-sauvageau-43",
+      "firstName": "Marie Anne",
+      "lastName": "Sauvageau",
+      "displayName": "Marie Anne Sauvageau",
+      "birthSurname": "Sauvageau",
+      "sex": "female",
+      "birthDate": "1679-11-01",
+      "deathDate": "1736-09-07",
+      "confirmed": true,
+      "notes": "Mother of Marie-Anne Bouchard; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Pointe-aux-Trembles de Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Sauvageau-43",
+          "url": "https://www.wikitree.com/wiki/Sauvageau-43"
+        }
+      ],
+      "birthplace": "Pointe-aux-Trembles, Montréal, Québec, Canada",
+      "birthplaceLat": 45.67473,
+      "birthplaceLon": -73.506233,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-glory-4",
+      "firstName": "Marie Charlotte",
+      "lastName": "Glory",
+      "displayName": "Marie Charlotte Glory",
+      "birthSurname": "Glory",
+      "sex": "female",
+      "birthDate": "1670-12-27",
+      "deathDate": "1725-01-13",
+      "confirmed": true,
+      "notes": "Mother of Marie Barbe Auger; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Glory-4",
+          "url": "https://www.wikitree.com/wiki/Glory-4"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-mezeray-34",
+      "firstName": "Marie-Madeleine",
+      "lastName": "Mézeray",
+      "displayName": "Marie-Madeleine Mézeray",
+      "birthSurname": "Mézeray",
+      "sex": "female",
+      "birthDate": "1674-07-29",
+      "deathDate": "1714-10-18",
+      "confirmed": true,
+      "notes": "Mother of Jean-François Dussault; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Neuville, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Mézeray-34",
+          "url": "https://www.wikitree.com/wiki/Mézeray-34"
+        }
+      ],
+      "birthplace": "Neuville, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.698199,
+      "birthplaceLon": -71.584854,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-fevrier-39",
+      "firstName": "Pierre",
+      "lastName": "Fevrier",
+      "displayName": "Pierre Fevrier",
+      "birthSurname": "Fevrier",
+      "sex": "male",
+      "birthDate": "1689-04-16",
+      "deathDate": "1753-06-12",
+      "confirmed": true,
+      "notes": "Father of Thérèse Février; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Boucherville, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Fevrier-39",
+          "url": "https://www.wikitree.com/wiki/Fevrier-39"
+        }
+      ],
+      "birthplace": "Boucherville, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.60502,
+      "birthplaceLon": -73.452614,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-seguin-396",
+      "firstName": "Marie",
+      "lastName": "Seguin",
+      "displayName": "Marie Seguin",
+      "birthSurname": "Seguin",
+      "sex": "female",
+      "birthDate": "1693-01-23",
+      "deathDate": "1767-03-28",
+      "confirmed": true,
+      "notes": "Mother of Thérèse Février; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Seguin-396",
+          "url": "https://www.wikitree.com/wiki/Seguin-396"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-bouchard-507",
+      "firstName": "Marie-Anne",
+      "lastName": "Bouchard",
+      "displayName": "Marie-Anne Bouchard",
+      "birthSurname": "Bouchard",
+      "sex": "female",
+      "birthDate": "1706-05-12",
+      "deathDate": "1779-04-06",
+      "confirmed": true,
+      "notes": "Mother of Anne Boudrias; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Bouchard-507",
+          "url": "https://www.wikitree.com/wiki/Bouchard-507"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-desjardins-109",
+      "firstName": "Jean",
+      "lastName": "Desjardins",
+      "displayName": "Jean Desjardins",
+      "birthSurname": "Desjardins",
+      "sex": "male",
+      "birthDate": "1683",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Father of Pierre Desjardins; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Normandie, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Desjardins-109",
+          "url": "https://www.wikitree.com/wiki/Desjardins-109"
+        }
+      ],
+      "birthplace": "Normandie, France",
+      "birthplaceLat": 49.067771,
+      "birthplaceLon": 0.313853,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r5-clermont-92",
+      "firstName": "Marie",
+      "lastName": "Clermont",
+      "displayName": "Marie Clermont",
+      "birthSurname": "Clermont",
+      "sex": "female",
+      "birthDate": "1683",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Mother of Pierre Desjardins; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Normandie, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Clermont-92",
+          "url": "https://www.wikitree.com/wiki/Clermont-92"
+        }
+      ],
+      "birthplace": "Normandie, France",
+      "birthplaceLat": 49.067771,
+      "birthplaceLon": 0.313853,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r5-groulx-67",
+      "firstName": "Jean",
+      "lastName": "Groulx",
+      "displayName": "Jean Groulx",
+      "birthSurname": "Groulx",
+      "sex": "male",
+      "birthDate": "1687-04-22",
+      "deathDate": "1768-02-05",
+      "confirmed": true,
+      "notes": "Father of Jean Baptiste Groulx; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Pointe-aux-Trembles, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Groulx-67",
+          "url": "https://www.wikitree.com/wiki/Groulx-67"
+        }
+      ],
+      "birthplace": "Pointe-aux-Trembles, Montréal, Québec, Canada",
+      "birthplaceLat": 45.67473,
+      "birthplaceLon": -73.506233,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-auger-386",
+      "firstName": "Marie Geneviève",
+      "lastName": "Auger",
+      "displayName": "Marie Geneviève Auger",
+      "birthSurname": "Auger",
+      "sex": "female",
+      "birthDate": "1714-05-24",
+      "deathDate": "1790-03-10",
+      "confirmed": true,
+      "notes": "Mother of Marie-Josephe Prouix; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Auger-386",
+          "url": "https://www.wikitree.com/wiki/Auger-386"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-proulx-372",
+      "firstName": "Jean François",
+      "lastName": "Proulx",
+      "displayName": "Jean François Proulx",
+      "birthSurname": "Proulx",
+      "sex": "male",
+      "birthDate": "1700-01-10",
+      "deathDate": "1780-09-15",
+      "confirmed": true,
+      "notes": "Father of Marie-Josephe Prouix; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Charlesbourg, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Proulx-372",
+          "url": "https://www.wikitree.com/wiki/Proulx-372"
+        }
+      ],
+      "birthplace": "Charlesbourg, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.89565,
+      "birthplaceLon": -71.290829,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-beaulieu-385",
+      "firstName": "Charles",
+      "lastName": "Beaulieu",
+      "displayName": "Charles Beaulieu",
+      "birthSurname": "Beaulieu",
+      "sex": "male",
+      "birthDate": "1702",
+      "deathDate": "1752-01",
+      "confirmed": true,
+      "notes": "Father of Joseph Beaulieu; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Bayonne, Gascogne, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Beaulieu-385",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-385"
+        }
+      ],
+      "birthplace": "Bayonne, Gascogne, France",
+      "birthplaceLat": 43.494514,
+      "birthplaceLon": -1.473666,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-auger-425",
+      "firstName": "Marie Barbe",
+      "lastName": "Auger",
+      "displayName": "Marie Barbe Auger",
+      "birthSurname": "Auger",
+      "sex": "female",
+      "birthDate": "1701-10-16",
+      "deathDate": "1752-01",
+      "confirmed": true,
+      "notes": "Mother of Joseph Beaulieu; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Auger-425",
+          "url": "https://www.wikitree.com/wiki/Auger-425"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-beaulieu-386",
+      "firstName": "Michel",
+      "lastName": "Beaulieu",
+      "displayName": "Michel Beaulieu",
+      "birthSurname": "Beaulieu",
+      "sex": "male",
+      "birthDate": "1680",
+      "deathDate": "1726",
+      "confirmed": true,
+      "notes": "Father of Charles Beaulieu; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Bayonne,  Gascogne, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Beaulieu-386",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-386"
+        }
+      ],
+      "birthplace": "Bayonne, Gascogne, France",
+      "birthplaceLat": 43.494514,
+      "birthplaceLon": -1.473666,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-dupont-467",
+      "firstName": "Marie",
+      "lastName": "Dupont",
+      "displayName": "Marie Dupont",
+      "birthSurname": "Dupont",
+      "sex": "female",
+      "birthDate": "1680",
+      "deathDate": "1726",
+      "confirmed": true,
+      "notes": "Mother of Charles Beaulieu; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Bayonne, Gascogne, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Dupont-467",
+          "url": "https://www.wikitree.com/wiki/Dupont-467"
+        }
+      ],
+      "birthplace": "Bayonne, Gascogne, France",
+      "birthplaceLat": 43.494514,
+      "birthplaceLon": -1.473666,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-fauteux-24",
+      "firstName": "Catherine",
+      "lastName": "Fauteux",
+      "displayName": "Catherine Fauteux",
+      "birthSurname": "Fauteux",
+      "sex": "female",
+      "birthDate": "1681-05-02",
+      "deathDate": "1749-11-27",
+      "confirmed": true,
+      "notes": "Mother of André Berthiaume; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Neuville, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Fauteux-24",
+          "url": "https://www.wikitree.com/wiki/Fauteux-24"
+        }
+      ],
+      "birthplace": "Neuville, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.698199,
+      "birthplaceLon": -71.584854,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-fevrier-41",
+      "firstName": "Thérèse",
+      "lastName": "Février",
+      "displayName": "Thérèse Février",
+      "birthSurname": "Février",
+      "sex": "female",
+      "birthDate": "1718-03-08",
+      "deathDate": "1754-03-22",
+      "confirmed": true,
+      "notes": "Mother of Francois Groulx; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Février-41",
+          "url": "https://www.wikitree.com/wiki/Février-41"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-groulx-96",
+      "firstName": "Jean Baptiste",
+      "lastName": "Groulx",
+      "displayName": "Jean Baptiste Groulx",
+      "birthSurname": "Groulx",
+      "sex": "male",
+      "birthDate": "1716-02-23",
+      "deathDate": "1799-08-01",
+      "confirmed": true,
+      "notes": "Father of Francois Groulx; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Groulx-96",
+          "url": "https://www.wikitree.com/wiki/Groulx-96"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-lauzon-550",
+      "firstName": "Marie Catherine",
+      "lastName": "Lauzon",
+      "displayName": "Marie Catherine Lauzon",
+      "birthSurname": "Lauzon",
+      "sex": "female",
+      "birthDate": "1712-01-13",
+      "deathDate": "1753-10-18",
+      "confirmed": true,
+      "notes": "Mother of Marie Catherine Ethier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Rivière-des-Prairies, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Lauzon-550",
+          "url": "https://www.wikitree.com/wiki/Lauzon-550"
+        }
+      ],
+      "birthplace": "Rivière-des-Prairies, Montréal, Québec, Canada",
+      "birthplaceLat": 45.660607,
+      "birthplaceLon": -73.525314,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r5-ethier-183",
+      "firstName": "Joseph",
+      "lastName": "Éthier",
+      "displayName": "Joseph Éthier",
+      "birthSurname": "Éthier",
+      "sex": "male",
+      "birthDate": "1709-02-07",
+      "deathDate": "1777-03-26",
+      "confirmed": true,
+      "notes": "Father of Marie Catherine Ethier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Saint-François-de-Sales, Île Jésus, Canada, Nouvelle-France. Military: burial record (1777) calls him 'ancien capitaine de milice', per WikiTree bio.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Éthier-183",
+          "url": "https://www.wikitree.com/wiki/Éthier-183"
+        }
+      ],
+      "birthplace": "Saint-François-de-Sales, Île Jésus (Laval), Québec, Canada",
+      "birthplaceLat": 45.663905,
+      "birthplaceLon": -73.583946,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-devoyaux-dit-laframboise-3",
+      "firstName": "Nicolas",
+      "lastName": "Devoyaux-Dit-Laframboise",
+      "displayName": "Nicolas Devoyaux-Dit-Laframboise",
+      "birthSurname": "Devoyaux-Dit-Laframboise",
+      "sex": "male",
+      "birthDate": "1713-04-07",
+      "deathDate": "1780-12-31",
+      "confirmed": true,
+      "notes": "Father of Catherine Devoyau; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montreal, Quebec, Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Devoyaux-Dit-Laframboise-3",
+          "url": "https://www.wikitree.com/wiki/Devoyaux-Dit-Laframboise-3"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-bertiaume-4",
+      "firstName": "Pierre",
+      "lastName": "Bertiaume",
+      "displayName": "Pierre Bertiaume",
+      "birthSurname": "Bertiaume",
+      "sex": "male",
+      "birthDate": "1673-08-03",
+      "deathDate": "1715-02-22",
+      "confirmed": true,
+      "notes": "Father of André Berthiaume; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Sillery, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Bertiaume-4",
+          "url": "https://www.wikitree.com/wiki/Bertiaume-4"
+        }
+      ],
+      "birthplace": "Sillery (Québec City), Québec, Canada",
+      "birthplaceLat": 46.779778,
+      "birthplaceLon": -71.250165,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-boudrias-29",
+      "firstName": "Antoine",
+      "lastName": "Boudrias",
+      "displayName": "Antoine Boudrias",
+      "birthSurname": "Boudrias",
+      "sex": "male",
+      "birthDate": "1702-03-25",
+      "deathDate": "1781-05-12",
+      "confirmed": true,
+      "notes": "Father of Anne Boudrias; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Lachine, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Boudrias-29",
+          "url": "https://www.wikitree.com/wiki/Boudrias-29"
+        }
+      ],
+      "birthplace": "Lachine, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.435114,
+      "birthplaceLon": -73.683799,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-langevin-378",
+      "firstName": "Cunegonde",
+      "lastName": "Langevin",
+      "displayName": "Cunegonde Langevin",
+      "birthSurname": "Langevin",
+      "sex": "female",
+      "birthDate": "1717-11-05",
+      "deathDate": "1785-04-04",
+      "confirmed": true,
+      "notes": "Mother of Catherine Devoyau; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Langevin-378",
+          "url": "https://www.wikitree.com/wiki/Langevin-378"
+        }
+      ],
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.503182,
+      "birthplaceLon": -73.569806,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-devoyaux-6",
+      "firstName": "Pierre",
+      "lastName": "Devoyaux",
+      "displayName": "Pierre Devoyaux",
+      "birthSurname": "Devoyaux",
+      "sex": "male",
+      "birthDate": "1682",
+      "deathDate": "1758-10-10",
+      "confirmed": true,
+      "notes": "Father of Nicolas Devoyaux-Dit-Laframboise; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Saint-Martin-de-Jussac, Poitou, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Devoyaux-6",
+          "url": "https://www.wikitree.com/wiki/Devoyaux-6"
+        }
+      ],
+      "birthplace": "Saint-Martin-de-Jussac, France",
+      "birthplaceLat": 45.876625,
+      "birthplaceLon": 0.940877,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-baudrias-3",
+      "firstName": "Antoine",
+      "lastName": "Baudrias",
+      "displayName": "Antoine Baudrias",
+      "birthSurname": "Baudrias",
+      "sex": "male",
+      "birthDate": "1650",
+      "deathDate": "1730-01-20",
+      "confirmed": true,
+      "notes": "Father of Antoine Boudrias; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Aunis, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Baudrias-3",
+          "url": "https://www.wikitree.com/wiki/Baudrias-3"
+        }
+      ],
+      "birthplace": "Aunis, France",
+      "birthplaceLat": 45.730227,
+      "birthplaceLon": -0.721288,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r5-senecal-522",
+      "firstName": "Nicolas",
+      "lastName": "Senécal",
+      "displayName": "Nicolas Senécal",
+      "birthSurname": "Senécal",
+      "sex": "male",
+      "birthDate": "1653-04-28",
+      "deathDate": "1736-01-31",
+      "confirmed": true,
+      "notes": "Father of Marie Sénécal; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Bénouville, Caen, Normandie, France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Senécal-522",
+          "url": "https://www.wikitree.com/wiki/Senécal-522"
+        }
+      ],
+      "birthplace": "Bénouville (near Caen), Normandie, France",
+      "birthplaceLat": 49.246607,
+      "birthplaceLon": -0.278193,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r5-robineau-81",
+      "firstName": "Simon",
+      "lastName": "Robineau",
+      "displayName": "Simon Robineau",
+      "birthSurname": "Robineau",
+      "sex": "male",
+      "birthDate": "1650",
+      "deathDate": "1684-08-13",
+      "confirmed": true,
+      "notes": "Father of Michel Robineau; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Robineau-81",
+          "url": "https://www.wikitree.com/wiki/Robineau-81"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.603354,
+      "birthplaceLon": 1.888334,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r5-larcher-109",
+      "firstName": "Anne",
+      "lastName": "Larcher",
+      "displayName": "Anne Larcher",
+      "birthSurname": "Larcher",
+      "sex": "female",
+      "birthDate": "1650",
+      "deathDate": "1684-08-13",
+      "confirmed": true,
+      "notes": "Mother of Michel Robineau; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Larcher-109",
+          "url": "https://www.wikitree.com/wiki/Larcher-109"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.603354,
+      "birthplaceLon": 1.888334,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r5-prou-131",
+      "firstName": "François",
+      "lastName": "Prou",
+      "displayName": "François Prou",
+      "birthSurname": "Prou",
+      "sex": "male",
+      "birthDate": "1686-03-24",
+      "deathDate": "1749-12-03",
+      "confirmed": true,
+      "notes": "Father of Marie Louise Prou; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Prou-131",
+          "url": "https://www.wikitree.com/wiki/Prou-131"
+        }
+      ],
+      "birthplace": "Neuville, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.698199,
+      "birthplaceLon": -71.584854,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r6-frances-m-wright-donovan",
+      "firstName": "Frances M.",
+      "lastName": "Donovan",
+      "displayName": "Frances M. Donovan (Wright)",
+      "birthSurname": "Wright",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Sister of Ellen Josephine (Wright) Spillane, so daughter of John J. Wright and Mary Frances Kinsella. Named as 'Frances M. (Wright) Donovan' in the sibling list on Ellen's Find a Grave memorial (Saint Joseph Cemetery, Taunton; maintained by DFR Diocesan Cemeteries). Dates and birthplace not yet documented (Ellen was born in County Wexford; Frances probably was too, but no record seen, so it is left blank).",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Ellen Josephine Wright Spillane (bio lists her siblings)",
+          "url": "https://www.findagrave.com/memorial/127652182"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": "",
+      "birthplaceLon": "",
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r6-john-p-wright",
+      "firstName": "John P.",
+      "lastName": "Wright",
+      "displayName": "John P. Wright",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Brother of Ellen Josephine (Wright) Spillane, so son of John J. Wright and Mary Frances Kinsella. Named as 'John P. Wright' in the sibling list on Ellen's Find a Grave memorial (Saint Joseph Cemetery, Taunton). Dates and birthplace not yet documented.",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Ellen Josephine Wright Spillane (bio lists her siblings)",
+          "url": "https://www.findagrave.com/memorial/127652182"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": "",
+      "birthplaceLon": "",
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r6-anastasia-m-wright-makin",
+      "firstName": "Anastasia M.",
+      "lastName": "Makin",
+      "displayName": "Anastasia M. Makin (Wright)",
+      "birthSurname": "Wright",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Sister of Ellen Josephine (Wright) Spillane, so daughter of John J. Wright and Mary Frances Kinsella. Named as 'Anastasia M. (Wright) Makin' in the sibling list on Ellen's Find a Grave memorial. Probable SSA match (not used for dates because no parents are named in it): Anastasia Mary Makin, SSN issued in Massachusetts, b. 1 Nov 1888, d. 23 Sep 1990, life claim filed 1953 at the Fall River, MA office (SSA NUMIDENT via SortedByName).",
+      "links": [
+        {
+          "type": "findagrave",
+          "label": "Find a Grave – Ellen Josephine Wright Spillane (bio lists her siblings)",
+          "url": "https://www.findagrave.com/memorial/127652182"
+        },
+        {
+          "type": "source",
+          "label": "SortedByName – Makin (SSA NUMIDENT)",
+          "url": "https://sortedbyname.com/letter_m/makin/index_2.html"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": "",
+      "birthplaceLon": "",
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r6-fenton-conroy-jr",
+      "firstName": "Fenton",
+      "lastName": "Conroy",
+      "displayName": "Fenton Conroy",
+      "birthSurname": "Conroy",
+      "sex": "male",
+      "birthDate": "1866",
+      "deathDate": "1943-05-20",
+      "confirmed": true,
+      "notes": "Father of James Leo Conroy Sr. per his Taunton birth record of 29 May 1902 (father Fenton, a machinist, mother Catherine (Callahan), both natives of England). Married Catherine Callahan on 14 Jun 1899 in Taunton; the marriage record gives his birthplace as Ashton-under-Lyne, England, and his parents as Fenton and Alice (Cashman). Buried at Saint Joseph Cemetery, Taunton.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave 107378785",
+          "url": "https://www.findagrave.com/memorial/107378785"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave 111467779 (son James Leo, citing 1902 birth record)",
+          "url": "https://www.findagrave.com/memorial/111467779"
+        }
+      ],
+      "birthplace": "Ashton-under-Lyne, Lancashire (Greater Manchester), England",
+      "birthplaceLat": 53.486541,
+      "birthplaceLon": -2.098691,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r6-catherine-callahan-conroy",
+      "firstName": "Catherine A.",
+      "lastName": "Conroy",
+      "displayName": "Catherine A. Conroy (Callahan)",
+      "birthSurname": "Callahan",
+      "sex": "female",
+      "birthDate": "1867",
+      "deathDate": "1951-04-05",
+      "confirmed": true,
+      "notes": "Mother of James Leo Conroy Sr. per his 1902 Taunton birth record. Her 1899 Taunton marriage record gives her birthplace as Oldham, England, and her parents as Patrick and Catherine (Gilboy) Callahan. Buried at Saint Joseph Cemetery, Taunton.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave 133687039",
+          "url": "https://www.findagrave.com/memorial/133687039"
+        }
+      ],
+      "birthplace": "Oldham, Lancashire (Greater Manchester), England",
+      "birthplaceLat": 53.54158,
+      "birthplaceLon": -2.114783,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r6-fenton-conroy-sr",
+      "firstName": "Fenton",
+      "lastName": "Conroy",
+      "displayName": "Fenton Conroy",
+      "birthSurname": "Conroy",
+      "sex": "male",
+      "birthDate": "1833",
+      "deathDate": "1899-02-25",
+      "confirmed": true,
+      "notes": "Father of Fenton Conroy (1899 Taunton marriage record). His Taunton death record (25 Feb 1899) describes a widowed laborer, aged 66, born in Ireland. County not recorded. Buried at Saint Joseph Cemetery, Taunton (St. Patrick).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave 107378521",
+          "url": "https://www.findagrave.com/memorial/107378521"
+        }
+      ],
+      "birthplace": "Ireland",
+      "birthplaceLat": 52.865196,
+      "birthplaceLon": -7.97946,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r6-alice-cashman-conroy",
+      "firstName": "Alice",
+      "lastName": "Conroy",
+      "displayName": "Alice Conroy (Cashman)",
+      "birthSurname": "Cashman",
+      "sex": "female",
+      "birthDate": "1833",
+      "deathDate": "1889-11-04",
+      "confirmed": true,
+      "notes": "Mother of Fenton Conroy (1899 marriage record: Alice Cashman). Her Taunton death record calls her the wife of Fenton, born in Ireland, daughter of Thomas Cashion. The transcription dates it 4 Nov 1899, but her husband was already a widower in Feb 1899, and Find a Grave gives 1889. Buried at Saint Joseph Cemetery, Taunton.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave 107378592",
+          "url": "https://www.findagrave.com/memorial/107378592"
+        }
+      ],
+      "birthplace": "Ireland",
+      "birthplaceLat": 52.865196,
+      "birthplaceLon": -7.97946,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r6-patrick-callahan",
+      "firstName": "Patrick",
+      "lastName": "Callahan",
+      "displayName": "Patrick Callahan",
+      "birthSurname": "Callahan",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Father of Catherine A. (Callahan) Conroy per her 1899 Taunton marriage record. He had died before 1900, when Catherine (Gilboy) Callahan was a widow (per her 1900 census entry and 1920 death record).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave 133687039 (citing 1899 marriage record)",
+          "url": "https://www.findagrave.com/memorial/133687039"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r6-catherine-gilboy-callahan",
+      "firstName": "Catherine",
+      "lastName": "Callahan",
+      "displayName": "Catherine Callahan (Gilboy)",
+      "birthSurname": "Gilboy",
+      "sex": "female",
+      "birthDate": "1839-12",
+      "deathDate": "1920-08-04",
+      "confirmed": true,
+      "notes": "Mother of Catherine A. (Callahan) Conroy per the 1899 marriage record. Taunton death record (4 Aug 1920): widow of Patrick, born in Ireland to Thomas and Margaret Gilroy. The 1900 US census (Taunton) gives her birth as Dec 1839 in Ireland, with children born in England, Africa and China. County not recorded.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave 143782875",
+          "url": "https://www.findagrave.com/memorial/143782875"
+        }
+      ],
+      "birthplace": "Ireland",
+      "birthplaceLat": 52.865196,
+      "birthplaceLon": -7.97946,
+      "birthplacePrecision": "country"
     }
   ],
   "marriages": [
@@ -6381,16 +8250,6 @@ export const family = {
       "startDate": "",
       "endDate": "",
       "status": "partnered"
-    },
-    {
-      "id": "fe-F28",
-      "spouses": [
-        "fe-Y71LC",
-        "fe-YK45S"
-      ],
-      "startDate": "",
-      "endDate": "",
-      "status": "ex-partner"
     },
     {
       "id": "fe-F29",
@@ -6951,6 +8810,396 @@ export const family = {
       "startDate": "",
       "endDate": "",
       "status": "married"
+    },
+    {
+      "id": "m-r5-proulx-2-fleury-213",
+      "spouses": [
+        "r5-proulx-2",
+        "r5-fleury-213"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-boyer-28-perras-7",
+      "spouses": [
+        "r5-boyer-28",
+        "r5-perras-7"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-groulx-67-cousineau-38",
+      "spouses": [
+        "r5-groulx-67",
+        "r5-cousineau-38"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-langevin-33-cousineau-41",
+      "spouses": [
+        "r5-langevin-33",
+        "r5-cousineau-41"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-lauzon-15-coiteux-1",
+      "spouses": [
+        "r5-lauzon-15",
+        "r5-coiteux-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-senecal-522-petit-31",
+      "spouses": [
+        "r5-senecal-522",
+        "r5-petit-31"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-faucher-24-damois-1",
+      "spouses": [
+        "r5-faucher-24",
+        "r5-damois-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-bouvier-5-meusnier-1",
+      "spouses": [
+        "r5-bouvier-5",
+        "r5-meusnier-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-dupaul-5-leblond-5",
+      "spouses": [
+        "r5-dupaul-5",
+        "r5-leblond-5"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-prou-131-faucher-11",
+      "spouses": [
+        "r5-prou-131",
+        "r5-faucher-11"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-lussier-9-clerice-1",
+      "spouses": [
+        "r5-lussier-9",
+        "r5-clerice-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-diel-29-picard-82",
+      "spouses": [
+        "r5-diel-29",
+        "r5-picard-82"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-caille-44-aubry-5",
+      "spouses": [
+        "r5-caille-44",
+        "r5-aubry-5"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-ethier-46-perron-34",
+      "spouses": [
+        "r5-ethier-46",
+        "r5-perron-34"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-maranda-11-paradis-106",
+      "spouses": [
+        "r5-maranda-11",
+        "r5-paradis-106"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-babeu-4-roy-308",
+      "spouses": [
+        "r5-babeu-4",
+        "r5-roy-308"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-baudrias-3-plumereau-3",
+      "spouses": [
+        "r5-baudrias-3",
+        "r5-plumereau-3"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-proulx-195-pinel-7",
+      "spouses": [
+        "r5-proulx-195",
+        "r5-pinel-7"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-constantineau-28-lefebvre-289",
+      "spouses": [
+        "r5-constantineau-28",
+        "r5-lefebvre-289"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-devoyaux-6-prevost-140",
+      "spouses": [
+        "r5-devoyaux-6",
+        "r5-prevost-140"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-brien-57-bouvier-35",
+      "spouses": [
+        "r5-brien-57",
+        "r5-bouvier-35"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-toupin-23-mezeray-34",
+      "spouses": [
+        "r5-toupin-23",
+        "r5-mezeray-34"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-auger-109-bon-18",
+      "spouses": [
+        "r5-auger-109",
+        "r5-bon-18"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-auger-275-glory-4",
+      "spouses": [
+        "r5-auger-275",
+        "r5-glory-4"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-bouchard-463-sauvageau-43",
+      "spouses": [
+        "r5-bouchard-463",
+        "r5-sauvageau-43"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-fevrier-39-seguin-396",
+      "spouses": [
+        "r5-fevrier-39",
+        "r5-seguin-396"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-boudrias-29-bouchard-507",
+      "spouses": [
+        "r5-boudrias-29",
+        "r5-bouchard-507"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-desjardins-109-clermont-92",
+      "spouses": [
+        "r5-desjardins-109",
+        "r5-clermont-92"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-proulx-372-auger-386",
+      "spouses": [
+        "r5-proulx-372",
+        "r5-auger-386"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-beaulieu-385-auger-425",
+      "spouses": [
+        "r5-beaulieu-385",
+        "r5-auger-425"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-beaulieu-386-dupont-467",
+      "spouses": [
+        "r5-beaulieu-386",
+        "r5-dupont-467"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-bertiaume-4-fauteux-24",
+      "spouses": [
+        "r5-bertiaume-4",
+        "r5-fauteux-24"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-groulx-96-fevrier-41",
+      "spouses": [
+        "r5-groulx-96",
+        "r5-fevrier-41"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-ethier-183-lauzon-550",
+      "spouses": [
+        "r5-ethier-183",
+        "r5-lauzon-550"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-devoyaux-dit-laframboise-3-langevin-378",
+      "spouses": [
+        "r5-devoyaux-dit-laframboise-3",
+        "r5-langevin-378"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r5-robineau-81-larcher-109",
+      "spouses": [
+        "r5-robineau-81",
+        "r5-larcher-109"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r6-fenton-conroy-jr--catherine-callahan-conroy",
+      "spouses": [
+        "r6-fenton-conroy-jr",
+        "r6-catherine-callahan-conroy"
+      ],
+      "startDate": "1899-06-14",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r6-fenton-conroy-sr--alice-cashman-conroy",
+      "spouses": [
+        "r6-fenton-conroy-sr",
+        "r6-alice-cashman-conroy"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r6-patrick-callahan--catherine-gilboy-callahan",
+      "spouses": [
+        "r6-patrick-callahan",
+        "r6-catherine-gilboy-callahan"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
     }
   ],
   "childLinks": [
@@ -7399,18 +9648,6 @@ export const family = {
       "marriageId": "fe-F23"
     },
     {
-      "childId": "fe-TWKN3",
-      "parentIds": [
-        "fe-SDXNM",
-        "fe-TSU5E"
-      ],
-      "parentRoles": [
-        "mother",
-        "father"
-      ],
-      "marriageId": "fe-F23"
-    },
-    {
       "childId": "fe-MQ5PD",
       "parentIds": [
         "fe-SCZFV"
@@ -7505,14 +9742,12 @@ export const family = {
     {
       "childId": "fe-PRDMH",
       "parentIds": [
-        "fe-YK45S",
-        "fe-Y71LC"
+        "fe-YK45S"
       ],
       "parentRoles": [
-        "mother",
-        "father"
+        "mother"
       ],
-      "marriageId": "fe-F28"
+      "marriageId": ""
     },
     {
       "childId": "fe-LW397",
@@ -8853,6 +11088,510 @@ export const family = {
         "mother"
       ],
       "marriageId": "m-r4-robineau-24-maranda-76"
+    },
+    {
+      "childId": "r5-proulx-372",
+      "parentIds": [
+        "r5-proulx-2",
+        "r5-fleury-213"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-proulx-2-fleury-213"
+    },
+    {
+      "childId": "r4-boyer-684",
+      "parentIds": [
+        "r5-boyer-28",
+        "r5-perras-7"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-boyer-28-perras-7"
+    },
+    {
+      "childId": "r5-groulx-96",
+      "parentIds": [
+        "r5-groulx-67",
+        "r5-cousineau-38"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-groulx-67-cousineau-38"
+    },
+    {
+      "childId": "r5-langevin-378",
+      "parentIds": [
+        "r5-langevin-33",
+        "r5-cousineau-41"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-langevin-33-cousineau-41"
+    },
+    {
+      "childId": "r5-lauzon-550",
+      "parentIds": [
+        "r5-lauzon-15",
+        "r5-coiteux-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-lauzon-15-coiteux-1"
+    },
+    {
+      "childId": "r4-senecal-148",
+      "parentIds": [
+        "r5-senecal-522",
+        "r5-petit-31"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-senecal-522-petit-31"
+    },
+    {
+      "childId": "r5-faucher-11",
+      "parentIds": [
+        "r5-faucher-24",
+        "r5-damois-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-faucher-24-damois-1"
+    },
+    {
+      "childId": "r4-bouvier-8",
+      "parentIds": [
+        "r5-bouvier-5",
+        "r5-meusnier-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-bouvier-5-meusnier-1"
+    },
+    {
+      "childId": "r4-dupaul-3",
+      "parentIds": [
+        "r5-dupaul-5",
+        "r5-leblond-5"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-dupaul-5-leblond-5"
+    },
+    {
+      "childId": "r4-prou-125",
+      "parentIds": [
+        "r5-prou-131",
+        "r5-faucher-11"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-prou-131-faucher-11"
+    },
+    {
+      "childId": "r4-lussier-69",
+      "parentIds": [
+        "r5-lussier-9",
+        "r5-clerice-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-lussier-9-clerice-1"
+    },
+    {
+      "childId": "r4-diel-50",
+      "parentIds": [
+        "r5-diel-29",
+        "r5-picard-82"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-diel-29-picard-82"
+    },
+    {
+      "childId": "r4-caille-51",
+      "parentIds": [
+        "r5-caille-44",
+        "r5-aubry-5"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-caille-44-aubry-5"
+    },
+    {
+      "childId": "r5-ethier-183",
+      "parentIds": [
+        "r5-ethier-46",
+        "r5-perron-34"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-ethier-46-perron-34"
+    },
+    {
+      "childId": "r4-maranda-76",
+      "parentIds": [
+        "r5-maranda-11",
+        "r5-paradis-106"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-maranda-11-paradis-106"
+    },
+    {
+      "childId": "r4-babeu-9",
+      "parentIds": [
+        "r5-babeu-4",
+        "r5-roy-308"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-babeu-4-roy-308"
+    },
+    {
+      "childId": "r5-boudrias-29",
+      "parentIds": [
+        "r5-baudrias-3",
+        "r5-plumereau-3"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-baudrias-3-plumereau-3"
+    },
+    {
+      "childId": "r5-prou-131",
+      "parentIds": [
+        "r5-proulx-195",
+        "r5-pinel-7"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-proulx-195-pinel-7"
+    },
+    {
+      "childId": "r4-constantineau-3",
+      "parentIds": [
+        "r5-constantineau-28",
+        "r5-lefebvre-289"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-constantineau-28-lefebvre-289"
+    },
+    {
+      "childId": "r5-devoyaux-dit-laframboise-3",
+      "parentIds": [
+        "r5-devoyaux-6",
+        "r5-prevost-140"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-devoyaux-6-prevost-140"
+    },
+    {
+      "childId": "r4-brien-132",
+      "parentIds": [
+        "r5-brien-57",
+        "r5-bouvier-35"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-brien-57-bouvier-35"
+    },
+    {
+      "childId": "r4-dussault-102",
+      "parentIds": [
+        "r5-toupin-23",
+        "r5-mezeray-34"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-toupin-23-mezeray-34"
+    },
+    {
+      "childId": "r5-auger-386",
+      "parentIds": [
+        "r5-auger-109",
+        "r5-bon-18"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-auger-109-bon-18"
+    },
+    {
+      "childId": "r5-auger-425",
+      "parentIds": [
+        "r5-auger-275",
+        "r5-glory-4"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-auger-275-glory-4"
+    },
+    {
+      "childId": "r5-bouchard-507",
+      "parentIds": [
+        "r5-bouchard-463",
+        "r5-sauvageau-43"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-bouchard-463-sauvageau-43"
+    },
+    {
+      "childId": "r5-fevrier-41",
+      "parentIds": [
+        "r5-fevrier-39",
+        "r5-seguin-396"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-fevrier-39-seguin-396"
+    },
+    {
+      "childId": "r4-boudrias-12",
+      "parentIds": [
+        "r5-boudrias-29",
+        "r5-bouchard-507"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-boudrias-29-bouchard-507"
+    },
+    {
+      "childId": "r4-desjardins-105",
+      "parentIds": [
+        "r5-desjardins-109",
+        "r5-clermont-92"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-desjardins-109-clermont-92"
+    },
+    {
+      "childId": "r4-prouix-2",
+      "parentIds": [
+        "r5-proulx-372",
+        "r5-auger-386"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-proulx-372-auger-386"
+    },
+    {
+      "childId": "r4-beaulieu-384",
+      "parentIds": [
+        "r5-beaulieu-385",
+        "r5-auger-425"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-beaulieu-385-auger-425"
+    },
+    {
+      "childId": "r5-beaulieu-385",
+      "parentIds": [
+        "r5-beaulieu-386",
+        "r5-dupont-467"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-beaulieu-386-dupont-467"
+    },
+    {
+      "childId": "r4-berthiaume-15",
+      "parentIds": [
+        "r5-bertiaume-4",
+        "r5-fauteux-24"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-bertiaume-4-fauteux-24"
+    },
+    {
+      "childId": "r4-groulx-162",
+      "parentIds": [
+        "r5-groulx-96",
+        "r5-fevrier-41"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-groulx-96-fevrier-41"
+    },
+    {
+      "childId": "r4-ethier-242",
+      "parentIds": [
+        "r5-ethier-183",
+        "r5-lauzon-550"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-ethier-183-lauzon-550"
+    },
+    {
+      "childId": "r4-devoyau-24",
+      "parentIds": [
+        "r5-devoyaux-dit-laframboise-3",
+        "r5-langevin-378"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-devoyaux-dit-laframboise-3-langevin-378"
+    },
+    {
+      "childId": "r4-robineau-24",
+      "parentIds": [
+        "r5-robineau-81",
+        "r5-larcher-109"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r5-robineau-81-larcher-109"
+    },
+    {
+      "childId": "r6-frances-m-wright-donovan",
+      "parentIds": [
+        "obit-john-wright",
+        "obit-mary-wright"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "obit-m-john-mary-wright"
+    },
+    {
+      "childId": "r6-john-p-wright",
+      "parentIds": [
+        "obit-john-wright",
+        "obit-mary-wright"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "obit-m-john-mary-wright"
+    },
+    {
+      "childId": "r6-anastasia-m-wright-makin",
+      "parentIds": [
+        "obit-john-wright",
+        "obit-mary-wright"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "obit-m-john-mary-wright"
+    },
+    {
+      "childId": "r26-james-leo-conroy-sr",
+      "parentIds": [
+        "r6-fenton-conroy-jr",
+        "r6-catherine-callahan-conroy"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r6-fenton-conroy-jr--catherine-callahan-conroy"
+    },
+    {
+      "childId": "r6-fenton-conroy-jr",
+      "parentIds": [
+        "r6-fenton-conroy-sr",
+        "r6-alice-cashman-conroy"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r6-fenton-conroy-sr--alice-cashman-conroy"
+    },
+    {
+      "childId": "r6-catherine-callahan-conroy",
+      "parentIds": [
+        "r6-patrick-callahan",
+        "r6-catherine-gilboy-callahan"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r6-patrick-callahan--catherine-gilboy-callahan"
     }
   ]
 };

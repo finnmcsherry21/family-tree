@@ -119,7 +119,8 @@ test("full siblings share both parents, and a different second parent is a half-
 test("the oldest ancestor is Finn's earliest-born direct ancestor", () => {
   const id = findOldestAncestor(family, "fe-START");
   const person = family.people.find((item) => item.id === id);
-  assert.equal(person.birthDate.slice(0, 4), "1678");
+  assert.equal(person.displayName, "Jean Proulx");
+  assert.equal(person.birthDate.slice(0, 4), "1633");
   const ancestors = new Set();
   const parents = new Map(family.people.map((item) => [item.id, []]));
   for (const link of family.childLinks) {
@@ -137,7 +138,7 @@ test("the oldest ancestor is Finn's earliest-born direct ancestor", () => {
   assert.equal(ancestors.has(id), true);
   for (const ancestorId of ancestors) {
     const year = Number(String(family.people.find((item) => item.id === ancestorId)?.birthDate || "").slice(0, 4));
-    if (year) assert.ok(year >= 1678);
+    if (year) assert.ok(year >= 1633);
   }
 });
 
