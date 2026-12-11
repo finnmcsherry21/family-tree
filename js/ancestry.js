@@ -1,20 +1,19 @@
 /**
- * Documented ancestry shares. Each parent carries half the weight. A branch ends at
- * the furthest recorded ancestor, and that person's birthplace is the origin of the share.
- * A missing parent, or a line with no birthplace, stays Undocumented.
+ * Documented ancestry shares. Recorded parents split the weight equally. A line with one
+ * recorded parent keeps going through that parent. The chart shows only known origins,
+ * scaled to 100%, and documentedShare is how much of the pedigree those origins cover.
  */
 
 const US_STATE = /\b(alabama|alaska|arizona|arkansas|california|colorado|connecticut|delaware|florida|georgia|hawaii|idaho|illinois|indiana|iowa|kansas|kentucky|louisiana|maine|maryland|massachusetts|michigan|minnesota|mississippi|missouri|montana|nebraska|nevada|new hampshire|new jersey|new mexico|new york|north carolina|north dakota|ohio|oklahoma|oregon|pennsylvania|rhode island|south carolina|south dakota|tennessee|texas|utah|vermont|virginia|washington|west virginia|wisconsin|wyoming)\b/;
 
 export const ORIGIN_COLORS = {
-  France: "#c4b49a",
-  "Québec / French": "#8eabbf",
-  Canada: "#7f978f",
-  Ireland: "#8aa384",
-  Britain: "#a3adba",
-  Germany: "#b08968",
-  "United States": "#7f8ea3",
-  Undocumented: "#4c5666",
+  Ireland: "#10b981",
+  "Québec / French": "#38bdf8",
+  France: "#f59e0b",
+  "United States": "#f43f5e",
+  Britain: "#a78bfa",
+  Canada: "#14b8a6",
+  Germany: "#fb923c",
 };
 
 const FALLBACK_COLORS = ["#8d8494", "#7d8b86", "#9a9084", "#6e7d8a"];
@@ -32,7 +31,7 @@ export function originFromPlace(place) {
   const value = text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
   if (/\bfrance\b|normandy|normandie|\bparis\b|\bmanche\b/.test(value)) return "France";
   if (/\bquebec\b|montreal|laval|longueuil|varennes|rimouski|repentigny|vercheres|louiseville|neuville|la prairie|laprairie|shefford|boucherville|maskinonge|chaudiere|ile d'orleans|ile jesus|ile sainte-therese|saint-/.test(value)) return "Québec / French";
-  if (/\bireland\b|\bcork\b|\bwexford\b|\bdublin\b/.test(value)) return "Ireland";
+  if (/\b(ireland|northern ireland|antrim|armagh|fermanagh|tyrone|donegal|galway|kerry|limerick|mayo|clare|kilkenny|tipperary|meath|kildare|wicklow|sligo|leitrim|roscommon|cavan|monaghan|offaly|laois|westmeath|longford|carlow|cork|wexford|dublin|derry|londonderry)\b/.test(value)) return "Ireland";
   if (/\bunited states\b|\busa\b|\bu\.s\./.test(value) || US_STATE.test(value)) return "United States";
   if (/\bengland\b|\bbritain\b|\bscotland\b|\bwales\b|united kingdom|\buk\b/.test(value) && !/new england/.test(value)) return "Britain";
   if (/\bgermany\b|\bgerman\b|\bprussia\b|\bbavaria\b/.test(value)) return "Germany";
@@ -86,20 +85,25 @@ export function ancestryBreakdown(doc, personId) {
       add(originFromPlace(person.birthplace), weight);
       return;
     }
-    if (known.length === 1) {
-      walk(known[0], weight / 2, nextSeen);
-      add("Undocumented", weight / 2);
-      return;
-    }
     const share = weight / known.length;
     for (const parentId of known) walk(parentId, share, nextSeen);
   }
 
   if (!byId.has(personId)) {
-    return [{ label: "Undocumented", share: 1, percent: 100 }];
+    return { slices: [], documentedShare: 0, documentedAncestors: 0 };
   }
   walk(personId, 1, new Set());
-  const entries = [...weights.entries()].filter(([, weight]) => weight > 0.0005).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
-  const percents = tenths(entries.map(([, weight]) => weight));
-  return entries.map(([label, share], index) => ({ label, share, percent: percents[index] }));
+  const documented = [...weights.entries()].filter(([label, weight]) => label !== "Undocumented" && weight > 0.0005);
+  const documentedShare = documented.reduce((sum, [, weight]) => sum + weight, 0);
+  documented.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
+  if (documentedShare <= 0.0005) {
+    return { slices: [], documentedShare: 0, documentedAncestors: 0 };
+  }
+  const normalized = documented.map(([label, weight]) => [label, weight / documentedShare]);
+  const percents = tenths(normalized.map(([, weight]) => weight));
+  return {
+    slices: normalized.map(([label, share], index) => ({ label, share, percent: percents[index] })),
+    documentedShare,
+    documentedAncestors: documented.length,
+  };
 }

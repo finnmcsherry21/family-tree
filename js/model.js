@@ -572,6 +572,23 @@ export function childrenOf(doc, personId) {
   return doc.childLinks.filter((link) => link.parentIds.includes(personId));
 }
 
+export function siblingsOf(doc, personId) {
+  const mine = childLinkOf(doc, personId);
+  const myParents = [...new Set(mine?.parentIds || [])].filter(Boolean);
+  if (!myParents.length) return [];
+  const rows = [];
+  for (const link of doc.childLinks) {
+    if (link.childId === personId) continue;
+    const theirs = [...new Set(link.parentIds || [])].filter(Boolean);
+    const shared = myParents.filter((id) => theirs.includes(id));
+    if (!shared.length) continue;
+    const sameParents = myParents.length === theirs.length && myParents.every((id) => theirs.includes(id));
+    const onlyChildOfOneParent = myParents.length === 1 && theirs.length === 1;
+    rows.push({ id: link.childId, kind: sameParents || onlyChildOfOneParent ? "full" : "half" });
+  }
+  return rows;
+}
+
 export function isEndedStatus(status) {
   return ENDED_STATUSES.has(String(status || "").toLowerCase());
 }

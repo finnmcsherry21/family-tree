@@ -8,6 +8,7 @@ import {
   applyPersonDraft,
   childLinkOf,
   childrenOf,
+  siblingsOf,
   deletePerson,
   formatDate,
   isEndedStatus,
@@ -316,6 +317,11 @@ function renderPanel() {
   const born = person.birthDate ? `Born ${formatDate(person.birthDate)}` : "";
   const died = person.deathDate ? `Died ${formatDate(person.deathDate)}` : "";
   const { places, notes } = splitDetails(person.notes);
+  const siblingButtons = siblingsOf(state.doc, person.id)
+    .map((row) => ({ row, person: personById(row.id) }))
+    .filter((item) => item.person)
+    .sort((a, b) => (a.row.kind === b.row.kind ? personLabel(a.person).localeCompare(personLabel(b.person)) : a.row.kind === "full" ? -1 : 1))
+    .map((item) => personRow(item.person, item.row.id, item.row.kind === "half" ? "Half-sibling" : ""));
   const childButtons = childrenOf(state.doc, person.id).map((child) => {
     const kid = personById(child.childId);
     const role = kid?.sex === "male" ? "son" : kid?.sex === "female" ? "daughter" : "child";
@@ -344,6 +350,7 @@ function renderPanel() {
         el("p", { text: notes }),
       ]) : null,
       el("section", { class: "section" }, [el("h3", { text: "Parents" }), ...(parentButtons.length ? parentButtons : [el("p", { class: "quiet", text: "No parents recorded." })])]),
+      el("section", { class: "section" }, [el("h3", { text: "Siblings" }), ...(siblingButtons.length ? siblingButtons : [el("p", { class: "quiet", text: "No siblings recorded." })])]),
       el("section", { class: "section" }, [el("h3", { text: "Partnerships" }), ...(marriageBlocks.length ? marriageBlocks : [el("p", { class: "quiet", text: "No partnerships recorded." })])]),
       childButtons.length ? el("section", { class: "section" }, [
         el("h3", { text: "Children" }),
@@ -375,7 +382,14 @@ function formatPercent(value) {
 }
 
 function ancestrySection(personId) {
-  const slices = ancestryBreakdown(state.doc, personId);
+  const breakdown = ancestryBreakdown(state.doc, personId);
+  const slices = breakdown.slices;
+  if (!slices.length) {
+    return el("section", { class: "section ancestry" }, [
+      el("h3", { text: "Ancestry" }),
+      el("p", { class: "quiet", text: "No documented origins in this tree yet." }),
+    ]);
+  }
   const radius = 42;
   const circumference = 2 * Math.PI * radius;
   const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
@@ -393,7 +407,7 @@ function ancestrySection(personId) {
     circle.setAttribute("r", String(radius));
     circle.setAttribute("fill", "none");
     circle.setAttribute("stroke", colorForOrigin(slice.label));
-    circle.setAttribute("stroke-width", "13");
+    circle.setAttribute("stroke-width", "14");
     circle.setAttribute("stroke-linecap", "butt");
     circle.setAttribute("stroke-dasharray", `${length} ${circumference - length}`);
     circle.setAttribute("stroke-dashoffset", String(-offset));
@@ -406,10 +420,11 @@ function ancestrySection(personId) {
     el("span", { text: slice.label }),
     el("b", { text: formatPercent(slice.percent) }),
   ])));
+  const coverage = Math.round(breakdown.documentedShare * 1000) / 10;
   return el("section", { class: "section ancestry" }, [
     el("h3", { text: "Ancestry" }),
     el("div", { class: "ancestry-row" }, [svg, legend]),
-    el("p", { class: "ancestry-note", text: "Based on documented ancestors in this tree." }),
+    el("p", { class: "ancestry-note", text: `Based on ${formatPercent(coverage)} of documented ancestral lines in this tree.` }),
   ]);
 }
 
