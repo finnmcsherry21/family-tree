@@ -1,6 +1,7 @@
 import { sample } from "../data/sample.js";
 import { layoutTree, LAYOUT } from "./layout.js";
 import { relationTo } from "./relation.js";
+import { ancestryBreakdown, colorForOrigin } from "./ancestry.js";
 import { createBirthplaceMap } from "./map.js";
 import { connectorPaths } from "./geometry.js";
 import {
@@ -130,8 +131,8 @@ function renderTree(refit) {
     const node = document.createElementNS("http://www.w3.org/2000/svg", "path");
     node.setAttribute("d", path.d);
     node.setAttribute("fill", "none");
-    node.setAttribute("stroke", path.dashed ? "#9a4630" : "#1d4336");
-    node.setAttribute("stroke-width", path.kind === "union" ? "2.5" : "1.75");
+    node.setAttribute("stroke", path.dashed ? "#b08968" : "#8b9bb0");
+    node.setAttribute("stroke-width", path.kind === "union" ? "1.75" : "1.35");
     node.setAttribute("stroke-linecap", "round");
     node.setAttribute("stroke-linejoin", "round");
     if (path.dashed) node.setAttribute("stroke-dasharray", "5 5");
@@ -333,6 +334,7 @@ function renderPanel() {
       person.birthSurname ? el("p", { class: "meta", text: `Maiden name: ${person.birthSurname}` }) : null,
       born || died ? el("p", { class: "meta", text: [born, died].filter(Boolean).join(" · ") }) : null,
       person.birthplace ? el("p", { class: "meta", text: birthplaceLine(person) }) : null,
+      ancestrySection(person.id),
       places.length ? el("section", { class: "section" }, [
         el("h3", { text: "Places" }),
         ...places.map((place) => el("p", { text: place })),
@@ -365,6 +367,50 @@ function renderPanel() {
       ]),
     ]),
   );
+}
+
+function formatPercent(value) {
+  const rounded = Math.round(value * 10) / 10;
+  return `${Number.isInteger(rounded) ? rounded.toFixed(0) : rounded.toFixed(1)}%`;
+}
+
+function ancestrySection(personId) {
+  const slices = ancestryBreakdown(state.doc, personId);
+  const radius = 42;
+  const circumference = 2 * Math.PI * radius;
+  const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+  svg.setAttribute("class", "ancestry-chart");
+  svg.setAttribute("viewBox", "0 0 120 120");
+  svg.setAttribute("role", "img");
+  svg.setAttribute("aria-label", slices.map((slice) => `${slice.label} ${formatPercent(slice.percent)}`).join(", "));
+  let offset = 0;
+  for (const slice of slices) {
+    const gap = slices.length > 1 && slice.share > 0.012 ? 1.4 : 0;
+    const length = Math.max(slice.share * circumference - gap, 0.6);
+    const circle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+    circle.setAttribute("cx", "60");
+    circle.setAttribute("cy", "60");
+    circle.setAttribute("r", String(radius));
+    circle.setAttribute("fill", "none");
+    circle.setAttribute("stroke", colorForOrigin(slice.label));
+    circle.setAttribute("stroke-width", "13");
+    circle.setAttribute("stroke-linecap", "butt");
+    circle.setAttribute("stroke-dasharray", `${length} ${circumference - length}`);
+    circle.setAttribute("stroke-dashoffset", String(-offset));
+    circle.setAttribute("transform", "rotate(-90 60 60)");
+    svg.append(circle);
+    offset += slice.share * circumference;
+  }
+  const legend = el("ul", { class: "ancestry-legend" }, slices.map((slice) => el("li", {}, [
+    el("i", { style: `background:${colorForOrigin(slice.label)}` }),
+    el("span", { text: slice.label }),
+    el("b", { text: formatPercent(slice.percent) }),
+  ])));
+  return el("section", { class: "section ancestry" }, [
+    el("h3", { text: "Ancestry" }),
+    el("div", { class: "ancestry-row" }, [svg, legend]),
+    el("p", { class: "ancestry-note", text: "Based on documented ancestors in this tree." }),
+  ]);
 }
 
 function splitDetails(notes) {
