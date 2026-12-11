@@ -10,7 +10,7 @@ The live site is https://finnmcsherry21.github.io/family-tree/. You can also ope
 
 On a normal page load the app reads `data/family.json`. When you open the file directly, browsers block that fetch, so it loads `data/family.js` instead. If neither file is there, it falls back to the fictional sample in `data/sample.json` (or `data/sample.js` when fetch is blocked).
 
-Click a card for the detail panel. It includes **Relation to me**, computed from the tree relative to Finn, and a birthplace when one is known. **Map** shows a dot for each known birthplace. A hollow dot means the place is only a county, state, or country. Click a dot for the people born there, then a name to open that person on the tree.
+Click a card for the detail panel. It includes **Relation to me**, computed from the tree relative to Finn, and a birthplace when one is known. **Map** is a dark chart of those birthplaces. Markers glow by century, a hollow ring means the place is only a county, state, or country, and curved arcs follow a child from a parent's birthplace. The timeline plays the family spreading from the 1600s onward. Click a dot for the people born there, then a name to open that person on the tree.
 
 ## Add and edit people
 

@@ -44,9 +44,65 @@ test("the eleven new relatives are in the tree and match their relations", () =>
     assert.ok(person, id);
     assert.equal(relationTo(family, id), expected, person.displayName || id);
   }
-  const known = family.people.filter((person) => person.birthplace && person.birthplaceLat != null);
-  assert.equal(family.people.length, 203);
-  assert.equal(known.length, 51);
+});
+
+const round4 = {
+  "r4-yelle-25": "6th-great-grandfather",
+  "r4-berthiaume-279": "6th-great-grandmother",
+  "r4-lussie-4": "6th-great-grandfather",
+  "r4-dussault-297": "6th-great-grandmother",
+  "r4-beaulieu-681": "6th-great-grandfather",
+  "r4-groulx-163": "6th-great-grandmother",
+  "r4-payfer-10": "6th-great-grandfather",
+  "r4-robineau-53": "6th-great-grandmother",
+  "r4-diel-130": "7th-great-grandfather",
+  "r4-caille-82": "7th-great-grandmother",
+  "r4-berthiaume-10": "7th-great-grandfather",
+  "r4-dupaul-6": "7th-great-grandmother",
+  "r4-lussier-169": "7th-great-grandfather",
+  "r4-desjardins-110": "7th-great-grandmother",
+  "r4-dussault-281": "7th-great-grandfather",
+  "r4-prou-125": "7th-great-grandmother",
+  "r4-beaulieu-384": "7th-great-grandfather",
+  "r4-boudrias-12": "7th-great-grandmother",
+  "r4-groulx-162": "7th-great-grandfather",
+  "r4-devoyau-24": "7th-great-grandmother",
+  "r4-payfer-4": "7th-great-grandfather",
+  "r4-ethier-242": "7th-great-grandmother",
+  "r4-robineau-23": "7th-great-grandfather",
+  "r4-prouix-2": "7th-great-grandmother",
+  "r4-diel-50": "8th-great-grandfather",
+  "r4-boyer-684": "8th-great-grandmother",
+  "r4-caille-51": "8th-great-grandfather",
+  "r4-babeu-9": "8th-great-grandmother",
+  "r4-berthiaume-15": "8th-great-grandfather",
+  "r4-bouvier-8": "8th-great-grandmother",
+  "r4-dupaul-3": "8th-great-grandfather",
+  "r4-bouvier-4": "8th-great-grandmother",
+  "r4-lussier-69": "8th-great-grandfather",
+  "r4-senecal-148": "8th-great-grandmother",
+  "r4-desjardins-105": "8th-great-grandfather",
+  "r4-brien-132": "8th-great-grandmother",
+  "r4-dussault-102": "8th-great-grandfather",
+  "r4-constantineau-3": "8th-great-grandmother",
+  "r4-robineau-24": "8th-great-grandfather",
+  "r4-maranda-76": "8th-great-grandmother",
+};
+
+test("the forty new ancestors exist, match their relations, and 96 birthplaces are mapped", () => {
+  assert.equal(Object.keys(round4).length, 40);
+  assert.equal(family.people.length, 243);
+  const known = family.people.filter((person) => person.birthplace && person.birthplaceLat != null && person.birthplaceLon != null);
+  assert.equal(known.length, 96);
+  for (const [id, expected] of Object.entries(round4)) {
+    const person = family.people.find((item) => item.id === id);
+    assert.ok(person, id);
+    assert.ok(person.birthplace && person.birthplaceLat != null, `${id} birthplace`);
+    assert.ok((person.links || []).some((link) => link.url), `${id} source`);
+    assert.equal(relationTo(family, id), expected, person.displayName || id);
+  }
+  assert.equal(relationTo(family, "r4-desjardins-105"), "8th-great-grandfather");
+  assert.equal(relationTo(family, "r4-robineau-24"), "8th-great-grandfather");
 });
 
 test("relation to Finn matches the checked family cases", () => {

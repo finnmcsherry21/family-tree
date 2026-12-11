@@ -41,8 +41,43 @@
     <p id="banner" class="banner" hidden></p>
     <p id="status-line" class="status-line"></p>
     <section id="map-view" hidden>
-      <p id="map-coverage" class="map-coverage"></p>
       <div id="map"></div>
+      <div class="map-hud">
+        <p id="map-coverage" class="map-coverage"></p>
+        <p id="map-era" class="map-era"></p>
+        <div class="map-legend" aria-hidden="true">
+          <span><i style="--era:#c084fc"></i>1600s</span>
+          <span><i style="--era:#22d3ee"></i>1700s</span>
+          <span><i style="--era:#fbbf24"></i>1800s</span>
+          <span><i style="--era:#34d399"></i>1900s</span>
+          <span><i style="--era:#7dd3fc"></i>2000s</span>
+        </div>
+        <div class="map-actions">
+          <button type="button" id="map-theme">Light</button>
+          <button type="button" id="map-arcs" class="on" aria-pressed="true">Arcs</button>
+        </div>
+        <div class="map-jumps" role="group" aria-label="Jump to a region">
+          <button type="button" data-jump="overview">Overview</button>
+          <button type="button" data-jump="france">France</button>
+          <button type="button" data-jump="quebec">Québec</button>
+          <button type="button" data-jump="newengland">New England</button>
+          <button type="button" data-jump="us">US</button>
+        </div>
+      </div>
+      <div class="map-time">
+        <button type="button" id="map-play">Play</button>
+        <label class="sr-only" for="map-year">Show births through this year</label>
+        <input id="map-year" type="range" min="1600" max="2026" value="2026">
+        <span id="map-year-label">2026</span>
+        <div class="map-eras" role="group" aria-label="Century">
+          <button type="button" data-century="all" class="on">All</button>
+          <button type="button" data-century="1600">1600s</button>
+          <button type="button" data-century="1700">1700s</button>
+          <button type="button" data-century="1800">1800s</button>
+          <button type="button" data-century="1900">1900s</button>
+          <button type="button" data-century="2000">2000s</button>
+        </div>
+      </div>
       <div id="map-people" hidden></div>
     </section>
     <main id="viewport">

@@ -1250,15 +1250,26 @@
       "displayName": "James Henry Meads",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "",
-      "deathDate": "1989",
+      "birthDate": "1922-09-09",
+      "deathDate": "1989-08-01",
       "confirmed": true,
-      "notes": "",
-      "links": [],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "notes": "SSA NUMIDENT: James Henry Meads, born 9 Sep 1922 in Alderson (WV), son of Lon L. Meads and Lucy A. Dillon; died 1 Aug 1989, last residence ZIP 25276 (Spencer, WV). U.S. Navy 1943–1946 (BIRLS).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Source",
+          "url": "https://sortedbyname.com/letter_m/meads/index_19.html"
+        },
+        {
+          "type": "source",
+          "label": "Source",
+          "url": "https://sortedbyname.com/letter_m/meads/index_18.html"
+        }
+      ],
+      "birthplace": "Alderson, Greenbrier County, West Virginia, USA",
+      "birthplaceLat": 37.7295035,
+      "birthplaceLon": -80.6427598,
+      "birthplacePrecision": "city"
     },
     {
       "id": "fe-P6SI3",
@@ -3605,24 +3616,34 @@
       "id": "obit-mary-watkins",
       "firstName": "Mary E.",
       "lastName": "Watkins",
-      "displayName": "Mary E. Watkins (Mitchell)",
+      "displayName": "Mary Ethlyn Watkins (Mitchell)",
       "birthSurname": "Mitchell",
       "sex": "female",
-      "birthDate": "1923",
-      "deathDate": "2022",
+      "birthDate": "1923-06-11",
+      "deathDate": "2022-05-30",
       "confirmed": true,
-      "notes": "",
+      "notes": "Obituary (Chapelwood Funeral Home, Texarkana): Mary Ethlyn (Mitchell) Watkins, born 11 Jun 1923 in De Ridder, Louisiana, to V.E. and Lola (Thornton) Mitchell; died 30 May 2022. Predeceased by her husband H.E. Watkins and daughter Ann Denise Watkins (Wanda's sister per Find a Grave).",
       "links": [
         {
           "type": "source",
           "label": "Source",
           "url": "https://www.patrickquinnfuneralsandcremations.com/obituaries/Wanda-W-Yelle?obId=43020853"
+        },
+        {
+          "type": "source",
+          "label": "Source",
+          "url": "http://www.chapelwoodfuneralhome.com/obituary/mary-watkins"
+        },
+        {
+          "type": "source",
+          "label": "Source",
+          "url": "https://www.texarkanagazette.com/obituaries/2022/may/31/mary-watkins/"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "DeRidder, Beauregard Parish, Louisiana, USA",
+      "birthplaceLat": 30.846201,
+      "birthplaceLon": -93.289281,
+      "birthplacePrecision": "city"
     },
     {
       "id": "r26-barney-t-mcsherry",
@@ -3827,7 +3848,7 @@
       "birthDate": "1902-05-29",
       "deathDate": "1990-09-28",
       "confirmed": true,
-      "notes": "Husband of Loretta (Yelle) Conroy; called Leo J. Conroy in his son's obituary. Buried at Saint Francis Old Cemetery, Taunton.",
+      "notes": "Husband of Loretta (Yelle) Conroy; called Leo J. Conroy in his son's obituary. Buried at Saint Francis Old Cemetery, Taunton. Born 1902 in Taunton per the Massachusetts births index (James Leo Conroy, Taunton, vol. 520 p. 359). His SSA record (Conroy Sr., James L.) matches the tree's dates of 29 May 1902 – 28 Sep 1990, with a last residence in Taunton.",
       "links": [
         {
           "type": "findagrave",
@@ -3838,12 +3859,22 @@
           "type": "obituary",
           "label": "Obituary – J. Leo Conroy (2015)",
           "url": "http://currentobituary.com/obit/151621"
+        },
+        {
+          "type": "source",
+          "label": "Source",
+          "url": "https://sortedbyname.com/letter_c/conroy/index_94.html"
+        },
+        {
+          "type": "source",
+          "label": "Source",
+          "url": "https://sortedbyname.com/letter_c/conroy/index_93.html"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "r26-j-leo-conroy",
@@ -4074,7 +4105,7 @@
       "birthDate": "1930-07-17",
       "deathDate": "2023-05-21",
       "confirmed": true,
-      "notes": "Wife of G. Roger Yelle; married 4 Jul 1955. Buried at Saint Joseph Cemetery, Taunton.",
+      "notes": "Wife of G. Roger Yelle; married 4 Jul 1955. Buried at Saint Joseph Cemetery, Taunton. Obituary (W.J. Smith & Son): born 17 Jul 1930 in Taunton, MA, to Joseph Patrick and Ruth (Sutcliffe) O'Hearne. Died 21 May 2023 in Newport News, VA.",
       "links": [
         {
           "type": "findagrave",
@@ -4085,12 +4116,17 @@
           "type": "obituary",
           "label": "Obituary – Raymond P. Yelle (2012)",
           "url": "https://www.currentobituary.com/obit/113267"
+        },
+        {
+          "type": "source",
+          "label": "Source",
+          "url": "https://www.wjsmithandson.com/obituaries/maria-ohearne-yelle"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Taunton, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.9019257,
+      "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
     },
     {
       "id": "r26-michael-yelle",
@@ -4217,7 +4253,7 @@
       "birthDate": "1908-05-16",
       "deathDate": "1985-12-31",
       "confirmed": true,
-      "notes": "Wife of John Thomas Spillane (married 1927). Buried at Island Pond Cemetery, Harwich, Massachusetts.",
+      "notes": "Wife of John Thomas Spillane (married 1927). Buried at Island Pond Cemetery, Harwich, Massachusetts. The Massachusetts births index has Ella M. Flannery born 1908 in Fall River (vol. 574 p. 139). Her SSA record (Ella Spillane, SSN issued in MA) gives birth 16 May 1908 and death Dec 1985, ZIP 02645 (Harwich).",
       "links": [
         {
           "type": "findagrave",
@@ -4228,12 +4264,17 @@
           "type": "obituary",
           "label": "Obituary – John F. \"Jack\" Spillane (2020)",
           "url": "https://www.legacy.com/us/obituaries/thesunchronicle/name/john-spillane-obituary?id=8497229"
+        },
+        {
+          "type": "source",
+          "label": "Source",
+          "url": "https://sortedbyname.com/letter_f/flannery/index_41.html"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Fall River, Bristol County, Massachusetts, USA",
+      "birthplaceLat": 41.7010642,
+      "birthplaceLon": -71.1546367,
+      "birthplacePrecision": "city"
     },
     {
       "id": "r26-thomas-j-spillane-1928",
@@ -4746,6 +4787,1346 @@
       "birthplace": "Taunton, Bristol County, Massachusetts, USA",
       "birthplaceLat": 41.9019257,
       "birthplaceLon": -71.0931485,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-yelle-25",
+      "firstName": "Andre",
+      "lastName": "Yelle",
+      "displayName": "Andre Yelle",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1767-02-15",
+      "deathDate": "1831-11-20",
+      "confirmed": true,
+      "notes": "Father of André Vielle (1795). Parentage is documented in André Diel/Yelle's 6 Jan 1795 baptism at Saint-Constant (\"André Vielle, fils de André Vielle et de Marie Louise Bertiaume\"), and WikiTree Vielle-9 links this person as the father. Born Saint-Constant, La Prairie, Quebec, Canada. Died 1831-11-20 at Saint-Constant, Laprairie, Lower Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Andre Yelle",
+          "url": "https://www.wikitree.com/wiki/Yelle-25"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child André Vielle",
+          "url": "https://www.wikitree.com/wiki/Vielle-9"
+        },
+        {
+          "type": "source",
+          "label": "1795 baptism of André (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-MKP7"
+        }
+      ],
+      "birthplace": "Saint-Constant, La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.3724897,
+      "birthplaceLon": -73.5704589,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-berthiaume-279",
+      "firstName": "Marie Louise",
+      "lastName": "Berthiaume",
+      "displayName": "Marie Louise Berthiaume",
+      "birthSurname": "Berthiaume",
+      "sex": "female",
+      "birthDate": "1771-11-25",
+      "deathDate": "1845",
+      "confirmed": true,
+      "notes": "Mother of André Vielle (1795). Parentage is documented in André Diel/Yelle's 6 Jan 1795 baptism at Saint-Constant (\"André Vielle, fils de André Vielle et de Marie Louise Bertiaume\"), and WikiTree Vielle-9 links this person as the mother. Born Louiseville, Maskinongé, Quebec, Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Louise Berthiaume",
+          "url": "https://www.wikitree.com/wiki/Berthiaume-279"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child André Vielle",
+          "url": "https://www.wikitree.com/wiki/Vielle-9"
+        },
+        {
+          "type": "source",
+          "label": "1795 baptism of André (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-MKP7"
+        }
+      ],
+      "birthplace": "Louiseville, Maskinongé, Quebec, Canada",
+      "birthplaceLat": 46.255609,
+      "birthplaceLon": -72.947502,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-lussie-4",
+      "firstName": "Jean Thimothé",
+      "lastName": "Lussié",
+      "displayName": "Jean Thimothé Lussié",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1773-04-26",
+      "deathDate": "1825-11-04",
+      "confirmed": true,
+      "notes": "Father of Marie Josephe Lussier (1797). Parentage is documented in Marie-Josephte Lussier's 1797 Saint-Constant baptism (FamilySearch Quebec Parish Registers index) and her PRDH record (individual 631490), and WikiTree Lussier-706 links this person as the father. Born Varennes, Quebec, Canada. Died 1825-11-04 at Saint-Constant, Laprairie, Lower Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Thimothé Lussié",
+          "url": "https://www.wikitree.com/wiki/Lussi%C3%A9-4"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Josephe Lussier",
+          "url": "https://www.wikitree.com/wiki/Lussier-706"
+        },
+        {
+          "type": "source",
+          "label": "1797 baptism index (FamilySearch)",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X43R-PN1B"
+        }
+      ],
+      "birthplace": "Varennes, Quebec, Canada",
+      "birthplaceLat": 45.6834691,
+      "birthplaceLon": -73.4362737,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-dussault-297",
+      "firstName": "Marie Magdelaine",
+      "lastName": "Dussault",
+      "displayName": "Marie Magdelaine Dussault",
+      "birthSurname": "Dussault",
+      "sex": "female",
+      "birthDate": "1767-08-10",
+      "deathDate": "1850-07-09",
+      "confirmed": true,
+      "notes": "Mother of Marie Josephe Lussier (1797). Parentage is documented in Marie-Josephte Lussier's 1797 Saint-Constant baptism (FamilySearch Quebec Parish Registers index) and her PRDH record (individual 631490), and WikiTree Lussier-706 links this person as the mother. Born Verchères, Quebec, Canada. Died 1850-07-09 at Saint-Isidore, Laprairie, Canada East.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Magdelaine Dussault",
+          "url": "https://www.wikitree.com/wiki/Dussault-297"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Josephe Lussier",
+          "url": "https://www.wikitree.com/wiki/Lussier-706"
+        },
+        {
+          "type": "source",
+          "label": "1797 baptism index (FamilySearch)",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:X43R-PN1B"
+        }
+      ],
+      "birthplace": "Verchères, Quebec, Canada",
+      "birthplaceLat": 45.7727845,
+      "birthplaceLon": -73.355442,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-beaulieu-681",
+      "firstName": "Pierre",
+      "lastName": "Beaulieu",
+      "displayName": "Pierre Beaulieu",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1771-01-02",
+      "deathDate": "1839-12-08",
+      "confirmed": true,
+      "notes": "Father of Joseph Beaulieu (1810). Parentage is documented in Joseph Beaulieu's 8 Jan 1810 baptism at Notre-Dame de Montréal (\"fils d'Pierre Beaulieu et de Marianne Groulx\") and his 1832 marriage record, and WikiTree Beaulieu-680 links this person as the father. Born Montréal, Quebec, Canada. Died 1839-12-08 at Châteauguay, Bas-Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Beaulieu",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-681"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Joseph Beaulieu",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-680"
+        },
+        {
+          "type": "source",
+          "label": "1810 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-L99Q-Z9BG"
+        },
+        {
+          "type": "source",
+          "label": "1832 marriage (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-8993-DDKK"
+        }
+      ],
+      "birthplace": "Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5031824,
+      "birthplaceLon": -73.5698065,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-groulx-163",
+      "firstName": "Marie-Anne",
+      "lastName": "Groulx",
+      "displayName": "Marie-Anne Groulx",
+      "birthSurname": "Groulx",
+      "sex": "female",
+      "birthDate": "1778-11-17",
+      "deathDate": "1812-05-05",
+      "confirmed": true,
+      "notes": "Mother of Joseph Beaulieu (1810). Parentage is documented in Joseph Beaulieu's 8 Jan 1810 baptism at Notre-Dame de Montréal (\"fils d'Pierre Beaulieu et de Marianne Groulx\") and his 1832 marriage record, and WikiTree Beaulieu-680 links this person as the mother. Born Saint-Laurent, Montréal, Quebec, Canada. Died 1812-05-05 at St-Laurent, Montréal, Quebec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie-Anne Groulx",
+          "url": "https://www.wikitree.com/wiki/Groulx-163"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Joseph Beaulieu",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-680"
+        },
+        {
+          "type": "source",
+          "label": "1810 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-L99Q-Z9BG"
+        },
+        {
+          "type": "source",
+          "label": "1832 marriage (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-8993-DDKK"
+        }
+      ],
+      "birthplace": "Saint-Laurent, Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5088774,
+      "birthplaceLon": -73.6875187,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-payfer-10",
+      "firstName": "Louis",
+      "lastName": "Payfer",
+      "displayName": "Louis Payfer",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1770-10-28",
+      "deathDate": "1839-02-21",
+      "confirmed": true,
+      "notes": "Father of Marguerite Cecile Payfer (1810). Parentage is documented in Cécile Payfer's 28 Oct 1832 marriage at Saint-Eustache (\"Cecile Payfer, fille majeure de Louis Payfer et de Marie Josephe Robineau\"), and WikiTree Payfer-9 links this person as the father. Born Sainte-Geneviève (Pierrefonds), Montréal, Quebec, Canada. Died 1839-02-21 at St-Eustache, Quebec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Louis Payfer",
+          "url": "https://www.wikitree.com/wiki/Payfer-10"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marguerite Cecile Payfer",
+          "url": "https://www.wikitree.com/wiki/Payfer-9"
+        },
+        {
+          "type": "source",
+          "label": "1832 marriage (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-8993-DDKK"
+        }
+      ],
+      "birthplace": "Sainte-Geneviève (Pierrefonds), Montréal, Quebec, Canada",
+      "birthplaceLat": 45.4804749,
+      "birthplaceLon": -73.8701544,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-robineau-53",
+      "firstName": "Marie-Josephte",
+      "lastName": "Robineau",
+      "displayName": "Marie-Josephte Robineau",
+      "birthSurname": "Robineau",
+      "sex": "female",
+      "birthDate": "1775-01-10",
+      "deathDate": "1848-02-13",
+      "confirmed": true,
+      "notes": "Mother of Marguerite Cecile Payfer (1810). Parentage is documented in Cécile Payfer's 28 Oct 1832 marriage at Saint-Eustache (\"Cecile Payfer, fille majeure de Louis Payfer et de Marie Josephe Robineau\"), and WikiTree Payfer-9 links this person as the mother. Born Saint-Martin, Île Jésus (Laval), Quebec, Canada. Died 1848-02-13 at Montreal, Quebec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie-Josephte Robineau",
+          "url": "https://www.wikitree.com/wiki/Robineau-53"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marguerite Cecile Payfer",
+          "url": "https://www.wikitree.com/wiki/Payfer-9"
+        },
+        {
+          "type": "source",
+          "label": "1832 marriage (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-8993-DDKK"
+        }
+      ],
+      "birthplace": "Saint-Martin, Île Jésus (Laval), Quebec, Canada",
+      "birthplaceLat": 45.5489956,
+      "birthplaceLon": -73.7632079,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-diel-130",
+      "firstName": "Eustache",
+      "lastName": "Diel",
+      "displayName": "Eustache Diel",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1724-02-05",
+      "deathDate": "1793-07-27",
+      "confirmed": true,
+      "notes": "Father of Andre Yelle (1767). Parentage is documented in André Yelle's 1767 Saint-Constant baptism and his marriage at Saint-Philippe (both cited with FamilySearch images on WikiTree); the PRDH and NosOrigines entries for Eustache Diel and Angélique Caille, and WikiTree Yelle-25 links this person as the father. Born Longueuil, Quebec, Canada. Died 1793-07-27 at Saint-Philippe, Laprairie, Lower Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Eustache Diel",
+          "url": "https://www.wikitree.com/wiki/Diel-130"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Andre Yelle",
+          "url": "https://www.wikitree.com/wiki/Yelle-25"
+        },
+        {
+          "type": "source",
+          "label": "1767 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-MKPB"
+        },
+        {
+          "type": "source",
+          "label": "Marriage at Saint-Philippe (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-899Q-9QYQ"
+        }
+      ],
+      "birthplace": "Longueuil, Quebec, Canada",
+      "birthplaceLat": 45.521906,
+      "birthplaceLon": -73.4644578,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-caille-82",
+      "firstName": "Angelique",
+      "lastName": "Caille",
+      "displayName": "Angelique Caille",
+      "birthSurname": "Caille",
+      "sex": "female",
+      "birthDate": "1728-04-27",
+      "deathDate": "1772-06-23",
+      "confirmed": true,
+      "notes": "Mother of Andre Yelle (1767). Parentage is documented in André Yelle's 1767 Saint-Constant baptism and his marriage at Saint-Philippe (both cited with FamilySearch images on WikiTree); the PRDH and NosOrigines entries for Eustache Diel and Angélique Caille, and WikiTree Yelle-25 links this person as the mother. Born La Prairie, Quebec, Canada. Died 1772-06-23 at St-Constant, Laprairie, Province of Quebec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Angelique Caille",
+          "url": "https://www.wikitree.com/wiki/Caille-82"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Andre Yelle",
+          "url": "https://www.wikitree.com/wiki/Yelle-25"
+        },
+        {
+          "type": "source",
+          "label": "1767 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-MKPB"
+        },
+        {
+          "type": "source",
+          "label": "Marriage at Saint-Philippe (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-899Q-9QYQ"
+        }
+      ],
+      "birthplace": "La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.4175472,
+      "birthplaceLon": -73.4891432,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-berthiaume-10",
+      "firstName": "Pierre",
+      "lastName": "Berthiaume",
+      "displayName": "Pierre Berthiaume",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1732-10-31",
+      "deathDate": "1800-04-28",
+      "confirmed": true,
+      "notes": "Father of Marie Louise Berthiaume (1771). Parentage is documented in Marie-Louise Berthiaume's 1771 baptism (Drouin, acte 519734) and her marriage at Saint-Philippe, and WikiTree Berthiaume-279 links this person as the father. Born L'Ancienne-Lorette, Quebec, Canada. Died 1800-04-28 at Saint-Constant, Bas-Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Berthiaume",
+          "url": "https://www.wikitree.com/wiki/Berthiaume-10"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Louise Berthiaume",
+          "url": "https://www.wikitree.com/wiki/Berthiaume-279"
+        },
+        {
+          "type": "source",
+          "label": "Baptism (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/519734"
+        },
+        {
+          "type": "source",
+          "label": "Marriage at Saint-Philippe (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-899Q-9QYQ"
+        }
+      ],
+      "birthplace": "L'Ancienne-Lorette, Quebec, Canada",
+      "birthplaceLat": 46.8063745,
+      "birthplaceLon": -71.3584717,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-dupaul-6",
+      "firstName": "Marie Louise",
+      "lastName": "DuPaul",
+      "displayName": "Marie Louise DuPaul",
+      "birthSurname": "DuPaul",
+      "sex": "female",
+      "birthDate": "1736-03-28",
+      "deathDate": "1809-12-29",
+      "confirmed": true,
+      "notes": "Mother of Marie Louise Berthiaume (1771). Parentage is documented in Marie-Louise Berthiaume's 1771 baptism (Drouin, acte 519734) and her marriage at Saint-Philippe, and WikiTree Berthiaume-279 links this person as the mother. Born Rimouski, Quebec, Canada. Died 1809-12-29 at Châteauguay, Bas-Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Louise DuPaul",
+          "url": "https://www.wikitree.com/wiki/DuPaul-6"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Louise Berthiaume",
+          "url": "https://www.wikitree.com/wiki/Berthiaume-279"
+        },
+        {
+          "type": "source",
+          "label": "Baptism (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/519734"
+        },
+        {
+          "type": "source",
+          "label": "Marriage at Saint-Philippe (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-899Q-9QYQ"
+        }
+      ],
+      "birthplace": "Rimouski, Quebec, Canada",
+      "birthplaceLat": 48.450155,
+      "birthplaceLon": -68.529968,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-lussier-169",
+      "firstName": "Jean Baptiste",
+      "lastName": "Lussier",
+      "displayName": "Jean Baptiste Lussier",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1703-04-05",
+      "deathDate": "1780-07-26",
+      "confirmed": true,
+      "notes": "Father of Jean Thimothé Lussié (1773). Parentage is documented in Jean-Timothée Lussier's 1773 Varennes baptism, as transcribed on WikiTree, and NosOrigines family 776674, and WikiTree Lussié-4 links this person as the father. Born Varennes, Quebec, Canada. Died 1780-07-26 at Sainte-Anne-de-Varennes, Province de Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Baptiste Lussier",
+          "url": "https://www.wikitree.com/wiki/Lussier-169"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Jean Thimothé Lussié",
+          "url": "https://www.wikitree.com/wiki/Lussi%C3%A9-4"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Jean-Baptiste Lussier",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Lussier_Jean-Baptiste&pid=776674&lng=en"
+        }
+      ],
+      "birthplace": "Varennes, Quebec, Canada",
+      "birthplaceLat": 45.6834691,
+      "birthplaceLon": -73.4362737,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-desjardins-110",
+      "firstName": "Marie Louise",
+      "lastName": "Desjardins",
+      "displayName": "Marie Louise Desjardins",
+      "birthSurname": "Desjardins",
+      "sex": "female",
+      "birthDate": "1728-09-30",
+      "deathDate": "1787-06-14",
+      "confirmed": true,
+      "notes": "Mother of Jean Thimothé Lussié (1773). Parentage is documented in Jean-Timothée Lussier's 1773 Varennes baptism, as transcribed on WikiTree, and NosOrigines family 776674, and WikiTree Lussié-4 links this person as the mother. Born Repentigny, Quebec, Canada. Died 1787-06-14 at Varennes, Province of Quebec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Louise Desjardins",
+          "url": "https://www.wikitree.com/wiki/Desjardins-110"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Jean Thimothé Lussié",
+          "url": "https://www.wikitree.com/wiki/Lussi%C3%A9-4"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Jean-Baptiste Lussier",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Lussier_Jean-Baptiste&pid=776674&lng=en"
+        }
+      ],
+      "birthplace": "Repentigny, Quebec, Canada",
+      "birthplaceLat": 45.7326055,
+      "birthplaceLon": -73.4528307,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-dussault-281",
+      "firstName": "François-Amable",
+      "lastName": "Dussault",
+      "displayName": "François-Amable Dussault",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1731-12-04",
+      "deathDate": "1803-05-22",
+      "confirmed": true,
+      "notes": "Father of Marie Magdelaine Dussault (1767). Parentage is documented in Marie-Madeleine Dussault's 1767 Verchères baptism, as transcribed on WikiTree (\"eighth child of François-Amable Toupin Dussault and Marie-Louise Proulx\"), and WikiTree Dussault-297 links this person as the father. Born Neuville, Portneuf, Quebec, Canada. Died 1803-05-22 at Varennes, Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – François-Amable Dussault",
+          "url": "https://www.wikitree.com/wiki/Dussault-281"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Magdelaine Dussault",
+          "url": "https://www.wikitree.com/wiki/Dussault-297"
+        }
+      ],
+      "birthplace": "Neuville, Portneuf, Quebec, Canada",
+      "birthplaceLat": 46.698199,
+      "birthplaceLon": -71.584854,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-prou-125",
+      "firstName": "Marie Louise",
+      "lastName": "Prou",
+      "displayName": "Marie Louise Prou",
+      "birthSurname": "Prou",
+      "sex": "female",
+      "birthDate": "1730-03-29",
+      "deathDate": "1779-06-03",
+      "confirmed": true,
+      "notes": "Mother of Marie Magdelaine Dussault (1767). Parentage is documented in Marie-Madeleine Dussault's 1767 Verchères baptism, as transcribed on WikiTree (\"eighth child of François-Amable Toupin Dussault and Marie-Louise Proulx\"), and WikiTree Dussault-297 links this person as the mother. Born Neuville, Portneuf, Quebec, Canada. Died 1779-06-03 at Varennes, Province de Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Louise Prou",
+          "url": "https://www.wikitree.com/wiki/Prou-125"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Magdelaine Dussault",
+          "url": "https://www.wikitree.com/wiki/Dussault-297"
+        }
+      ],
+      "birthplace": "Neuville, Portneuf, Quebec, Canada",
+      "birthplaceLat": 46.698199,
+      "birthplaceLon": -71.584854,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-beaulieu-384",
+      "firstName": "Joseph",
+      "lastName": "Beaulieu",
+      "displayName": "Joseph Beaulieu",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1733-09-24",
+      "deathDate": "1806-12-07",
+      "confirmed": true,
+      "notes": "Father of Pierre Beaulieu (1771). Parentage is documented in Pierre Beaulieu's 3 Jan 1771 baptism at Notre-Dame de Montréal (PRDH individual 245713), and WikiTree Beaulieu-681 links this person as the father. Born Montréal, Quebec, Canada. Died 1806-12-07 at Saint-Laurent de Montréal, Bas-Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Joseph Beaulieu",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-384"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Pierre Beaulieu",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-681"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Pierre Beaulieu",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Beaulieu_Pierre&pid=413148"
+        }
+      ],
+      "birthplace": "Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5031824,
+      "birthplaceLon": -73.5698065,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-boudrias-12",
+      "firstName": "Anne",
+      "lastName": "Boudrias",
+      "displayName": "Anne Boudrias",
+      "birthSurname": "Boudrias",
+      "sex": "female",
+      "birthDate": "1732-05-30",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Mother of Pierre Beaulieu (1771). Parentage is documented in Pierre Beaulieu's 3 Jan 1771 baptism at Notre-Dame de Montréal (PRDH individual 245713), and WikiTree Beaulieu-681 links this person as the mother. Born Saint-Laurent, Montréal, Quebec, Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Anne Boudrias",
+          "url": "https://www.wikitree.com/wiki/Boudrias-12"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Pierre Beaulieu",
+          "url": "https://www.wikitree.com/wiki/Beaulieu-681"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Pierre Beaulieu",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Beaulieu_Pierre&pid=413148"
+        }
+      ],
+      "birthplace": "Saint-Laurent, Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5088774,
+      "birthplaceLon": -73.6875187,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-groulx-162",
+      "firstName": "Francois",
+      "lastName": "Groulx",
+      "displayName": "Francois Groulx",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1748-03-26",
+      "deathDate": "1825-10-21",
+      "confirmed": true,
+      "notes": "Father of Marie-Anne Groulx (1778). Parentage is documented in Marie-Anne Groulx's 1797 Montréal marriage to Pierre Beaulieu (Drouin) and NosOrigines 413149, and WikiTree Groulx-163 links this person as the father. Born Saint-Laurent, Montréal, Quebec, Canada. Died 1825-10-21 at St-Laurent, Montréal, Quebec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Francois Groulx",
+          "url": "https://www.wikitree.com/wiki/Groulx-162"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie-Anne Groulx",
+          "url": "https://www.wikitree.com/wiki/Groulx-163"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Marie-Anne Groulx",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Groulx_Marie-Anne&pid=413149"
+        }
+      ],
+      "birthplace": "Saint-Laurent, Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5088774,
+      "birthplaceLon": -73.6875187,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-devoyau-24",
+      "firstName": "Catherine",
+      "lastName": "Devoyau",
+      "displayName": "Catherine Devoyau",
+      "birthSurname": "Devoyau",
+      "sex": "female",
+      "birthDate": "1750-03-06",
+      "deathDate": "1821-05-07",
+      "confirmed": true,
+      "notes": "Mother of Marie-Anne Groulx (1778). Parentage is documented in Marie-Anne Groulx's 1797 Montréal marriage to Pierre Beaulieu (Drouin) and NosOrigines 413149, and WikiTree Groulx-163 links this person as the mother. Born Saint-Laurent, Montréal, Quebec, Canada. Died 1821-05-07 at St-Laurent, Montréal, Quebec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Catherine Devoyau",
+          "url": "https://www.wikitree.com/wiki/Devoyau-24"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie-Anne Groulx",
+          "url": "https://www.wikitree.com/wiki/Groulx-163"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Marie-Anne Groulx",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Groulx_Marie-Anne&pid=413149"
+        }
+      ],
+      "birthplace": "Saint-Laurent, Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5088774,
+      "birthplaceLon": -73.6875187,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-payfer-4",
+      "firstName": "Henri Paul",
+      "lastName": "Payfer",
+      "displayName": "Henri Paul Payfer",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1739",
+      "deathDate": "1784-03-11",
+      "confirmed": true,
+      "notes": "Father of Louis Payfer (1770). Parentage is documented in NosOrigines 37143 for Louis Payfer (son of Henri-Paul Payfer and Marie-Catherine Éthier), and his parents' Sainte-Geneviève marriage (FamilySearch image), and WikiTree Payfer-10 links this person as the father. Born Mohawk River valley, New York (then New England frontier), USA (approximate). Died 1784-03-11 at Sainte-Geneviève-de-Pierrefonds, Montreal, Lower Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Henri Paul Payfer",
+          "url": "https://www.wikitree.com/wiki/Payfer-4"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Louis Payfer",
+          "url": "https://www.wikitree.com/wiki/Payfer-10"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Louis Payfer",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Payfer_Louis&pid=37143"
+        },
+        {
+          "type": "source",
+          "label": "Payfer–Éthier marriage (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99S-KW9L"
+        }
+      ],
+      "birthplace": "Mohawk River valley, New York (then New England frontier), USA",
+      "birthplaceLat": 42.9838718,
+      "birthplaceLon": -74.6513411,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r4-ethier-242",
+      "firstName": "Marie Catherine",
+      "lastName": "Ethier",
+      "displayName": "Marie Catherine Ethier",
+      "birthSurname": "Ethier",
+      "sex": "female",
+      "birthDate": "1743-12-01",
+      "deathDate": "1814-04-07",
+      "confirmed": true,
+      "notes": "Mother of Louis Payfer (1770). Parentage is documented in NosOrigines 37143 for Louis Payfer (son of Henri-Paul Payfer and Marie-Catherine Éthier), and his parents' Sainte-Geneviève marriage (FamilySearch image), and WikiTree Payfer-10 links this person as the mother. Born Sainte-Geneviève (Pierrefonds), Montréal, Quebec, Canada. Died 1814-04-07 at Saint-Eustache, York, Lower Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Catherine Ethier",
+          "url": "https://www.wikitree.com/wiki/Ethier-242"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Louis Payfer",
+          "url": "https://www.wikitree.com/wiki/Payfer-10"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Louis Payfer",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Payfer_Louis&pid=37143"
+        },
+        {
+          "type": "source",
+          "label": "Payfer–Éthier marriage (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99S-KW9L"
+        }
+      ],
+      "birthplace": "Sainte-Geneviève (Pierrefonds), Montréal, Quebec, Canada",
+      "birthplaceLat": 45.4804749,
+      "birthplaceLon": -73.8701544,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-robineau-23",
+      "firstName": "Pierre",
+      "lastName": "Robineau",
+      "displayName": "Pierre Robineau",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1738-09-10",
+      "deathDate": "1785-10-19",
+      "confirmed": true,
+      "notes": "Father of Marie-Josephte Robineau (1775). Parentage is documented in NosOrigines 37144 for Marie-Josephte Robineau (daughter of Pierre Robineau and Marie-Josephe Proulx); the IGD list of Pierre's children includes \"Marie Josèphe, 1775–1848, m. 1798 à Louis Payfer\", and WikiTree Robineau-53 links this person as the father. Born Montréal, Quebec, Canada. Died 1785-10-19 at Saint-Martin, Île Jésus, Province de Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Robineau",
+          "url": "https://www.wikitree.com/wiki/Robineau-23"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie-Josephte Robineau",
+          "url": "https://www.wikitree.com/wiki/Robineau-53"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Marie-Josephte Robineau",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Robineau_Marie-Josephte&pid=37144"
+        }
+      ],
+      "birthplace": "Montréal, Quebec, Canada",
+      "birthplaceLat": 45.5031824,
+      "birthplaceLon": -73.5698065,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-prouix-2",
+      "firstName": "Marie-Josephe",
+      "lastName": "Prouix",
+      "displayName": "Marie-Josephe Prouix",
+      "birthSurname": "Prouix",
+      "sex": "female",
+      "birthDate": "1749-06-18",
+      "deathDate": "1834-05-09",
+      "confirmed": true,
+      "notes": "Mother of Marie-Josephte Robineau (1775). Parentage is documented in NosOrigines 37144 for Marie-Josephte Robineau (daughter of Pierre Robineau and Marie-Josephe Proulx); the IGD list of Pierre's children includes \"Marie Josèphe, 1775–1848, m. 1798 à Louis Payfer\", and WikiTree Robineau-53 links this person as the mother. Born Saint-Vincent-de-Paul, Île Jésus (Laval), Quebec, Canada. Died 1834-05-09 at Saint-Eustache, Bas-Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie-Josephe Prouix",
+          "url": "https://www.wikitree.com/wiki/Prouix-2"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie-Josephte Robineau",
+          "url": "https://www.wikitree.com/wiki/Robineau-53"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Marie-Josephte Robineau",
+          "url": "https://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogie=Robineau_Marie-Josephte&pid=37144"
+        }
+      ],
+      "birthplace": "Saint-Vincent-de-Paul, Île Jésus (Laval), Quebec, Canada",
+      "birthplaceLat": 45.6141689,
+      "birthplaceLon": -73.6570068,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-diel-50",
+      "firstName": "Charles",
+      "lastName": "Diel",
+      "displayName": "Charles Diel",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1688-08-05",
+      "deathDate": "1734-06-20",
+      "confirmed": true,
+      "notes": "Father of Eustache Diel (1724). Parentage is documented in Eustache Diel's 1724 baptism (Drouin, acte 5109) and PRDH individual 143244, and WikiTree Diel-130 links this person as the father. Born La Prairie, Quebec, Canada. Died 1734-06-20 at Longueuil, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Charles Diel",
+          "url": "https://www.wikitree.com/wiki/Diel-50"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Eustache Diel",
+          "url": "https://www.wikitree.com/wiki/Diel-130"
+        },
+        {
+          "type": "source",
+          "label": "1724 baptism (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/5109"
+        }
+      ],
+      "birthplace": "La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.4175472,
+      "birthplaceLon": -73.4891432,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-boyer-684",
+      "firstName": "Marie-Jeanne",
+      "lastName": "Boyer",
+      "displayName": "Marie-Jeanne Boyer",
+      "birthSurname": "Boyer",
+      "sex": "female",
+      "birthDate": "1694-08-16",
+      "deathDate": "1730-12-23",
+      "confirmed": true,
+      "notes": "Mother of Eustache Diel (1724). Parentage is documented in Eustache Diel's 1724 baptism (Drouin, acte 5109) and PRDH individual 143244, and WikiTree Diel-130 links this person as the mother. Born La Prairie, Quebec, Canada. Died 1730-12-23 at Longueuil, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie-Jeanne Boyer",
+          "url": "https://www.wikitree.com/wiki/Boyer-684"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Eustache Diel",
+          "url": "https://www.wikitree.com/wiki/Diel-130"
+        },
+        {
+          "type": "source",
+          "label": "1724 baptism (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/5109"
+        }
+      ],
+      "birthplace": "La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.4175472,
+      "birthplaceLon": -73.4891432,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-caille-51",
+      "firstName": "Jacques",
+      "lastName": "Caille",
+      "displayName": "Jacques Caille",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1679-04-30",
+      "deathDate": "1745-09-20",
+      "confirmed": true,
+      "notes": "Father of Angelique Caille (1728). Parentage is documented in Angélique Caille's 1728 La Prairie baptism (Drouin, acte 18776), and WikiTree Caille-82 links this person as the father. Born La Prairie, Quebec, Canada. Died 1745-09-20 at La Prairie, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jacques Caille",
+          "url": "https://www.wikitree.com/wiki/Caille-51"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Angelique Caille",
+          "url": "https://www.wikitree.com/wiki/Caille-82"
+        },
+        {
+          "type": "source",
+          "label": "1728 baptism (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/18776"
+        }
+      ],
+      "birthplace": "La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.4175472,
+      "birthplaceLon": -73.4891432,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-babeu-9",
+      "firstName": "Marie Josephe",
+      "lastName": "Babeu",
+      "displayName": "Marie Josephe Babeu",
+      "birthSurname": "Babeu",
+      "sex": "female",
+      "birthDate": "1699-07-12",
+      "deathDate": "1730-05-02",
+      "confirmed": true,
+      "notes": "Mother of Angelique Caille (1728). Parentage is documented in Angélique Caille's 1728 La Prairie baptism (Drouin, acte 18776), and WikiTree Caille-82 links this person as the mother. Born La Prairie, Quebec, Canada. Died 1730-05-02 at Cote Saint-Lambert, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Josephe Babeu",
+          "url": "https://www.wikitree.com/wiki/Babeu-9"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Angelique Caille",
+          "url": "https://www.wikitree.com/wiki/Caille-82"
+        },
+        {
+          "type": "source",
+          "label": "1728 baptism (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/18776"
+        }
+      ],
+      "birthplace": "La Prairie, Quebec, Canada",
+      "birthplaceLat": 45.4175472,
+      "birthplaceLon": -73.4891432,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-berthiaume-15",
+      "firstName": "André",
+      "lastName": "Berthiaume",
+      "displayName": "André Berthiaume",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1704-01-17",
+      "deathDate": "1776-06-17",
+      "confirmed": true,
+      "notes": "Father of Pierre Berthiaume (1732). Parentage is documented in Pierre Berthiaume's 31 Oct 1732 baptism at L'Ancienne-Lorette (FamilySearch image), and WikiTree Berthiaume-10 links this person as the father. Born L'Ancienne-Lorette, Quebec, Canada. Died 1776-06-17 at Sainte-Anne-d'Yamachiche, Montréal, Province de Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – André Berthiaume",
+          "url": "https://www.wikitree.com/wiki/Berthiaume-15"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Pierre Berthiaume",
+          "url": "https://www.wikitree.com/wiki/Berthiaume-10"
+        },
+        {
+          "type": "source",
+          "label": "1732 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-L99S-XKRL"
+        }
+      ],
+      "birthplace": "L'Ancienne-Lorette, Quebec, Canada",
+      "birthplaceLat": 46.8063745,
+      "birthplaceLon": -71.3584717,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-bouvier-8",
+      "firstName": "Marie Anne",
+      "lastName": "Bouvier",
+      "displayName": "Marie Anne Bouvier",
+      "birthSurname": "Bouvier",
+      "sex": "female",
+      "birthDate": "1706-03-07",
+      "deathDate": "1771-05-01",
+      "confirmed": true,
+      "notes": "Mother of Pierre Berthiaume (1732). Parentage is documented in Pierre Berthiaume's 31 Oct 1732 baptism at L'Ancienne-Lorette (FamilySearch image), and WikiTree Berthiaume-10 links this person as the mother. Born L'Ancienne-Lorette, Quebec, Canada. Died 1771-05-01 at Yamachiche, Maskinongé, Canada.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Anne Bouvier",
+          "url": "https://www.wikitree.com/wiki/Bouvier-8"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Pierre Berthiaume",
+          "url": "https://www.wikitree.com/wiki/Berthiaume-10"
+        },
+        {
+          "type": "source",
+          "label": "1732 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QS7-L99S-XKRL"
+        }
+      ],
+      "birthplace": "L'Ancienne-Lorette, Quebec, Canada",
+      "birthplaceLat": 46.8063745,
+      "birthplaceLon": -71.3584717,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-dupaul-3",
+      "firstName": "Augustin",
+      "lastName": "Dupaul",
+      "displayName": "Augustin Dupaul",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1700",
+      "deathDate": "1769-10-04",
+      "confirmed": true,
+      "notes": "Father of Marie Louise DuPaul (1736). Parentage is documented in Louise Dupaul's 1736 Rimouski baptism and her 1760 Yamachiche marriage (Drouin, acte 306328), and WikiTree DuPaul-6 links this person as the father. Born France (approximate). Died 1769-10-04 at Yamachiche, Province de Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Augustin Dupaul",
+          "url": "https://www.wikitree.com/wiki/Dupaul-3"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Louise DuPaul",
+          "url": "https://www.wikitree.com/wiki/DuPaul-6"
+        },
+        {
+          "type": "source",
+          "label": "1760 marriage (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/306328"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.603354,
+      "birthplaceLon": 1.8883335,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r4-bouvier-4",
+      "firstName": "Marie Ursule",
+      "lastName": "Bouvier",
+      "displayName": "Marie Ursule Bouvier",
+      "birthSurname": "Bouvier",
+      "sex": "female",
+      "birthDate": "1704-03-19",
+      "deathDate": "1769-10-10",
+      "confirmed": true,
+      "notes": "Mother of Marie Louise DuPaul (1736). Parentage is documented in Louise Dupaul's 1736 Rimouski baptism and her 1760 Yamachiche marriage (Drouin, acte 306328), and WikiTree DuPaul-6 links this person as the mother. Born L'Ancienne-Lorette, Quebec, Canada. Died 1769-10-10 at Yamachiche, Province of Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Ursule Bouvier",
+          "url": "https://www.wikitree.com/wiki/Bouvier-4"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Louise DuPaul",
+          "url": "https://www.wikitree.com/wiki/DuPaul-6"
+        },
+        {
+          "type": "source",
+          "label": "1760 marriage (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/306328"
+        }
+      ],
+      "birthplace": "L'Ancienne-Lorette, Quebec, Canada",
+      "birthplaceLat": 46.8063745,
+      "birthplaceLon": -71.3584717,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-lussier-69",
+      "firstName": "Jacques",
+      "lastName": "Lussier",
+      "displayName": "Jacques Lussier",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1678-09-15",
+      "deathDate": "1744-10-26",
+      "confirmed": true,
+      "notes": "Father of Jean Baptiste Lussier (1703). Parentage is documented in Jean-Baptiste Lussier's 1703 Varennes baptism (Drouin, acte 90939) and PRDH individual 49608, and WikiTree Lussier-169 links this person as the father. Born Varennes, Quebec, Canada. Died 1744-10-26 at Varennes, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jacques Lussier",
+          "url": "https://www.wikitree.com/wiki/Lussier-69"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Jean Baptiste Lussier",
+          "url": "https://www.wikitree.com/wiki/Lussier-169"
+        },
+        {
+          "type": "source",
+          "label": "1703 baptism (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/90939"
+        }
+      ],
+      "birthplace": "Varennes, Quebec, Canada",
+      "birthplaceLat": 45.6834691,
+      "birthplaceLon": -73.4362737,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-senecal-148",
+      "firstName": "Marie",
+      "lastName": "Sénécal",
+      "displayName": "Marie Sénécal",
+      "birthSurname": "Sénécal",
+      "sex": "female",
+      "birthDate": "1685-02-03",
+      "deathDate": "1754-03-23",
+      "confirmed": true,
+      "notes": "Mother of Jean Baptiste Lussier (1703). Parentage is documented in Jean-Baptiste Lussier's 1703 Varennes baptism (Drouin, acte 90939) and PRDH individual 49608, and WikiTree Lussier-169 links this person as the mother. Born Boucherville, Quebec, Canada. Died 1754-03-23 at Varennes, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Sénécal",
+          "url": "https://www.wikitree.com/wiki/S%C3%A9n%C3%A9cal-148"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Jean Baptiste Lussier",
+          "url": "https://www.wikitree.com/wiki/Lussier-169"
+        },
+        {
+          "type": "source",
+          "label": "1703 baptism (Généalogie Québec/Drouin)",
+          "url": "https://www.genealogiequebec.com/Membership/LAFRANCE/acte/90939"
+        }
+      ],
+      "birthplace": "Boucherville, Quebec, Canada",
+      "birthplaceLat": 45.6050197,
+      "birthplaceLon": -73.4526144,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-desjardins-105",
+      "firstName": "Pierre",
+      "lastName": "Desjardins",
+      "displayName": "Pierre Desjardins",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1699",
+      "deathDate": "1767-06-29",
+      "confirmed": true,
+      "notes": "Father of Marie Louise Desjardins (1728). Parentage is documented in PRDH family 15951 (Pierre Desjardins m. 1727 Varennes Marie-Anne Brien dit Desrochers), which lists Marie-Louise, born 1728 at Repentigny, and WikiTree Desjardins-110 links this person as the father. Born Montgardon, Manche, Normandy, France. Died 1767-06-29 at Varennes, Province de Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Desjardins",
+          "url": "https://www.wikitree.com/wiki/Desjardins-105"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Louise Desjardins",
+          "url": "https://www.wikitree.com/wiki/Desjardins-110"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Marie-Louise Desjardins",
+          "url": "http://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogy=Desjardins_Marie-Louise&pid=776671&lng=en"
+        }
+      ],
+      "birthplace": "Montgardon, Manche, Normandy, France",
+      "birthplaceLat": 49.2803743,
+      "birthplaceLon": -1.5744249,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-brien-132",
+      "firstName": "Anne",
+      "lastName": "Brien",
+      "displayName": "Anne Brien",
+      "birthSurname": "Brien",
+      "sex": "female",
+      "birthDate": "1705-06-09",
+      "deathDate": "1779-01-26",
+      "confirmed": true,
+      "notes": "Mother of Marie Louise Desjardins (1728). Parentage is documented in PRDH family 15951 (Pierre Desjardins m. 1727 Varennes Marie-Anne Brien dit Desrochers), which lists Marie-Louise, born 1728 at Repentigny, and WikiTree Desjardins-110 links this person as the mother. Born Île Sainte-Thérèse, Varennes, Quebec, Canada. Died 1779-01-26 at Pointe-aux-Trembles de Montréal, Province de Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Anne Brien",
+          "url": "https://www.wikitree.com/wiki/Brien-132"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Marie Louise Desjardins",
+          "url": "https://www.wikitree.com/wiki/Desjardins-110"
+        },
+        {
+          "type": "source",
+          "label": "NosOrigines – Marie-Louise Desjardins",
+          "url": "http://www.nosorigines.qc.ca/GenealogieQuebec.aspx?genealogy=Desjardins_Marie-Louise&pid=776671&lng=en"
+        }
+      ],
+      "birthplace": "Île Sainte-Thérèse, Varennes, Quebec, Canada",
+      "birthplaceLat": 45.6794431,
+      "birthplaceLon": -73.470787,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-dussault-102",
+      "firstName": "Jean-François",
+      "lastName": "Dussault",
+      "displayName": "Jean-François Dussault",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1700-01-09",
+      "deathDate": "1763-05-07",
+      "confirmed": true,
+      "notes": "Father of François Dussault (1731). Parentage is documented in François-Amable Toupin dit Dussault's 4 Dec 1731 baptism at Neuville (FamilySearch image), and WikiTree Dussault-281 links this person as the father. Born Neuville, Portneuf, Quebec, Canada. Died 1763-05-07 at Neuville, Province of Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean-François Dussault",
+          "url": "https://www.wikitree.com/wiki/Dussault-102"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child François Dussault",
+          "url": "https://www.wikitree.com/wiki/Dussault-281"
+        },
+        {
+          "type": "source",
+          "label": "1731 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-SXQS"
+        }
+      ],
+      "birthplace": "Neuville, Portneuf, Quebec, Canada",
+      "birthplaceLat": 46.698199,
+      "birthplaceLon": -71.584854,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-constantineau-3",
+      "firstName": "Marie Madeleine",
+      "lastName": "Constantineau",
+      "displayName": "Marie Madeleine Constantineau",
+      "birthSurname": "Constantineau",
+      "sex": "female",
+      "birthDate": "1704-06-29",
+      "deathDate": "1758-10-12",
+      "confirmed": true,
+      "notes": "Mother of François Dussault (1731). Parentage is documented in François-Amable Toupin dit Dussault's 4 Dec 1731 baptism at Neuville (FamilySearch image), and WikiTree Dussault-281 links this person as the mother. Born Neuville, Portneuf, Quebec, Canada. Died 1758-10-12 at Neuville, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Madeleine Constantineau",
+          "url": "https://www.wikitree.com/wiki/Constantineau-3"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child François Dussault",
+          "url": "https://www.wikitree.com/wiki/Dussault-281"
+        },
+        {
+          "type": "source",
+          "label": "1731 baptism (FamilySearch image)",
+          "url": "https://familysearch.org/ark:/61903/3:1:3QSQ-G99Q-SXQS"
+        }
+      ],
+      "birthplace": "Neuville, Portneuf, Quebec, Canada",
+      "birthplaceLat": 46.698199,
+      "birthplaceLon": -71.584854,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-robineau-24",
+      "firstName": "Michel",
+      "lastName": "Robineau",
+      "displayName": "Michel Robineau",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1683",
+      "deathDate": "1738-10-27",
+      "confirmed": true,
+      "notes": "Father of Pierre Robineau (1738). Parentage is documented in Pierre Robineau's profile (IGD): son of the pioneer Michel Robineau dit Dumoulin and his second wife Marie-Louise Maranda, and WikiTree Robineau-23 links this person as the father. Born Saint-Roch parish, Paris, France. Died 1738-10-27 at Montréal, Canada, Nouvelle-France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Michel Robineau",
+          "url": "https://www.wikitree.com/wiki/Robineau-24"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Pierre Robineau",
+          "url": "https://www.wikitree.com/wiki/Robineau-23"
+        }
+      ],
+      "birthplace": "Saint-Roch parish, Paris, France",
+      "birthplaceLat": 48.8588897,
+      "birthplaceLon": 2.320041,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r4-maranda-76",
+      "firstName": "Marie Louise",
+      "lastName": "Maranda",
+      "displayName": "Marie Louise Maranda",
+      "birthSurname": "Maranda",
+      "sex": "female",
+      "birthDate": "1691-05-11",
+      "deathDate": "1768-04-19",
+      "confirmed": true,
+      "notes": "Mother of Pierre Robineau (1738). Parentage is documented in Pierre Robineau's profile (IGD): son of the pioneer Michel Robineau dit Dumoulin and his second wife Marie-Louise Maranda, and WikiTree Robineau-23 links this person as the mother. Born Saint-Pierre, Île d'Orléans, Quebec, Canada. Died 1768-04-19 at Saint-Vincent-de-Paul, Île Jésus, Province de Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Louise Maranda",
+          "url": "https://www.wikitree.com/wiki/Maranda-76"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – child Pierre Robineau",
+          "url": "https://www.wikitree.com/wiki/Robineau-23"
+        }
+      ],
+      "birthplace": "Saint-Pierre, Île d'Orléans, Quebec, Canada",
+      "birthplaceLat": 46.8875461,
+      "birthplaceLon": -71.0748734,
       "birthplacePrecision": "city"
     }
   ],
@@ -5365,6 +6746,206 @@
       "spouses": [
         "r3-hector-demers",
         "obit-yvette-demers"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-yelle-25-berthiaume-279",
+      "spouses": [
+        "r4-yelle-25",
+        "r4-berthiaume-279"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-lussie-4-dussault-297",
+      "spouses": [
+        "r4-lussie-4",
+        "r4-dussault-297"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-beaulieu-681-groulx-163",
+      "spouses": [
+        "r4-beaulieu-681",
+        "r4-groulx-163"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-payfer-10-robineau-53",
+      "spouses": [
+        "r4-payfer-10",
+        "r4-robineau-53"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-diel-130-caille-82",
+      "spouses": [
+        "r4-diel-130",
+        "r4-caille-82"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-berthiaume-10-dupaul-6",
+      "spouses": [
+        "r4-berthiaume-10",
+        "r4-dupaul-6"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-lussier-169-desjardins-110",
+      "spouses": [
+        "r4-lussier-169",
+        "r4-desjardins-110"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-dussault-281-prou-125",
+      "spouses": [
+        "r4-dussault-281",
+        "r4-prou-125"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-beaulieu-384-boudrias-12",
+      "spouses": [
+        "r4-beaulieu-384",
+        "r4-boudrias-12"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-groulx-162-devoyau-24",
+      "spouses": [
+        "r4-groulx-162",
+        "r4-devoyau-24"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-payfer-4-ethier-242",
+      "spouses": [
+        "r4-payfer-4",
+        "r4-ethier-242"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-robineau-23-prouix-2",
+      "spouses": [
+        "r4-robineau-23",
+        "r4-prouix-2"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-diel-50-boyer-684",
+      "spouses": [
+        "r4-diel-50",
+        "r4-boyer-684"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-caille-51-babeu-9",
+      "spouses": [
+        "r4-caille-51",
+        "r4-babeu-9"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-berthiaume-15-bouvier-8",
+      "spouses": [
+        "r4-berthiaume-15",
+        "r4-bouvier-8"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-dupaul-3-bouvier-4",
+      "spouses": [
+        "r4-dupaul-3",
+        "r4-bouvier-4"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-lussier-69-senecal-148",
+      "spouses": [
+        "r4-lussier-69",
+        "r4-senecal-148"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-desjardins-105-brien-132",
+      "spouses": [
+        "r4-desjardins-105",
+        "r4-brien-132"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-dussault-102-constantineau-3",
+      "spouses": [
+        "r4-dussault-102",
+        "r4-constantineau-3"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r4-robineau-24-maranda-76",
+      "spouses": [
+        "r4-robineau-24",
+        "r4-maranda-76"
       ],
       "startDate": "",
       "endDate": "",
@@ -7031,6 +8612,246 @@
         "mother"
       ],
       "marriageId": "m-r3-hector-yvette"
+    },
+    {
+      "childId": "r3-andre-diel-yelle",
+      "parentIds": [
+        "r4-yelle-25",
+        "r4-berthiaume-279"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-yelle-25-berthiaume-279"
+    },
+    {
+      "childId": "r3-marie-josephte-lussier",
+      "parentIds": [
+        "r4-lussie-4",
+        "r4-dussault-297"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-lussie-4-dussault-297"
+    },
+    {
+      "childId": "r3-joseph-beaulieu",
+      "parentIds": [
+        "r4-beaulieu-681",
+        "r4-groulx-163"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-beaulieu-681-groulx-163"
+    },
+    {
+      "childId": "r3-cecile-payfer",
+      "parentIds": [
+        "r4-payfer-10",
+        "r4-robineau-53"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-payfer-10-robineau-53"
+    },
+    {
+      "childId": "r4-yelle-25",
+      "parentIds": [
+        "r4-diel-130",
+        "r4-caille-82"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-diel-130-caille-82"
+    },
+    {
+      "childId": "r4-berthiaume-279",
+      "parentIds": [
+        "r4-berthiaume-10",
+        "r4-dupaul-6"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-berthiaume-10-dupaul-6"
+    },
+    {
+      "childId": "r4-lussie-4",
+      "parentIds": [
+        "r4-lussier-169",
+        "r4-desjardins-110"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-lussier-169-desjardins-110"
+    },
+    {
+      "childId": "r4-dussault-297",
+      "parentIds": [
+        "r4-dussault-281",
+        "r4-prou-125"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-dussault-281-prou-125"
+    },
+    {
+      "childId": "r4-beaulieu-681",
+      "parentIds": [
+        "r4-beaulieu-384",
+        "r4-boudrias-12"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-beaulieu-384-boudrias-12"
+    },
+    {
+      "childId": "r4-groulx-163",
+      "parentIds": [
+        "r4-groulx-162",
+        "r4-devoyau-24"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-groulx-162-devoyau-24"
+    },
+    {
+      "childId": "r4-payfer-10",
+      "parentIds": [
+        "r4-payfer-4",
+        "r4-ethier-242"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-payfer-4-ethier-242"
+    },
+    {
+      "childId": "r4-robineau-53",
+      "parentIds": [
+        "r4-robineau-23",
+        "r4-prouix-2"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-robineau-23-prouix-2"
+    },
+    {
+      "childId": "r4-diel-130",
+      "parentIds": [
+        "r4-diel-50",
+        "r4-boyer-684"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-diel-50-boyer-684"
+    },
+    {
+      "childId": "r4-caille-82",
+      "parentIds": [
+        "r4-caille-51",
+        "r4-babeu-9"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-caille-51-babeu-9"
+    },
+    {
+      "childId": "r4-berthiaume-10",
+      "parentIds": [
+        "r4-berthiaume-15",
+        "r4-bouvier-8"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-berthiaume-15-bouvier-8"
+    },
+    {
+      "childId": "r4-dupaul-6",
+      "parentIds": [
+        "r4-dupaul-3",
+        "r4-bouvier-4"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-dupaul-3-bouvier-4"
+    },
+    {
+      "childId": "r4-lussier-169",
+      "parentIds": [
+        "r4-lussier-69",
+        "r4-senecal-148"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-lussier-69-senecal-148"
+    },
+    {
+      "childId": "r4-desjardins-110",
+      "parentIds": [
+        "r4-desjardins-105",
+        "r4-brien-132"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-desjardins-105-brien-132"
+    },
+    {
+      "childId": "r4-dussault-281",
+      "parentIds": [
+        "r4-dussault-102",
+        "r4-constantineau-3"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-dussault-102-constantineau-3"
+    },
+    {
+      "childId": "r4-robineau-23",
+      "parentIds": [
+        "r4-robineau-24",
+        "r4-maranda-76"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r4-robineau-24-maranda-76"
     }
   ]
 }
