@@ -89,12 +89,12 @@ const round4 = {
   "r4-maranda-76": "8th-great-grandmother",
 };
 
-test("the forty round-four ancestors exist, match their relations, and the tree has 188 mapped birthplaces", () => {
+test("the forty round-four ancestors exist, match their relations, and the tree has 192 mapped birthplaces", () => {
   assert.equal(Object.keys(round4).length, 40);
   assert.equal(family.people.length, 337);
   assert.equal(family.people.some((person) => person.confirmed === false), false);
   const known = family.people.filter((person) => person.birthplace && typeof person.birthplaceLat === "number" && typeof person.birthplaceLon === "number");
-  assert.equal(known.length, 188);
+  assert.equal(known.length, 192);
   for (const [id, expected] of Object.entries(round4)) {
     const person = family.people.find((item) => item.id === id);
     assert.ok(person, id);

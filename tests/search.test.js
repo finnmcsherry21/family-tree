@@ -19,7 +19,7 @@ test("the civil-register Irish ancestors and corrected births are in the tree", 
   assert.equal(family.people.length, 337);
   assert.equal(family.people.some((person) => person.confirmed === false), false);
   const known = family.people.filter((person) => typeof person.birthplaceLat === "number" && typeof person.birthplaceLon === "number");
-  assert.equal(known.length, 188);
+  assert.equal(known.length, 192);
   const thomas = family.people.find((person) => person.id === "obit-thomas-spillane");
   assert.equal(thomas.birthplace, "Ringabella, Ballyfeard, Kinsale, County Cork, Ireland");
   assert.equal(thomas.birthplacePrecision, "city");

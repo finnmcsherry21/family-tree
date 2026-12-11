@@ -11,11 +11,32 @@ export const family = {
       "displayName": "Mike McSherry",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "",
+      "birthDate": "1968",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": [],
+      "notes": "Full name Michael Terence McSherry. Son of Pat and Mary McSherry. Grew up moving around the world during his father's 20-year Navy career (including the Philippines, Belgium, and around the U.S.). Seattle tech entrepreneur: co-founder of Boost Mobile (U.S. and Australia) and Amp'd Mobile, CEO of Swype (acquired by Nuance in 2011), and founder and CEO of Xealth (2016); earlier moved to Australia with Microsoft to run MSN.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Meet the CEO: Mike McSherry (UPMC Enterprises, 2018)",
+          "url": "https://enterprises.upmc.com/resources/insights/meet-ceo-mike-mcsherry-xealth/"
+        },
+        {
+          "type": "source",
+          "label": "Mike McSherry bio (229 Project)",
+          "url": "https://229project.com/media/contributors/mike-mcsherry"
+        },
+        {
+          "type": "source",
+          "label": "William & Mary Leadership & Business Podcast, Ep. 60 transcript",
+          "url": "https://mason.wm.edu/news/leadership-and-business-podcast/entrepreneurship-and-success/60-mike-mcsherry-entrepreneurship-and-success.pdf"
+        },
+        {
+          "type": "source",
+          "label": "Pat McSherry obituary (Virginian-Pilot, 14 Oct 2020)",
+          "url": "https://www.findagrave.com/memorial/216910989"
+        }
+      ],
       "birthplace": "",
       "birthplaceLat": null,
       "birthplaceLon": null,
@@ -28,11 +49,22 @@ export const family = {
       "displayName": "Kelli McSherry",
       "birthSurname": "Davis",
       "sex": "female",
-      "birthDate": "",
+      "birthDate": "1971",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": [],
+      "notes": "Full name Kelli Jean (Davis) McSherry. Daughter of Robert \"Bob\" Davis and Karen Y. (Ronsse) Boyd.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Robert Dean Davis obituary (2020)",
+          "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/robert-davis/june-2020"
+        },
+        {
+          "type": "source",
+          "label": "Karen Yvonne Boyd obituary (2021)",
+          "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/karen-boyd/december-2021"
+        }
+      ],
       "birthplace": "",
       "birthplaceLat": null,
       "birthplaceLon": null,
@@ -45,11 +77,17 @@ export const family = {
       "displayName": "Finn McSherry",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "",
+      "birthDate": "2004",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": [],
+      "notes": "Full name Finn Riley McSherry. Grew up in Seattle; Cal Poly SLO mechanical engineering, class of 2027.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Pat McSherry obituary (Virginian-Pilot, 14 Oct 2020)",
+          "url": "https://www.findagrave.com/memorial/216910989"
+        }
+      ],
       "birthplace": "",
       "birthplaceLat": null,
       "birthplaceLon": null,
@@ -61,12 +99,18 @@ export const family = {
       "lastName": "McSherry",
       "displayName": "Daley McSherry",
       "birthSurname": "",
-      "sex": "unknown",
-      "birthDate": "",
+      "sex": "male",
+      "birthDate": "2006",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": [],
+      "notes": "Full name Daley Davis McSherry. Finn's younger brother; grew up in Seattle.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Pat McSherry obituary (Virginian-Pilot, 14 Oct 2020)",
+          "url": "https://www.findagrave.com/memorial/216910989"
+        }
+      ],
       "birthplace": "",
       "birthplaceLat": null,
       "birthplaceLon": null,
@@ -82,7 +126,7 @@ export const family = {
       "birthDate": "1939-11-06",
       "deathDate": "2020-10-09",
       "confirmed": true,
-      "notes": "Born in Carbondale, Illinois. Retired U.S. Navy lieutenant commander and naval aviator (20 years), Vietnam veteran; then 25 years in defense contracting. Died in Virginia Beach, Virginia. Buried at Arlington National Cemetery.",
+      "notes": "Born in Carbondale, Illinois. Retired U.S. Navy lieutenant commander and naval aviator (20 years), Vietnam veteran; then 25 years in defense contracting. Died in Virginia Beach, Virginia. Buried at Arlington National Cemetery. His Navy career took the family to the Philippines, Belgium, and around the U.S.; married Mary about 1966.",
       "links": [
         {
           "type": "obituary",
@@ -110,7 +154,7 @@ export const family = {
       "birthDate": "1945",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Born about 1945 (1950 census, Taunton, ED 3-148, sheet 18). Married Pat about 1966 (wife of 54 years in 2020). Of Virginia (2026).",
+      "notes": "Born about 1945 (1950 census, Taunton, ED 3-148, sheet 18). Married Pat about 1966 (wife of 54 years in 2020). Of Virginia (2026). Born in Massachusetts (1950 U.S. Census, Taunton, Bristol Co., MA, ED 3-148, sheet 18: Mary J. Yelle, daughter, age 5, born Mass.). Listed as \"Mary McSherry of Virginia\" in her brother Gerard Yelle's Oct 2026 obituary.",
       "links": [
         {
           "type": "source",
@@ -121,12 +165,22 @@ export const family = {
           "type": "source",
           "label": "Pat McSherry obituary",
           "url": "https://www.hollomon-brown.com/obituaries/Bernard-Patrick-McSherry?obId=18613433"
+        },
+        {
+          "type": "source",
+          "label": "1950 U.S. Census, Taunton, Bristol Co., MA, ED 3-148, sheet 18",
+          "url": "https://1950census.archives.gov/search/?county=Bristol&ed=3-148&name=Yelle&page=1&size=10&state=MA"
+        },
+        {
+          "type": "source",
+          "label": "Gerard P. Yelle obituary (2026)",
+          "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Massachusetts, USA",
+      "birthplaceLat": 42.3788774,
+      "birthplaceLon": -72.032366,
+      "birthplacePrecision": "state"
     },
     {
       "id": "fe-XMO7X",
@@ -415,18 +469,28 @@ export const family = {
       "birthDate": "1940",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Born about 1940 (1950 census, Taunton, ED 3-148, sheet 18).",
+      "notes": "Born about 1940 (1950 census, Taunton, ED 3-148, sheet 18). Born in Massachusetts (1950 U.S. Census: son, age 10, born Mass.). Of Dighton, MA, with wife Jean (2026, brother Gerard's obituary).",
       "links": [
         {
           "type": "source",
           "label": "1950 census",
           "url": "https://1950census.archives.gov"
+        },
+        {
+          "type": "source",
+          "label": "1950 U.S. Census, Taunton, Bristol Co., MA, ED 3-148, sheet 18",
+          "url": "https://1950census.archives.gov/search/?county=Bristol&ed=3-148&name=Yelle&page=1&size=10&state=MA"
+        },
+        {
+          "type": "source",
+          "label": "Gerard P. Yelle obituary (2026)",
+          "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Massachusetts, USA",
+      "birthplaceLat": 42.3788774,
+      "birthplaceLon": -72.032366,
+      "birthplacePrecision": "state"
     },
     {
       "id": "fe-PSI7K",
@@ -532,15 +596,20 @@ export const family = {
       "displayName": "Eloise Meads (Davis)",
       "birthSurname": "Davis",
       "sex": "female",
-      "birthDate": "",
+      "birthDate": "1924",
       "deathDate": "2015-01-29",
       "confirmed": true,
-      "notes": "Born in Gardner, Kansas. Buried at Eventide Cemetery, Spencer, West Virginia.",
+      "notes": "Born in Gardner, Kansas. Buried at Eventide Cemetery, Spencer, West Virginia. Born June 1924 in Gardner, Kansas, daughter of Ben and Olive Davis. Grew up in Billings, Montana; WAVES in WWII; married Navy husband Jim Meads for 44 years (d. 1989); lived in Spencer, West Virginia.",
       "links": [
         {
           "type": "source",
           "label": "Obituary",
           "url": "https://www.wvgazettemail.com/news/eloise-davis-meads/article_1829a096-29ac-5eac-9a56-b5d6cf2edc79.html"
+        },
+        {
+          "type": "source",
+          "label": "Meads Family Habitat blog (2007)",
+          "url": "http://jimmeads.blogspot.com/2007/06/i-am-83-years-old-on-wednesday-we.html"
         }
       ],
       "birthplace": "Gardner, Johnson County, Kansas, USA",
@@ -558,7 +627,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Of Sumas (1978), later Bellingham, Washington. Died between 2009 and 2015.",
+      "notes": "Of Sumas (1978), later Bellingham, Washington. Died between 2009 and 2015. Died before June 2020 (brother Bob's obituary).",
       "links": [
         {
           "type": "source",
@@ -581,7 +650,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Probably Ralph Eugene Davis: listed as Gene in 1978 and as Ralph (Port St. Lucie, Florida) in 1993. Of Puyallup, Washington, in 1978.",
+      "notes": "Probably Ralph Eugene Davis: listed as Gene in 1978 and as Ralph (Port St. Lucie, Florida) in 1993. Of Puyallup, Washington, in 1978. Died before June 2020 (brother Bob's obituary lists brothers Eugene Davis and Dwight Davis as preceding him).",
       "links": [
         {
           "type": "source",
@@ -627,8 +696,14 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
-      "links": [],
+      "notes": "Of Lynden, Washington, with wife Allene (2020, brother Bob's obituary); of Bellingham in 1978 (father's obituary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Robert Dean Davis obituary (2020)",
+          "url": "https://www.altogetherfuneral.com/obituaries/musgrove-family-mortuary/eugene-oregon/robert-davis/june-2020"
+        }
+      ],
       "birthplace": "",
       "birthplaceLat": null,
       "birthplaceLon": null,
@@ -789,18 +864,28 @@ export const family = {
       "birthDate": "1941",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Born about 1941 (1950 census, Taunton, ED 3-148, sheet 18).",
+      "notes": "Born about 1941 (1950 census, Taunton, ED 3-148, sheet 18). Born in Massachusetts (1950 U.S. Census: son, age 9, born Mass.). Of Raynham, MA, with wife Gay (2026, brother Gerard's obituary).",
       "links": [
         {
           "type": "source",
           "label": "1950 census",
           "url": "https://1950census.archives.gov"
+        },
+        {
+          "type": "source",
+          "label": "1950 U.S. Census, Taunton, Bristol Co., MA, ED 3-148, sheet 18",
+          "url": "https://1950census.archives.gov/search/?county=Bristol&ed=3-148&name=Yelle&page=1&size=10&state=MA"
+        },
+        {
+          "type": "source",
+          "label": "Gerard P. Yelle obituary (2026)",
+          "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Massachusetts, USA",
+      "birthplaceLat": 42.3788774,
+      "birthplaceLon": -72.032366,
+      "birthplacePrecision": "state"
     },
     {
       "id": "fe-YXZPN",
@@ -812,18 +897,28 @@ export const family = {
       "birthDate": "1943",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Born about 1943 (1950 census, Taunton, ED 3-148, sheet 18). Lt. Col., U.S. Air Force, retired.",
+      "notes": "Born about 1943 (1950 census, Taunton, ED 3-148, sheet 18). Lt. Col., U.S. Air Force, retired. Born in Massachusetts (1950 U.S. Census: son, age 7, born Mass.). Of Rhode Island (2026, brother Gerard's obituary).",
       "links": [
         {
           "type": "source",
           "label": "1950 census",
           "url": "https://1950census.archives.gov"
+        },
+        {
+          "type": "source",
+          "label": "1950 U.S. Census, Taunton, Bristol Co., MA, ED 3-148, sheet 18",
+          "url": "https://1950census.archives.gov/search/?county=Bristol&ed=3-148&name=Yelle&page=1&size=10&state=MA"
+        },
+        {
+          "type": "source",
+          "label": "Gerard P. Yelle obituary (2026)",
+          "url": "https://www.okeefewade.com/obituary/Gerard-Yelle"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Massachusetts, USA",
+      "birthplaceLat": 42.3788774,
+      "birthplaceLon": -72.032366,
+      "birthplacePrecision": "state"
     },
     {
       "id": "fe-G14EH",
@@ -873,7 +968,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
+      "notes": "Brother of Pat; wife Lisa (Pat's 2020 obituary).",
       "links": [
         {
           "type": "source",
@@ -2608,7 +2703,7 @@ export const family = {
       "displayName": "Terri Leann Durst",
       "birthSurname": "",
       "sex": "female",
-      "birthDate": "",
+      "birthDate": "1961-05-01",
       "deathDate": "2005-07-11",
       "confirmed": true,
       "notes": "Daughter of Karen; died before her. Father and surname not given in the obituary. SSA NUMIDENT: Terri Leann Durst, born 1 May 1961 (one form says 1962) in Portland, Multnomah County, Oregon, daughter of Karen Y. Ronsse and Dennis N. Durst; died 11 Jul 2005, last residence ZIP 98101 (Seattle). Matches Karen's 2021 obituary, which says her daughter Terri died before her. Finn's half-aunt.",
