@@ -44,7 +44,7 @@ export const family = {
       "lastName": "McSherry",
       "displayName": "Finn McSherry",
       "birthSurname": "",
-      "sex": "unknown",
+      "sex": "male",
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,

@@ -18,6 +18,14 @@
           <p id="subtitle">Family tree</p>
         </div>
       </div>
+      <div class="viewing-as">
+        <label for="view-as">Viewing as</label>
+        <div class="view-as-box">
+          <input id="view-as" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="view-as-list" placeholder="Choose a person">
+          <button type="button" id="view-as-reset" hidden aria-label="Back to Finn McSherry">Finn</button>
+          <div id="view-as-list" class="search-results" role="listbox" hidden></div>
+        </div>
+      </div>
       <div class="search">
         <label class="sr-only" for="search">Search people</label>
         <input id="search" type="search" placeholder="Search names…" autocomplete="off" spellcheck="false">

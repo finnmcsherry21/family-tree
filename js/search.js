@@ -101,8 +101,7 @@ export function describeQuery(query) {
   return bits.length ? bits.join(", ") : "everyone in the tree";
 }
 
-export function runSearch(doc, query = {}) {
-  const focusId = doc.focusId || "fe-START";
+export function runSearch(doc, query = {}, focusId = doc.focusId || "fe-START") {
   const filters = { ...EMPTY_QUERY, ...query };
   const blood = bloodRelativeIds(doc, focusId);
   const depths = ancestorDepths(doc, focusId);

@@ -86,6 +86,44 @@ code { font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace; 
   border: 1px solid var(--line);
 }
 
+.viewing-as { position: relative; width: min(240px, 28vw); min-width: 160px; }
+.viewing-as label {
+  display: block;
+  margin: 0 0 2px 12px;
+  color: var(--muted);
+  font-family: var(--mono);
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.view-as-box {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: rgba(8, 12, 18, 0.72);
+  padding: 0 8px 0 12px;
+}
+.view-as-box input {
+  width: 100%;
+  border: 0;
+  background: transparent;
+  padding: 8px 0;
+  outline: none;
+}
+#view-as-reset {
+  flex: none;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: #d7e7f3;
+  border-radius: 999px;
+  padding: 3px 8px;
+  font-size: 12px;
+}
+.viewing-as .search-results { top: calc(100% + 6px); }
+.card.perspective { border-color: #7dd3fc; }
+.card.perspective.selected { box-shadow: 0 0 0 1px #7dd3fc; }
 .search { position: relative; flex: 1; min-width: 160px; max-width: 420px; }
 .search input, .file, select, textarea, .dialog-body input[type="text"], .dialog-body input[type="url"] {
   width: 100%;
@@ -583,6 +621,7 @@ textarea { min-height: 72px; resize: vertical; }
 @media (max-width: 800px) {
   .map-hud { right: auto; }
   #map-people { top: auto; left: 12px; right: 12px; bottom: 16px; width: auto; max-height: 40%; }
+  .viewing-as { width: 100%; order: 2; }
   .top { flex-wrap: wrap; align-items: stretch; gap: 10px; padding: 10px 12px; }
   .search { max-width: none; order: 3; flex: 1 1 100%; }
   .search input, .dialog-body input, .dialog-body select { border-radius: 12px; }

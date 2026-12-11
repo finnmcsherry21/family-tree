@@ -76,6 +76,20 @@ function personById(id) {
   return state.doc.people.find((person) => person.id === id) || null;
 }
 
+function defaultViewerId() {
+  return state.doc?.focusId || "fe-START";
+}
+
+function viewerId() {
+  return state.viewerId || defaultViewerId();
+}
+
+function relationPhrase(personId) {
+  const viewer = personById(viewerId());
+  const label = viewer && viewer.id !== defaultViewerId() ? `Relation to ${viewer.firstName || "them"}` : "Relation to me";
+  return `${label}: ${relationTo(state.doc, personId, viewerId())}`;
+}
+
 function statusLabel(status) {
   const labels = {
     married: "Married",
@@ -119,11 +133,11 @@ function renderStatus() {
 }
 
 function activeIds() {
-  const focus = state.doc.focusId || "fe-START";
+  const focus = viewerId();
   let ids = null;
   if (state.bloodOnly) ids = bloodRelativeIds(state.doc, focus);
   if (state.mcsherryOnly) {
-    const line = mcsherryLineIds(state.doc, focus);
+    const line = mcsherryLineIds(state.doc, defaultViewerId());
     ids = ids ? new Set([...ids].filter((id) => line.has(id))) : line;
   }
   return ids;
@@ -171,7 +185,7 @@ function renderTree(refit) {
     if (!person) continue;
     const button = el("button", {
       type: "button",
-      class: `card${person.id === state.selectedId ? " selected" : ""}`,
+      class: `card${person.id === state.selectedId ? " selected" : ""}${person.id === viewerId() ? " perspective" : ""}`,
       style: `left:${card.x}px;top:${card.y}px`,
       title: [person.firstName, person.lastName].filter(Boolean).join(" ") || "Unnamed",
     });
@@ -220,7 +234,7 @@ function frameInitial() {
   const vw = viewport.clientWidth || 800;
   const vh = viewport.clientHeight || 600;
   const fitScale = Math.min((vw - 64) / state.layout.width, (vh - 64) / state.layout.height);
-  const focus = state.doc.focusId && state.layout.cards.find((card) => card.id === state.doc.focusId);
+  const focus = state.layout.cards.find((card) => card.id === viewerId());
   if (focus && fitScale < 0.55) {
     state.view.scale = 0.9;
     centerOn(focus.id);
@@ -356,7 +370,7 @@ function renderPanel() {
     el("div", { class: "panel-head" }, [
       el("div", {}, [
         el("h2", { id: "panel-name", text: fullName }),
-        el("p", { class: "relation", text: `Relation to me: ${relationTo(state.doc, person.id)}` }),
+        el("p", { class: "relation", text: relationPhrase(person.id) }),
         person.confirmed === false ? el("span", { class: "tag", text: "Unconfirmed" }) : null,
       ]),
       el("button", { type: "button", class: "icon", "aria-label": "Close", onclick: closePanel, text: "×" }),
@@ -876,6 +890,104 @@ function showView(mode) {
   }
 }
 
+function initViewer() {
+  const requested = new URLSearchParams(location.search).get("as");
+  state.viewerId = state.doc.people.some((person) => person.id === requested) ? requested : defaultViewerId();
+  paintViewer();
+}
+
+function paintViewer() {
+  const input = document.querySelector("#view-as");
+  const reset = document.querySelector("#view-as-reset");
+  const person = personById(viewerId());
+  if (input && document.activeElement !== input) input.value = person ? personLabel(person) : "";
+  if (reset) reset.hidden = viewerId() === defaultViewerId();
+}
+
+function viewerMatches(person, query) {
+  const nicknames = [...String(person.notes || "").matchAll(/"([^"]+)"/g)].map((match) => match[1]);
+  const haystack = [person.firstName, person.lastName, person.displayName, person.birthSurname, ...nicknames].join(" ").toLowerCase();
+  return haystack.includes(String(query || "").trim().toLowerCase());
+}
+
+let viewAsIndex = 0;
+
+function mountViewer() {
+  const input = document.querySelector("#view-as");
+  const list = document.querySelector("#view-as-list");
+  const reset = document.querySelector("#view-as-reset");
+  const renderList = () => {
+    const query = input.value.trim();
+    const found = (state.doc?.people || [])
+      .filter((person) => !query || viewerMatches(person, query))
+      .sort((a, b) => personLabel(a).localeCompare(personLabel(b)))
+      .slice(0, 12);
+    viewAsIndex = 0;
+    list.hidden = !found.length;
+    input.setAttribute("aria-expanded", list.hidden ? "false" : "true");
+    list.replaceChildren(...found.map((person, index) => el("button", {
+      type: "button",
+      role: "option",
+      "aria-selected": index === 0 ? "true" : "false",
+      onclick: () => chooseViewer(person.id),
+    }, [
+      document.createTextNode(personLabel(person)),
+      lifespan(person) ? el("small", { text: lifespan(person) }) : null,
+    ])));
+  };
+  input.addEventListener("focus", () => {
+    input.select();
+    renderList();
+  });
+  input.addEventListener("input", renderList);
+  input.addEventListener("keydown", (event) => {
+    const buttons = [...list.querySelectorAll("button")];
+    if (event.key === "ArrowDown" || event.key === "ArrowUp") {
+      event.preventDefault();
+      if (!buttons.length) renderList();
+      const items = [...list.querySelectorAll("button")];
+      if (!items.length) return;
+      viewAsIndex = event.key === "ArrowDown" ? Math.min(items.length - 1, viewAsIndex + 1) : Math.max(0, viewAsIndex - 1);
+      items.forEach((button, index) => button.setAttribute("aria-selected", index === viewAsIndex ? "true" : "false"));
+      items[viewAsIndex].scrollIntoView({ block: "nearest" });
+    } else if (event.key === "Enter" && buttons[viewAsIndex]) {
+      event.preventDefault();
+      buttons[viewAsIndex].click();
+    } else if (event.key === "Escape") {
+      list.hidden = true;
+      input.setAttribute("aria-expanded", "false");
+      paintViewer();
+      input.blur();
+    }
+  });
+  reset.addEventListener("click", () => chooseViewer(defaultViewerId()));
+  document.addEventListener("click", (event) => {
+    if (event.target.closest(".viewing-as")) return;
+    list.hidden = true;
+    input.setAttribute("aria-expanded", "false");
+    paintViewer();
+  });
+}
+
+function chooseViewer(id) {
+  const person = personById(id);
+  if (!person) return;
+  state.viewerId = person.id;
+  const url = new URL(location.href);
+  if (person.id === defaultViewerId()) url.searchParams.delete("as");
+  else url.searchParams.set("as", person.id);
+  history.replaceState(null, "", url);
+  const input = document.querySelector("#view-as");
+  document.querySelector("#view-as-list").hidden = true;
+  input.setAttribute("aria-expanded", "false");
+  input.blur();
+  paintViewer();
+  if (state.bloodOnly) renderTree(false);
+  if (!document.querySelector("#search-view").hidden) paintQuery();
+  showView("tree");
+  selectPerson(person.id, { zoom: true });
+}
+
 function syncFilterChecks() {
   const blood = document.querySelector("#blood-only");
   const line = document.querySelector("#mcsherry-line");
@@ -1040,7 +1152,7 @@ function readQueryInputs() {
 
 function paintQuery() {
   readQueryInputs();
-  const result = runSearch(state.doc, queryState);
+  const result = runSearch(state.doc, queryState, viewerId());
   const output = document.querySelector("#query-output");
   const rows = queryState.display === "count" ? [] : result.people;
   output.replaceChildren(
@@ -1056,14 +1168,14 @@ function paintQuery() {
         },
       }, [
         el("span", { class: "place-name", text: personLabel(person) }),
-        el("span", { class: "place-meta", text: [relationTo(state.doc, person.id), lifespan(person), person.birthplace].filter(Boolean).join(" · ") }),
+        el("span", { class: "place-meta", text: [relationTo(state.doc, person.id, viewerId()), lifespan(person), person.birthplace].filter(Boolean).join(" · ") }),
       ]),
     ]))) : null,
   );
 }
 
 function showOldestAncestor() {
-  const id = findOldestAncestor(state.doc, state.doc.focusId || "fe-START");
+  const id = findOldestAncestor(state.doc, viewerId());
   if (!id) return;
   showView("tree");
   selectPerson(id, { zoom: true });
@@ -1072,13 +1184,14 @@ function showOldestAncestor() {
 function bind() {
   birthMap = createBirthplaceMap({
     getDoc: () => state.doc,
-    relationText: (id) => relationTo(state.doc, id),
+    relationText: (id) => relationTo(state.doc, id, viewerId()),
     label: personLabel,
     openPerson: (id) => {
       showView("tree");
       selectPerson(id);
     },
   });
+  mountViewer();
   syncFilterChecks();
   document.querySelector("#oldest-ancestor").addEventListener("click", showOldestAncestor);
   document.querySelector("#blood-only").addEventListener("change", (event) => {
@@ -1219,11 +1332,13 @@ if (stored) {
 
 bind();
 if (state.doc) {
+  initViewer();
   renderTree(true);
 } else {
   loadSeed().then((seed) => {
     state.doc = seed.doc;
     state.origin = seed.origin;
+    initViewer();
     renderTree(true);
   });
 }
