@@ -1,21 +1,186 @@
 [
-  {"id": "r9-higman-jean", "name": "Jean (Johann) Higman", "years": "c. 1460–1500", "category": "Oldest Ancestor", "group": "renaissance", "bio": "Your oldest documented ancestor and your 17th-great-grandfather: a German-born printer who set up shop in Paris by 1484, in the first generation after Gutenberg. After he died in 1500, his widow married Henri Estienne I, who founded one of the most famous printing dynasties of the Renaissance."},
-  {"id": "r9-viart-guyonne", "name": "Guyonne Viart", "years": "c. 1475–?", "category": "Renaissance Printing", "group": "renaissance", "bio": "A printer's daughter who married three famous Paris printers in turn: Jean Higman, Henri Estienne I, and Simon de Colines. Through her, the great Estienne printers are half-relatives of your line."},
-  {"id": "r9-chaudiere-9", "name": "Regnault Chaudière", "years": "c. 1490–c. 1554", "category": "Renaissance Printing", "group": "renaissance", "bio": "A Paris printer-bookseller active from 1516 whose editions, including a 1527 chronicle and a Euclid, are still catalogued by France's national library (BnF) and Tours's Renaissance typography database. His son-in-law Jean Macé was also a sworn printer of the University of Paris."},
-  {"id": "r9-foureau-10", "name": "Françoise Foureau", "years": "1557–1624", "category": "Oldest Record", "group": "renaissance", "bio": "Her baptism on 7 November 1557 at Le Lude, Anjou, is the oldest exact-dated record in your tree. Her own mother, Thennelienne Fauchard, appears as a godmother at her granddaughter's baptism in 1578."},
-  {"id": "r9-sevestre-13", "name": "Charles Sevestre", "years": "1609–1657", "category": "Colonial Official", "group": "new-france", "bio": "The son and grandson of Paris master printers. He sailed to Québec in 1636 as a clerk of the Company of One Hundred Associates, which ran New France, and later served as lieutenant particulier in the colony's court."},
-  {"id": "r9-petitpas-70", "name": "Marguerite Petitpas", "years": "c. 1585–1640", "category": "Pioneer", "group": "new-france", "bio": "A Paris wine merchant's daughter who, as a widow in her fifties, crossed the Atlantic to Québec in 1636 with her four sons, among the earliest settlers of New France."},
-  {"id": "r9-guyon-78", "name": "Jean Guyon du Buisson", "years": "1592–1663", "category": "Pioneer", "group": "new-france", "bio": "A master mason from Tourouvre in the Perche who brought his family to Beauport in 1634, in the first wave of Percheron settlers. He is one of the most prolific founding ancestors of French Canada."},
-  {"id": "r9-boucher-1025", "name": "Gaspard Boucher", "years": "c. 1599–1663", "category": "Pioneer", "group": "new-france", "bio": "A Percheron settler from Mortagne who moved his family to New France in the 1630s. His son Pierre Boucher, your 10th-great-granduncle, became governor of Trois-Rivières, was ennobled by Louis XIV, and founded Boucherville."},
-  {"id": "r9-toupin-4", "name": "Toussaint Toupin", "years": "c. 1616–1676", "category": "Seigneur", "group": "new-france", "bio": "Sieur Dussault and de Bélair and seigneur des Écureuils: a landholding lord of a New France seigneurie, who married Gaspard Boucher's daughter Marguerite."},
-  {"id": "r9-langevin-30", "name": "Mathurin Langevin dit Lacroix", "years": "1632–1722", "category": "Grande Recrue", "group": "new-france", "bio": "One of the roughly 100 men of the 1653 'Grande Recrue' recruited in France to save Ville-Marie (Montréal) from being abandoned during the Iroquois wars. He lived to about 90."},
-  {"id": "r5-damois-1", "name": "Marie Damois", "years": "c. 1649–1708", "category": "Fille du Roi", "group": "new-france", "bio": "A King's Daughter sponsored by Louis XIV. She landed at Québec on 30 June 1669 with a royal gift of 50 livres and signed her marriage contract with Léonard Faucher just three months later."},
-  {"id": "r5-clerice-1", "name": "Catherine Clérice", "years": "c. 1653–1715", "category": "Fille du Roi", "group": "new-france", "bio": "A King's Daughter from Paris's faubourg Saint-Germain who arrived in Québec on 15 August 1671 with a 250-livre dowry, 50 of it from the King, and married the sailor-farmer Jacques Lussier."},
-  {"id": "r5-diel-29", "name": "Charles Diel dit Le Petit Breton", "years": "c. 1653–1725", "category": "Carignan-Salières", "group": "new-france", "bio": "Recorded as a soldier of the Carignan-Salières Regiment (company of La Fouille), the regiment Louis XIV sent in 1665 to defend New France against the Iroquois. He stayed on to settle."},
-  {"id": "r7-patrick-mcsharry-1853", "name": "Patrick McSherry (McSharry)", "years": "1853–1890", "category": "Immigrant", "group": "modern", "bio": "Your oldest known McSherry, born in County Leitrim, Ireland. He emigrated to the coal town of Scranton, Kansas, and died at 37, leaving his widow Bridget to raise the family."},
-  {"id": "r7-anna-delia-mcsherry-mahoney", "name": "Anna Delia Mahoney (McSherry)", "years": "1884–1988", "category": "Centenarian", "group": "modern", "bio": "Patrick's daughter, an Emporia State-trained teacher who taught in Arizona before returning to Kansas to farm. She lived to 103."},
-  {"id": "fe-YAP1B", "name": "Rev. Benjamin H. Davis", "years": "1890–1978", "category": "Military / Clergy", "group": "military", "bio": "A World War I Army veteran who became an ordained United Methodist minister and served the Pacific Northwest Conference for 37 years."},
-  {"id": "fe-O2BSG", "name": "Eloise Meads (Davis)", "years": "1924–2015", "category": "Military", "group": "military", "bio": "Served in the WAVES, the U.S. Navy's women's reserve, during World War II, then was married to Navy veteran Jim Meads for 44 years."},
-  {"id": "fe-BY9MG", "name": "Bernard Patrick \"Pat\" McSherry", "years": "1939–2020", "category": "Military", "group": "military", "bio": "A U.S. Navy naval aviator and Vietnam veteran who retired as a lieutenant commander after 20 years, with postings including the Philippines and Belgium. He is buried at Arlington National Cemetery."},
-  {"id": "fe-MAEX6", "name": "Mike McSherry", "years": "b. 1968", "category": "Tech Founder", "group": "modern", "bio": "A Seattle tech entrepreneur: co-founder of Boost Mobile and Amp'd Mobile, CEO of Swype (acquired by Nuance in 2011), and founder and CEO of the digital-health company Xealth."}
+  {
+    "id": "r9-higman-jean",
+    "name": "Jean (Johann) Higman",
+    "years": "c. 1460–1500",
+    "category": "Oldest Ancestor",
+    "group": "renaissance",
+    "bio": "Your oldest documented ancestor and your 17th-great-grandfather: a German-born printer who set up shop in Paris by 1484, in the first generation after Gutenberg. After he died in 1500, his widow married Henri Estienne I, who founded one of the most famous printing dynasties of the Renaissance."
+  },
+  {
+    "id": "r9-viart-guyonne",
+    "name": "Guyonne Viart",
+    "years": "c. 1475–?",
+    "category": "Renaissance Printing",
+    "group": "renaissance",
+    "bio": "A printer's daughter who married three famous Paris printers in turn: Jean Higman, Henri Estienne I, and Simon de Colines. Through her, the great Estienne printers are half-relatives of your line."
+  },
+  {
+    "id": "r9-chaudiere-9",
+    "name": "Regnault Chaudière",
+    "years": "c. 1490–c. 1554",
+    "category": "Renaissance Printing",
+    "group": "renaissance",
+    "bio": "A Paris printer-bookseller active from 1516 whose editions, including a 1527 chronicle and a Euclid, are still catalogued by France's national library (BnF) and Tours's Renaissance typography database. His son-in-law Jean Macé was also a sworn printer of the University of Paris."
+  },
+  {
+    "id": "r9-foureau-10",
+    "name": "Françoise Foureau",
+    "years": "1557–1624",
+    "category": "Oldest Record",
+    "group": "renaissance",
+    "bio": "Her baptism on 7 November 1557 at Le Lude, Anjou, is the oldest exact-dated record in your tree. Her own mother, Thennelienne Fauchard, appears as a godmother at her granddaughter's baptism in 1578."
+  },
+  {
+    "id": "r9-sevestre-13",
+    "name": "Charles Sevestre",
+    "years": "1609–1657",
+    "category": "Colonial Official",
+    "group": "new-france",
+    "bio": "The son and grandson of Paris master printers. He sailed to Québec in 1636 as a clerk of the Company of One Hundred Associates, which ran New France, and later served as lieutenant particulier in the colony's court."
+  },
+  {
+    "id": "r9-petitpas-70",
+    "name": "Marguerite Petitpas",
+    "years": "c. 1585–1640",
+    "category": "Pioneer",
+    "group": "new-france",
+    "bio": "A Paris wine merchant's daughter who, as a widow in her fifties, crossed the Atlantic to Québec in 1636 with her four sons, among the earliest settlers of New France."
+  },
+  {
+    "id": "r9-guyon-78",
+    "name": "Jean Guyon du Buisson",
+    "years": "1592–1663",
+    "category": "Pioneer",
+    "group": "new-france",
+    "bio": "A master mason from Tourouvre in the Perche who brought his family to Beauport in 1634, in the first wave of Percheron settlers. He is one of the most prolific founding ancestors of French Canada."
+  },
+  {
+    "id": "r9-boucher-1025",
+    "name": "Gaspard Boucher",
+    "years": "c. 1599–1663",
+    "category": "Pioneer",
+    "group": "new-france",
+    "bio": "A Percheron settler from Mortagne who moved his family to New France in the 1630s. His son Pierre Boucher, your 10th-great-granduncle, became governor of Trois-Rivières, was ennobled by Louis XIV, and founded Boucherville."
+  },
+  {
+    "id": "r9-toupin-4",
+    "name": "Toussaint Toupin",
+    "years": "c. 1616–1676",
+    "category": "Seigneur",
+    "group": "new-france",
+    "bio": "Sieur Dussault and de Bélair and seigneur des Écureuils: a landholding lord of a New France seigneurie, who married Gaspard Boucher's daughter Marguerite."
+  },
+  {
+    "id": "r9-langevin-30",
+    "name": "Mathurin Langevin dit Lacroix",
+    "years": "1632–1722",
+    "category": "Grande Recrue",
+    "group": "new-france",
+    "bio": "One of the roughly 100 men of the 1653 'Grande Recrue' recruited in France to save Ville-Marie (Montréal) from being abandoned during the Iroquois wars. He lived to about 90."
+  },
+  {
+    "id": "r5-damois-1",
+    "name": "Marie Damois",
+    "years": "c. 1649–1708",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "A King's Daughter sponsored by Louis XIV. She landed at Québec on 30 June 1669 with a royal gift of 50 livres and signed her marriage contract with Léonard Faucher just three months later."
+  },
+  {
+    "id": "r5-clerice-1",
+    "name": "Catherine Clérice",
+    "years": "c. 1653–1715",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "A King's Daughter from Paris's faubourg Saint-Germain who arrived in Québec on 15 August 1671 with a 250-livre dowry, 50 of it from the King, and married the sailor-farmer Jacques Lussier."
+  },
+  {
+    "id": "r5-diel-29",
+    "name": "Charles Diel dit Le Petit Breton",
+    "years": "c. 1653–1725",
+    "category": "Carignan-Salières",
+    "group": "new-france",
+    "bio": "Recorded as a soldier of the Carignan-Salières Regiment (company of La Fouille), the regiment Louis XIV sent in 1665 to defend New France against the Iroquois. He stayed on to settle."
+  },
+  {
+    "id": "r7-patrick-mcsharry-1853",
+    "name": "Patrick McSherry (McSharry)",
+    "years": "1853–1890",
+    "category": "Immigrant",
+    "group": "modern",
+    "bio": "Your oldest known McSherry, born in County Leitrim, Ireland. He emigrated to the coal town of Scranton, Kansas, and died at 37, leaving his widow Bridget to raise the family."
+  },
+  {
+    "id": "r7-anna-delia-mcsherry-mahoney",
+    "name": "Anna Delia Mahoney (McSherry)",
+    "years": "1884–1988",
+    "category": "Centenarian",
+    "group": "modern",
+    "bio": "Patrick's daughter, an Emporia State-trained teacher who taught in Arizona before returning to Kansas to farm. She lived to 103."
+  },
+  {
+    "id": "fe-YAP1B",
+    "name": "Rev. Benjamin H. Davis",
+    "years": "1890–1978",
+    "category": "Military / Clergy",
+    "group": "military",
+    "bio": "A World War I Army veteran who became an ordained United Methodist minister and served the Pacific Northwest Conference for 37 years."
+  },
+  {
+    "id": "fe-O2BSG",
+    "name": "Eloise Meads (Davis)",
+    "years": "1924–2015",
+    "category": "Military",
+    "group": "military",
+    "bio": "Served in the WAVES, the U.S. Navy's women's reserve, during World War II, then was married to Navy veteran Jim Meads for 44 years."
+  },
+  {
+    "id": "fe-BY9MG",
+    "name": "Bernard Patrick \"Pat\" McSherry",
+    "years": "1939–2020",
+    "category": "Military",
+    "group": "military",
+    "bio": "A U.S. Navy naval aviator and Vietnam veteran who retired as a lieutenant commander after 20 years, with postings including the Philippines and Belgium. He is buried at Arlington National Cemetery."
+  },
+  {
+    "id": "fe-MAEX6",
+    "name": "Mike McSherry",
+    "years": "b. 1968",
+    "category": "Tech Founder",
+    "group": "modern",
+    "bio": "A Seattle tech entrepreneur: co-founder of Boost Mobile and Amp'd Mobile, CEO of Swype (acquired by Nuance in 2011), and founder and CEO of the digital-health company Xealth."
+  },
+  {
+    "id": "r11-marie-miteouamigoukoue",
+    "name": "Marie Miteouamigoukoué",
+    "years": "c. 1631–1699",
+    "category": "Indigenous Ancestor",
+    "group": "new-france",
+    "bio": "Algonquin woman and Finn's first documented Indigenous ancestor; married French settler Pierre Couc dit Lafleur at Trois-Rivières in 1657, founding one of New France's most prominent Métis families."
+  },
+  {
+    "id": "r11-madeleine-couc",
+    "name": "Madeleine Couc",
+    "years": "b. c. 1669",
+    "category": "Métis / Frontier",
+    "group": "new-france",
+    "bio": "Daughter of Pierre Couc and Marie Miteouamigoukoué and sister of the famed colonial interpreter 'Madame Montour'; married frontier interpreter Maurice Ménard at Michilimackinac."
+  },
+  {
+    "id": "r11-maurice-menard",
+    "name": "Maurice Ménard dit Lafontaine",
+    "years": "b. 1664",
+    "category": "Frontier / Interpreter",
+    "group": "new-france",
+    "bio": "Trois-Rivières-born fur trader and colonial interpreter at Fort Michilimackinac who bridged French and Indigenous communities across the Great Lakes."
+  },
+  {
+    "id": "r11-bergevin-angelique-M-M-M",
+    "name": "Jeanne Anguille",
+    "years": "b. 1643",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "One of Louis XIV's Filles du Roi (King's Daughters), sponsored by the French Crown to settle New France; married François Allard in Québec in 1671."
+  }
 ]

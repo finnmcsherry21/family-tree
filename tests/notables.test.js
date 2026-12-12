@@ -34,18 +34,24 @@ function assertClean(layout) {
 }
 
 test("every notable person is in the tree and the files stay in sync", () => {
-  assert.equal(notables.length, 19);
+  assert.equal(notables.length, 23);
   assert.match(notablesModule, /export const notables = /);
   const ids = new Set(family.people.map((person) => person.id));
   for (const notable of notables) assert.equal(ids.has(notable.id), true, notable.id);
-  assert.equal(family.people.length, 395);
+  assert.equal(family.people.length, 501);
   assert.equal(family.people.filter((person) => person.confirmed === false).length, 0);
-  assert.equal(family.people.filter((person) => typeof person.birthplaceLat === "number").length, 241);
+  assert.equal(family.people.filter((person) => typeof person.birthplaceLat === "number").length, 252);
 });
 
 test("notable cards use the saved bio and the relation for whoever is viewing", () => {
   const asFinn = notableCards(family, notables, "fe-START");
-  assert.equal(asFinn.length, 19);
+  assert.equal(asFinn.length, 23);
+  const marie = asFinn.find((card) => card.id === "r11-marie-miteouamigoukoue");
+  assert.equal(marie.category, "Indigenous Ancestor");
+  assert.equal(marie.years, "c. 1631–1699");
+  assert.equal(marie.relation, "10th-great-grandmother");
+  assert.match(marie.bio, /Algonquin woman/);
+  assert.equal(asFinn.find((card) => card.id === "r11-bergevin-angelique-M-M-M").relation, "10th-great-grandmother");
   const jean = asFinn.find((card) => card.id === "r9-higman-jean");
   assert.equal(jean.years, "c. 1460–1500");
   assert.equal(jean.category, "Oldest Ancestor");
@@ -85,5 +91,10 @@ test("the full tree, Kelli's blood relatives, and the McSherry line still have n
   assertClean(filteredLayout(bloodRelativeIds(family, "fe-START")));
   assertClean(filteredLayout(bloodRelativeIds(family, "fe-XTZ6Z")));
   assertClean(filteredLayout(mcsherryLineIds(family, "fe-START")));
-  assert.equal(layoutTree(family, { includeUnconfirmed: true }).cards.length, 395);
+  assert.equal(layoutTree(family, { includeUnconfirmed: true }).cards.length, 501);
+  const picard = family.people.find((person) => person.id === "r5-picard-82");
+  const michelle = family.people.find((person) => person.id === "r11-bourdeau-barbe-M-F-M");
+  assert.equal(picard.displayName, "Marie Anne Picard");
+  assert.equal(michelle.displayName, "Michelle Picard");
+  assert.notEqual(picard.birthDate, michelle.birthDate);
 });

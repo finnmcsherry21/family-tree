@@ -14,6 +14,7 @@ export const ORIGIN_COLORS = {
   Britain: "#a78bfa",
   Canada: "#14b8a6",
   Germany: "#fb923c",
+  Algonquin: "#c026d3",
 };
 
 const FALLBACK_COLORS = ["#8d8494", "#7d8b86", "#9a9084", "#6e7d8a"];
@@ -29,6 +30,7 @@ export function originFromPlace(place) {
   const text = String(place || "").trim();
   if (!text) return "Undocumented";
   const value = text.toLowerCase().normalize("NFD").replace(/\p{M}/gu, "");
+  if (/\balgonquin\b|\bindigenous\b/.test(value)) return "Algonquin";
   if (/\bfrance\b|normandy|normandie|\bparis\b|\bmanche\b/.test(value)) return "France";
   if (/\bquebec\b|montreal|laval|longueuil|varennes|rimouski|repentigny|vercheres|louiseville|neuville|la prairie|laprairie|shefford|boucherville|maskinonge|chaudiere|ile d'orleans|ile jesus|ile sainte-therese|saint-/.test(value)) return "Québec / French";
   if (/\b(ireland|northern ireland|antrim|armagh|fermanagh|tyrone|donegal|galway|kerry|limerick|mayo|clare|kilkenny|tipperary|meath|kildare|wicklow|sligo|leitrim|roscommon|cavan|monaghan|offaly|laois|westmeath|longford|carlow|cork|wexford|dublin|derry|londonderry)\b/.test(value)) return "Ireland";

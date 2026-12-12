@@ -134,19 +134,30 @@ export function layoutTree(doc, options = {}) {
     }
     if (!changed) break;
   }
-  // Then lower each couple to sit one row above its deepest child, and push every child at
-  // least one row below its parents again, so siblings share a row wherever possible.
+  // Sit a couple one row above its deepest child, using the generations already settled
+  // above. Doing this repeatedly ratchets the whole tree when one person has both a
+  // shallow child and a much deeper descendant. One adjustment, then children are pushed
+  // back below their parents.
+  const baseGen = new Map(gen);
+  for (const cluster of clusters) {
+    let value = 0;
+    for (const id of cluster.members) {
+      for (const parentId of parents(id)) value = Math.max(value, (baseGen.get(parentId) ?? 0) + 1);
+    }
+    const kids = cluster.members.flatMap((id) => childrenOf.get(id));
+    if (kids.length) value = Math.max(value, Math.max(...kids.map((id) => baseGen.get(id) ?? 0)) - 1);
+    if (value > limit) value = limit;
+    setClusterGen(cluster, value);
+  }
   for (let pass = 0; pass < limit; pass += 1) {
     let changed = false;
     for (const cluster of clusters) {
-      const kids = cluster.members.flatMap((id) => childrenOf.get(id));
       let value = clusterGen(cluster);
-      if (kids.length) value = Math.max(value, Math.max(...kids.map((id) => gen.get(id))) - 1);
       for (const id of cluster.members) {
         for (const parentId of parents(id)) value = Math.max(value, gen.get(parentId) + 1);
       }
       if (value > limit) value = limit;
-      if (value !== clusterGen(cluster) || cluster.members.some((id) => gen.get(id) !== value)) {
+      if (cluster.members.some((id) => gen.get(id) !== value)) {
         setClusterGen(cluster, value);
         changed = true;
       }

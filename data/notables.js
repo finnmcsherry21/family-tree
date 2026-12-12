@@ -151,5 +151,37 @@ export const notables = [
     "category": "Tech Founder",
     "group": "modern",
     "bio": "A Seattle tech entrepreneur: co-founder of Boost Mobile and Amp'd Mobile, CEO of Swype (acquired by Nuance in 2011), and founder and CEO of the digital-health company Xealth."
+  },
+  {
+    "id": "r11-marie-miteouamigoukoue",
+    "name": "Marie Miteouamigoukoué",
+    "years": "c. 1631–1699",
+    "category": "Indigenous Ancestor",
+    "group": "new-france",
+    "bio": "Algonquin woman and Finn's first documented Indigenous ancestor; married French settler Pierre Couc dit Lafleur at Trois-Rivières in 1657, founding one of New France's most prominent Métis families."
+  },
+  {
+    "id": "r11-madeleine-couc",
+    "name": "Madeleine Couc",
+    "years": "b. c. 1669",
+    "category": "Métis / Frontier",
+    "group": "new-france",
+    "bio": "Daughter of Pierre Couc and Marie Miteouamigoukoué and sister of the famed colonial interpreter 'Madame Montour'; married frontier interpreter Maurice Ménard at Michilimackinac."
+  },
+  {
+    "id": "r11-maurice-menard",
+    "name": "Maurice Ménard dit Lafontaine",
+    "years": "b. 1664",
+    "category": "Frontier / Interpreter",
+    "group": "new-france",
+    "bio": "Trois-Rivières-born fur trader and colonial interpreter at Fort Michilimackinac who bridged French and Indigenous communities across the Great Lakes."
+  },
+  {
+    "id": "r11-bergevin-angelique-M-M-M",
+    "name": "Jeanne Anguille",
+    "years": "b. 1643",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "One of Louis XIV's Filles du Roi (King's Daughters), sponsored by the French Crown to settle New France; married François Allard in Québec in 1671."
   }
 ];

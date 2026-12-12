@@ -113,7 +113,7 @@ export function birthIsApproximate(person) {
   const date = String(person?.birthDate || "").trim();
   if (!/^\d{4}$/.test(date)) return false;
   const notes = String(person?.notes || "");
-  return /birth year estimated|\bborn c\.|\bborn about\b|\babout \d{3,4}\b/i.test(notes);
+  return /birth year estimated|\bborn c\.|\bborn about\b|\babout \d{3,4}\b|\(c\.\s*\d{3,4}/i.test(notes);
 }
 
 export function formatBirth(person) {
@@ -237,7 +237,7 @@ function coordOrNull(value) {
 
 function normPrecision(value) {
   const precision = asString(value).toLowerCase();
-  if (precision === "city" || precision === "county" || precision === "state" || precision === "country") return precision;
+  if (precision === "city" || precision === "county" || precision === "state" || precision === "country" || precision === "approximate") return precision;
   return "";
 }
 

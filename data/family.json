@@ -3116,7 +3116,7 @@
       "birthDate": "1862-09-12",
       "deathDate": "1959-11-07",
       "confirmed": true,
-      "notes": "Born in Canada. Died in Taunton, Massachusetts. Her 7 Jun 1884 Taunton marriage record names her parents as Louis & Martha; the Find a Grave memorial gives Louis & Martine (Perrier) Maynard. Damien's parents are named there as Damien & Rose.",
+      "notes": "Born in Canada. Died in Taunton, Massachusetts. Her 7 Jun 1884 Taunton marriage record names her parents as Louis & Martha; the Find a Grave memorial gives Louis & Martine (Perrier) Maynard. Damien's parents are named there as Damien & Rose. Parents Louis Ménard (Maynard) & Martine Perrier (Olivier dit Perrier), m. 1851 Saint-Philippe-de-Laprairie; family later in Bonsecours, Shefford Co. Léa's 1862 baptism is after the PRDH 1861 cutoff (not yet seen).",
       "links": [
         {
           "type": "source",
@@ -9071,7 +9071,7 @@
       "birthDate": "1555",
       "deathDate": "",
       "confirmed": true,
-      "notes": "Birth year estimated. Wife of Thomas Sevestre. Widowed by May 1608 and dead before 8 Aug 1623, when her estate was divided (Paris notarial act before Mathurin Périer).",
+      "notes": "Birth year estimated. Wife of Thomas Sevestre. Widowed by May 1608 and dead before 8 Aug 1623, when her estate was divided (Paris notarial act before Mathurin Périer). Daughter of Louis Boucherot and Claude Le Gras.",
       "links": [
         {
           "type": "source",
@@ -10005,6 +10005,2454 @@
       "birthplace": "Mortagne-au-Perche, Perche, France",
       "birthplaceLat": 48.5203,
       "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r10-boucherot-louis",
+      "firstName": "Louis",
+      "lastName": "Boucherot",
+      "displayName": "Louis Boucherot",
+      "birthSurname": "Boucherot",
+      "sex": "male",
+      "birthDate": "1515",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated (WikiTree Boucherot-5 uses c. 1515). Paris embroiderer (compagnon brodeur). Present 8 Apr 1560 (n.s.) when Léon Cotte donated a third of a house on rue Michel-le-Comte to his daughter Jeanne (Insinuations du Châtelet, AN Y//101). Dead by 21 Apr 1563, when his minor children Jeanne, Léon and Robine Boucherot were named heirs of their grandmother Catherine Liesse (AN MC/ET/IX/144). Father of Jeanne Boucherot (wife of Thomas Sevestre). Your 15th-great-grandfather.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, '#31. Thomas Sevestre et Jeanne Boucherot, la suite' (2018) — citing Archives nationales Y//101, Y//103, MC/ET/IX/144",
+          "url": "https://conversationsancetres.wordpress.com/2018/08/05/thomas-sevestre-et-jeanne-boucherot-la-suite/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Boucherot-5",
+          "url": "https://www.wikitree.com/wiki/Boucherot-5"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r10-legras-claude",
+      "firstName": "Claude",
+      "lastName": "Le Gras",
+      "displayName": "Claude Le Gras",
+      "birthSurname": "Le Gras",
+      "sex": "female",
+      "birthDate": "1525",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Daughter of Guillaume Le Gras and Catherine Liesse, named among Catherine's first-marriage children in the 27 Aug 1562 succession agreement (AN Y//103) as wife of Louis Boucherot, embroiderer. Dead by 21 Apr 1563 (inventory after death of Catherine Liesse, AN MC/ET/IX/144). Mother of Jeanne Boucherot. Your 15th-great-grandmother.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, '#31. Thomas Sevestre et Jeanne Boucherot, la suite' (2018) — citing Archives nationales Y//101, Y//103, MC/ET/IX/144",
+          "url": "https://conversationsancetres.wordpress.com/2018/08/05/thomas-sevestre-et-jeanne-boucherot-la-suite/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – LeGras-56",
+          "url": "https://www.wikitree.com/wiki/LeGras-56"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r10-legras-guillaume",
+      "firstName": "Guillaume",
+      "lastName": "Le Gras",
+      "displayName": "Guillaume Le Gras",
+      "birthSurname": "Le Gras",
+      "sex": "male",
+      "birthDate": "1495",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1490–1500); birthplace assumed Paris. First husband of Catherine Liesse and father of Claude, Jeanne (wife of Jacques Cotty) and Richard Le Gras (husband of Jossine de Lyon). Dead before 13 Mar 1533 (n.s. may be 1534), when his widow signed a marriage contract with Léon Cotte before Paris notary Léonard Forget. Your 16th-great-grandfather.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, '#31. Thomas Sevestre et Jeanne Boucherot, la suite' (2018) — citing Archives nationales Y//101, Y//103, MC/ET/IX/144",
+          "url": "https://conversationsancetres.wordpress.com/2018/08/05/thomas-sevestre-et-jeanne-boucherot-la-suite/"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "approximate"
+    },
+    {
+      "id": "r10-liesse-catherine",
+      "firstName": "Catherine",
+      "lastName": "Liesse",
+      "displayName": "Catherine Liesse",
+      "birthSurname": "Liesse",
+      "sex": "female",
+      "birthDate": "1500",
+      "deathDate": "1562",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1495–1505); birthplace assumed Paris. Married (1) Guillaume Le Gras and (2) Léon Cotte (contract 13 Mar 1533, notary Léonard Forget). Dead by 27 Aug 1562, when Léon Cotte settled her succession with her Le Gras children (AN Y//103); her inventory after death was drawn up 21 Apr 1563 (AN MC/ET/IX/144). Your 16th-great-grandmother.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, '#31. Thomas Sevestre et Jeanne Boucherot, la suite' (2018) — citing Archives nationales Y//101, Y//103, MC/ET/IX/144",
+          "url": "https://conversationsancetres.wordpress.com/2018/08/05/thomas-sevestre-et-jeanne-boucherot-la-suite/"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "approximate"
+    },
+    {
+      "id": "r11-louis-menard-1830",
+      "firstName": "Louis",
+      "lastName": "Ménard",
+      "displayName": "Louis Ménard",
+      "birthSurname": "Ménard",
+      "sex": "male",
+      "birthDate": "1830",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Baptized 1830 at Saint-Philippe-de-Laprairie (PRDH: subject Louis Ménard, father Michel). Married Martine Perrier (Olivier dit Perrier) 1851 at Saint-Philippe; PRDH lists their children's baptisms at Saint-Philippe 1852–1860. Family later at Bonsecours, Shefford Co. (son Onésime Maynard d. 15 Dec 1882, aged 18, 'fils de Louis Maynard & Martine Perrier'). Anglicized as Maynard in Taunton, MA.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "Saint-Philippe (La Prairie), Montérégie, Quebec, Canada",
+      "birthplaceLat": 45.3578,
+      "birthplaceLon": -73.4776,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r11-martine-perrier-1827",
+      "firstName": "Martine",
+      "lastName": "Perrier",
+      "displayName": "Martine Perrier",
+      "birthSurname": "Perrier",
+      "sex": "female",
+      "birthDate": "1827",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Baptized Marie-Martine (Olivier dit) Perrier 1827 at Saint-Philippe-de-Laprairie; PRDH couple index shows the 1827 baptism and the 1851 marriage under François Olivier-Perrier & Marie-Archange Meny (not under the other local François Perrier, m. 1826 Marguerite Bertrand).",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "Saint-Philippe (La Prairie), Montérégie, Quebec, Canada",
+      "birthplaceLat": 45.3578,
+      "birthplaceLon": -73.4776,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r11-michel-menard-1821",
+      "firstName": "Michel",
+      "lastName": "Ménard",
+      "displayName": "Michel Ménard",
+      "birthSurname": "Ménard",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Married (a minor) Marie-Geneviève Guérin-Fontaine 1821 at Saint-Philippe; parents of Louis (b. 1830). PRDH couple index lists their children's baptisms 1822–1846.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-genevieve-guerin",
+      "firstName": "Marie-Geneviève",
+      "lastName": "Guérin",
+      "displayName": "Marie-Geneviève Guérin",
+      "birthSurname": "Guérin",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Guérin dit Fontaine. Married Michel Ménard 1821 at Saint-Philippe.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-francois-perrier-1812",
+      "firstName": "François",
+      "lastName": "Perrier",
+      "displayName": "François Perrier",
+      "birthSurname": "Perrier",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Olivier dit Perrier. Married Marie-Archange (Émilie) Meny 1812 at Saint-Philippe; PRDH lists his father as François-Régis.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-archange-meny",
+      "firstName": "Marie-Archange",
+      "lastName": "Meny",
+      "displayName": "Marie-Archange Meny",
+      "birthSurname": "Meny",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Also indexed as Marie-Émilie / Minier. Married François Olivier-Perrier 1812 at Saint-Philippe; buried 1854 (aged 68).",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-michel-menard-1799",
+      "firstName": "Michel",
+      "lastName": "Ménard",
+      "displayName": "Michel Ménard",
+      "birthSurname": "Ménard",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Married Marie-Barbe Poissant-Lasaline 1799 at Saint-Philippe (father Joseph); PRDH lists them as parents at their son Michel's 1821 marriage. Buried 1856 at Saint-Philippe, aged 82.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-barbe-poissant",
+      "firstName": "Marie-Barbe",
+      "lastName": "Poissant",
+      "displayName": "Marie-Barbe Poissant",
+      "birthSurname": "Poissant",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Poissant dit Lasaline. Buried 1842 at Saint-Philippe, aged 66.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-francois-regis-perrier",
+      "firstName": "François-Régis",
+      "lastName": "Perrier",
+      "displayName": "François-Régis Perrier",
+      "birthSurname": "Perrier",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Olivier dit Perrier. Married Marie-Josephte Lamarre 1785 at Saint-Philippe (father Pierre). Buried 1841, aged 55 (per PRDH).",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-mj-lamarre",
+      "firstName": "Marie-Josephte",
+      "lastName": "Lamarre",
+      "displayName": "Marie-Josephte Lamarre",
+      "birthSurname": "Lamarre",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Married François-Régis Olivier-Perrier 1785 at Saint-Philippe (father Joseph-Marie Lamarre).",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph",
+      "firstName": "Joseph",
+      "lastName": "Menard",
+      "displayName": "Joseph Menard",
+      "birthSurname": "Menard",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "MENARD Joseph. Married 1767 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique",
+      "firstName": "Marie-Angelique",
+      "lastName": "Bergevin",
+      "displayName": "Marie-Angelique Bergevin",
+      "birthSurname": "Bergevin",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BERGEVIN Marie Angelique. Married 1767 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques",
+      "firstName": "Jacques-Marie",
+      "lastName": "Poissant",
+      "displayName": "Jacques-Marie Poissant",
+      "birthSurname": "Poissant",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "POISSANT LASALINE Jacques Marie. Married 1775 at St-Philippe (St-Jean-François-Régis). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe",
+      "firstName": "Marie-Barbe",
+      "lastName": "Bourdeau",
+      "displayName": "Marie-Barbe Bourdeau",
+      "birthSurname": "Bourdeau",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BOURDEAU Marie Barbe. Married 1775 at St-Philippe (St-Jean-François-Régis). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-perrier-pierre",
+      "firstName": "Pierre",
+      "lastName": "Perrier",
+      "displayName": "Pierre Perrier",
+      "birthSurname": "Perrier",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "PERRIER OLIVIER Pierre. Married 1747 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lemieux-mj",
+      "firstName": "Marie-Josephe",
+      "lastName": "Lemieux",
+      "displayName": "Marie-Josephe Lemieux",
+      "birthSurname": "Lemieux",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LEMIEUX Marie Josephe. Married 1747 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lamarre-joseph",
+      "firstName": "Joseph-Marie",
+      "lastName": "Lamarre",
+      "displayName": "Joseph-Marie Lamarre",
+      "birthSurname": "Lamarre",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LAMARRE Joseph Marie. Married 1753 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-gadoua-mj",
+      "firstName": "Marie-Josephe",
+      "lastName": "Gadoua",
+      "displayName": "Marie-Josephe Gadoua",
+      "birthSurname": "Gadoua",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GADOUA Marie Josephe. Married 1753 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-guerin-louis",
+      "firstName": "Louis",
+      "lastName": "Guerin",
+      "displayName": "Louis Guerin",
+      "birthSurname": "Guerin",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GUERIN Louis. Married 1782 at St-Philippe (St-Jean-François-Régis). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-giroux-mf",
+      "firstName": "Marie-Francoise",
+      "lastName": "Giroux",
+      "displayName": "Marie-Francoise Giroux",
+      "birthSurname": "Giroux",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GIROUX Marie Francoise. Married 1782 at St-Philippe (St-Jean-François-Régis). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: multiple S-S rows: 2",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-meny-hilaire",
+      "firstName": "Hilaire",
+      "lastName": "Meny",
+      "displayName": "Hilaire Meny",
+      "birthSurname": "Meny",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "MENY Hilaire. Married 1787 at St-Philippe (St-Jean-François-Régis). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-chardonnereau-ma",
+      "firstName": "Marie-Archange",
+      "lastName": "Chardonnereau",
+      "displayName": "Marie-Archange Chardonnereau",
+      "birthSurname": "Chardonnereau",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "CHARDONNEREAU Marie Archange. Married 1787 at St-Philippe (St-Jean-François-Régis). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-F",
+      "firstName": "Francois",
+      "lastName": "Bergevin",
+      "displayName": "Francois Bergevin",
+      "birthSurname": "Bergevin",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BERGEVIN Francois. Married 1732 at Charlesbourg (St-Charles-Borromée). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-M",
+      "firstName": "Therese",
+      "lastName": "Villeneuve",
+      "displayName": "Therese Villeneuve",
+      "birthSurname": "Villeneuve",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "VILLENEUVE Therese. Married 1732 at Charlesbourg (St-Charles-Borromée). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph-F",
+      "firstName": "Louis",
+      "lastName": "Menard",
+      "displayName": "Louis Menard",
+      "birthSurname": "Menard",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "MENARD Louis. Married 1725 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph-M",
+      "firstName": "Francoise",
+      "lastName": "Robidoux",
+      "displayName": "Francoise Robidoux",
+      "birthSurname": "Robidoux",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ROBIDOUX Francoise. Married 1725 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques-F",
+      "firstName": "Claude",
+      "lastName": "Poissant",
+      "displayName": "Claude Poissant",
+      "birthSurname": "Poissant",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "POISSANT Claude. Married 1749 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques-M",
+      "firstName": "Marie-Catherine",
+      "lastName": "Lemieux",
+      "displayName": "Marie-Catherine Lemieux",
+      "birthSurname": "Lemieux",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LEMIEUX Marie Catherine. Married 1749 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-perrier-pierre-F",
+      "firstName": "Jean",
+      "lastName": "Perrier",
+      "displayName": "Jean Perrier",
+      "birthSurname": "Perrier",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "PERRIER OLIVIER Jean. Married 1718 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-perrier-pierre-M",
+      "firstName": "Catherine",
+      "lastName": "Jousset",
+      "displayName": "Catherine Jousset",
+      "birthSurname": "Jousset",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "JOUSSET Catherine. Married 1718 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lemieux-mj-F",
+      "firstName": "Joseph",
+      "lastName": "Lemieux",
+      "displayName": "Joseph Lemieux",
+      "birthSurname": "Lemieux",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LEMIEUX Joseph. Married 1725 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lemieux-mj-M",
+      "firstName": "Marie-Josephe",
+      "lastName": "Foran",
+      "displayName": "Marie-Josephe Foran",
+      "birthSurname": "Foran",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "FORAN Marie Josephe. Married 1725 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-F",
+      "firstName": "Dominique",
+      "lastName": "Bourdeau",
+      "displayName": "Dominique Bourdeau",
+      "birthSurname": "Bourdeau",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BOURDEAU Dominique. Married 1751 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-M",
+      "firstName": "Marie-Barbe",
+      "lastName": "Gervais",
+      "displayName": "Marie-Barbe Gervais",
+      "birthSurname": "Gervais",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GERVAIS Marie Barbe. Married 1751 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-guerin-louis-F",
+      "firstName": "Jacques",
+      "lastName": "Guerin",
+      "displayName": "Jacques Guerin",
+      "birthSurname": "Guerin",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GUERIN Jacques. Married 1747 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: multiple S-S rows: 2",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-guerin-louis-M",
+      "firstName": "Louise",
+      "lastName": "Lafetiere",
+      "displayName": "Louise Lafetiere",
+      "birthSurname": "Lafetiere",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LAFETIERE Louise. Married 1747 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: mother ambiguous (DUVAL|Louise, DUVAL|Marie Louise)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lamarre-joseph-F",
+      "firstName": "Jean",
+      "lastName": "Lamarre",
+      "displayName": "Jean Lamarre",
+      "birthSurname": "Lamarre",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LAMARRE Jean. Married 1723 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lamarre-joseph-M",
+      "firstName": "Francoise",
+      "lastName": "Jolivet",
+      "displayName": "Francoise Jolivet",
+      "birthSurname": "Jolivet",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "JOLIVET Francoise. Married 1723 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-chardonnereau-ma-F",
+      "firstName": "Jean-Jacques",
+      "lastName": "Chardonnereau",
+      "displayName": "Jean-Jacques Chardonnereau",
+      "birthSurname": "Chardonnereau",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "CHARDONNEREAU Jean Jacques.  Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-chardonnereau-ma-M",
+      "firstName": "Marie-Archange",
+      "lastName": "Leonard",
+      "displayName": "Marie-Archange Leonard",
+      "birthSurname": "Leonard",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LEONARD Marie Archange.  Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-gadoua-mj-F",
+      "firstName": "Jean-Baptiste",
+      "lastName": "Gadoua",
+      "displayName": "Jean-Baptiste Gadoua",
+      "birthSurname": "Gadoua",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GADOUA Jean Baptiste. Married 1725 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-gadoua-mj-M",
+      "firstName": "Marie-Gabrielle",
+      "lastName": "Goguet",
+      "displayName": "Marie-Gabrielle Goguet",
+      "birthSurname": "Goguet",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GOGUET Marie Gabrielle. Married 1725 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-giroux-mf-F",
+      "firstName": "Jean-Baptiste",
+      "lastName": "Giroux",
+      "displayName": "Jean-Baptiste Giroux",
+      "birthSurname": "Giroux",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GIROUX Jean Baptiste. Married 1750 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-giroux-mf-M",
+      "firstName": "Genevieve",
+      "lastName": "Dupuis",
+      "displayName": "Genevieve Dupuis",
+      "birthSurname": "Dupuis",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "DUPUIS Genevieve. Married 1750 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-meny-hilaire-F",
+      "firstName": "Jean-Baptiste",
+      "lastName": "Meny",
+      "displayName": "Jean-Baptiste Meny",
+      "birthSurname": "Meny",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "MENY Jean Baptiste. Married 1750 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-meny-hilaire-M",
+      "firstName": "Euphrosine",
+      "lastName": "David",
+      "displayName": "Euphrosine David",
+      "birthSurname": "David",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "DAVID Euphrosine. Married 1750 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques-F-F",
+      "firstName": "Jacques",
+      "lastName": "Poissant",
+      "displayName": "Jacques Poissant",
+      "birthSurname": "Poissant",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "POISSANT Jacques. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques-F-M",
+      "firstName": "Marguerite",
+      "lastName": "Besset",
+      "displayName": "Marguerite Besset",
+      "birthSurname": "Besset",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BESSET Marguerite. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-F-F",
+      "firstName": "Ignace",
+      "lastName": "Bergevin",
+      "displayName": "Ignace Bergevin",
+      "birthSurname": "Bergevin",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BERGEVIN Ignace. Married 1708 at Beauport (Nativité-de-Notre-Dame). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-F-M",
+      "firstName": "Genevieve",
+      "lastName": "Tessier",
+      "displayName": "Genevieve Tessier",
+      "birthSurname": "Tessier",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "TESSIER Genevieve. Married 1708 at Beauport (Nativité-de-Notre-Dame). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph-M-F",
+      "firstName": "Guillaume",
+      "lastName": "Robidoux",
+      "displayName": "Guillaume Robidoux",
+      "birthSurname": "Robidoux",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ROBIDOUX Guillaume. Married 1697 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph-M-M",
+      "firstName": "Marie",
+      "lastName": "Guerin",
+      "displayName": "Marie Guerin",
+      "birthSurname": "Guerin",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GUERIN Marie. Married 1697 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: parents' marriage not found in PRDH (likely pre-1621 or outside Québec / remarriage)",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques-M-F",
+      "firstName": "Jacques",
+      "lastName": "Lemieux",
+      "displayName": "Jacques Lemieux",
+      "birthSurname": "Lemieux",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LEMIEUX Jacques. Married 1727 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques-M-M",
+      "firstName": "Marie-Catherine",
+      "lastName": "Deniger",
+      "displayName": "Marie-Catherine Deniger",
+      "birthSurname": "Deniger",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "DENIGER Marie Catherine. Married 1727 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-M-F",
+      "firstName": "Charles",
+      "lastName": "Villeneuve",
+      "displayName": "Charles Villeneuve",
+      "birthSurname": "Villeneuve",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "VILLENEUVE Charles. Married 1703 at Charlesbourg (St-Charles-Borromée). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-M-M",
+      "firstName": "Marie-Renee",
+      "lastName": "Allard",
+      "displayName": "Marie-Renee Allard",
+      "birthSurname": "Allard",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ALLARD Marie Renee. Married 1703 at Charlesbourg (St-Charles-Borromée). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lemieux-mj-M-F",
+      "firstName": "Andre",
+      "lastName": "Foran",
+      "displayName": "Andre Foran",
+      "birthSurname": "Foran",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "FORAN Andre. Married 1684 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: father ambiguous/not found ()",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lemieux-mj-M-M",
+      "firstName": "Marie",
+      "lastName": "Boyer",
+      "displayName": "Marie Boyer",
+      "birthSurname": "Boyer",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BOYER Marie. Married 1684 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: mother ambiguous ()",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-perrier-pierre-F-F",
+      "firstName": "Laurent",
+      "lastName": "Perrier",
+      "displayName": "Laurent Perrier",
+      "birthSurname": "Perrier",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "PERRIER Laurent. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-perrier-pierre-F-M",
+      "firstName": "Marie",
+      "lastName": "Besset",
+      "displayName": "Marie Besset",
+      "birthSurname": "Besset",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BESSET Marie. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-perrier-pierre-M-F",
+      "firstName": "Pierre",
+      "lastName": "Jousset",
+      "displayName": "Pierre Jousset",
+      "birthSurname": "Jousset",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "JOUSSET Pierre. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-perrier-pierre-M-M",
+      "firstName": "Jeanne",
+      "lastName": "Goguet",
+      "displayName": "Jeanne Goguet",
+      "birthSurname": "Goguet",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GOGUET Jeanne. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-F-F",
+      "firstName": "Dominique",
+      "lastName": "Bourdeau",
+      "displayName": "Dominique Bourdeau",
+      "birthSurname": "Bourdeau",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BOURDEAU Dominique. Married 1724 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-F-M",
+      "firstName": "Marie-Madeleine",
+      "lastName": "Perras",
+      "displayName": "Marie-Madeleine Perras",
+      "birthSurname": "Perras",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "PERRAS Marie Madeleine. Married 1724 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Distinct from Marie Perras (r5-perras-7, b. 1673, mother of Marie-Jeanne Boyer).",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-M-F",
+      "firstName": "Mathieu",
+      "lastName": "Gervais",
+      "displayName": "Mathieu Gervais",
+      "birthSurname": "Gervais",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GERVAIS Mathieu. Married 1719 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-M-M",
+      "firstName": "Marie-Josephe",
+      "lastName": "Robidoux",
+      "displayName": "Marie-Josephe Robidoux",
+      "birthSurname": "Robidoux",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ROBIDOUX Marie Josephe. Married 1719 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lemieux-mj-F-F",
+      "firstName": "Gabriel",
+      "lastName": "Lemieux",
+      "displayName": "Gabriel Lemieux",
+      "birthSurname": "Lemieux",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LEMIEUX Gabriel. Married 1690 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Pedigree collapse: Finn descends from this ancestor through more than one line.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lemieux-mj-F-M",
+      "firstName": "Jeanne",
+      "lastName": "Robidoux",
+      "displayName": "Jeanne Robidoux",
+      "birthSurname": "Robidoux",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ROBIDOUX Jeanne. Married 1690 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Pedigree collapse: Finn descends from this ancestor through more than one line.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-gadoua-mj-M-F",
+      "firstName": "Pierre",
+      "lastName": "Goguet",
+      "displayName": "Pierre Goguet",
+      "birthSurname": "Goguet",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GOGUET Pierre. Married 1686 at Boucherville (Ste-Famille). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-gadoua-mj-M-M",
+      "firstName": "Anne",
+      "lastName": "Charon",
+      "displayName": "Anne Charon",
+      "birthSurname": "Charon",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "CHARON Anne. Married 1686 at Boucherville (Ste-Famille). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-guerin-louis-M-F",
+      "firstName": "Jean-Baptiste",
+      "lastName": "Lafetiere",
+      "displayName": "Jean-Baptiste Lafetiere",
+      "birthSurname": "Lafetiere",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LAFETIERE Jean Baptiste. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-gadoua-mj-F-F",
+      "firstName": "Jean-Baptiste",
+      "lastName": "Gadoua",
+      "displayName": "Jean-Baptiste Gadoua",
+      "birthSurname": "Gadoua",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GADOUA Jean Baptiste. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-gadoua-mj-F-M",
+      "firstName": "Marie-Ursule",
+      "lastName": "Beaudreau",
+      "displayName": "Marie-Ursule Beaudreau",
+      "birthSurname": "Beaudreau",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BEAUDREAU Marie Ursule. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-guerin-louis-F-F",
+      "firstName": "Claude",
+      "lastName": "Guerin",
+      "displayName": "Claude Guerin",
+      "birthSurname": "Guerin",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GUERIN Claude. Married 1696 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: father ambiguous/not found ()",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-guerin-louis-F-M",
+      "firstName": "Jeanne",
+      "lastName": "Cusson",
+      "displayName": "Jeanne Cusson",
+      "birthSurname": "Cusson",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "CUSSON Jeanne. Married 1696 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: father ambiguous/not found ()",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lamarre-joseph-M-F",
+      "firstName": "Aime",
+      "lastName": "Jolivet",
+      "displayName": "Aime Jolivet",
+      "birthSurname": "Jolivet",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "JOLIVET Aime. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lamarre-joseph-M-M",
+      "firstName": "Anne",
+      "lastName": "Felsque",
+      "displayName": "Anne Felsque",
+      "birthSurname": "Felsque",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "FELSQUE Anne. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lamarre-joseph-F-F",
+      "firstName": "Louis",
+      "lastName": "Lamarre",
+      "displayName": "Louis Lamarre",
+      "birthSurname": "Lamarre",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LAMARRE Louis. Married 1686 at L'Ange-Gardien (Montmorency). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lamarre-joseph-F-M",
+      "firstName": "Anne",
+      "lastName": "Cantin",
+      "displayName": "Anne Cantin",
+      "birthSurname": "Cantin",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "CANTIN Anne. Married 1686 at L'Ange-Gardien (Montmorency). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph-M-F-F",
+      "firstName": "Andre",
+      "lastName": "Robidoux",
+      "displayName": "Andre Robidoux",
+      "birthSurname": "Robidoux",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ROBIDOUX Andre. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph-M-F-M",
+      "firstName": "Jeanne",
+      "lastName": "Surprenant",
+      "displayName": "Jeanne Surprenant",
+      "birthSurname": "Surprenant",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "SURPRENANT Jeanne. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques-M-M-F",
+      "firstName": "Pierre",
+      "lastName": "Deniger",
+      "displayName": "Pierre Deniger",
+      "birthSurname": "Deniger",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "DENIGER Pierre. Married 1705 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-poissant-jacques-M-M-M",
+      "firstName": "Catherine",
+      "lastName": "Tetu",
+      "displayName": "Catherine Tetu",
+      "birthSurname": "Tetu",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "TETU Catherine. Married 1705 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph-M-M-F",
+      "firstName": "Sylvain",
+      "lastName": "Guerin",
+      "displayName": "Sylvain Guerin",
+      "birthSurname": "Guerin",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GUERIN Sylvain. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-menard-joseph-M-M-M",
+      "firstName": "Marie",
+      "lastName": "Brazeau",
+      "displayName": "Marie Brazeau",
+      "birthSurname": "Brazeau",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BRAZEAU Marie. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-M-F-F",
+      "firstName": "Mathurin",
+      "lastName": "Villeneuve",
+      "displayName": "Mathurin Villeneuve",
+      "birthSurname": "Villeneuve",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "VILLENEUVE Mathurin. Married 1669 at Québec (Notre-Dame-de-Québec). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-M-F-M",
+      "firstName": "Marguerite",
+      "lastName": "Lemarche",
+      "displayName": "Marguerite Lemarche",
+      "birthSurname": "Lemarche",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LEMARCHE Marguerite. Married 1669 at Québec (Notre-Dame-de-Québec). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-lemieux-mj-M-M-F",
+      "firstName": "Charles",
+      "lastName": "Boyer",
+      "displayName": "Charles Boyer",
+      "birthSurname": "Boyer",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BOYER Charles. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-M-F-F",
+      "firstName": "Mathieu",
+      "lastName": "Gervais",
+      "displayName": "Mathieu Gervais",
+      "birthSurname": "Gervais",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "GERVAIS Mathieu. Married 1676 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-M-F-M",
+      "firstName": "Michelle",
+      "lastName": "Picard",
+      "displayName": "Michelle Picard",
+      "birthSurname": "Picard",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "PICARD Michelle. Married 1676 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Distinct from Marie Anne Picard (r5-picard-82, b. 1663, mother of Charles Diel).",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-F-M-F",
+      "firstName": "Jean",
+      "lastName": "Perras",
+      "displayName": "Jean Perras",
+      "birthSurname": "Perras",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "PERRAS Jean. Married 1701 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-F-M-M",
+      "firstName": "Madeleine",
+      "lastName": "Roy",
+      "displayName": "Madeleine Roy",
+      "birthSurname": "Roy",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ROY Madeleine. Married 1701 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-M-M-F",
+      "firstName": "Joseph",
+      "lastName": "Robidoux",
+      "displayName": "Joseph Robidoux",
+      "birthSurname": "Robidoux",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ROBIDOUX Joseph. Married 1701 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-M-M-M",
+      "firstName": "Jeanne",
+      "lastName": "Seguin",
+      "displayName": "Jeanne Seguin",
+      "birthSurname": "Seguin",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "SEGUIN Jeanne. Married 1701 at Longueuil (St-Antoine-de-Padoue). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Distinct from Marie Seguin (r5-seguin-396, b. 1693, mother of Thérèse Février).",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-M-M-F",
+      "firstName": "Francois",
+      "lastName": "Allard",
+      "displayName": "Francois Allard",
+      "birthSurname": "Allard",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "ALLARD Francois. Married 1671 at Québec (Notre-Dame-de-Québec). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bergevin-angelique-M-M-M",
+      "firstName": "Jeanne",
+      "lastName": "Anguille",
+      "displayName": "Jeanne Anguille",
+      "birthSurname": "Anguille",
+      "sex": "female",
+      "birthDate": "1643",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "LANGUILLE Jeanne. Married 1671 at Québec (Notre-Dame-de-Québec). Jeanne Anguille (b. 1643, Artannes-sur-Indre, Touraine; WikiTree Anguille-1) was a Fille du Roi.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "Artannes-sur-Indre, Touraine, France",
+      "birthplaceLat": 47.1611,
+      "birthplaceLon": 0.7347,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r11-bourdeau-barbe-F-F-F",
+      "firstName": "Pierre",
+      "lastName": "Bourdeau",
+      "displayName": "Pierre Bourdeau",
+      "birthSurname": "Bourdeau",
+      "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "BOURDEAU Pierre. Married 1689 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-bourdeau-barbe-F-F-M",
+      "firstName": "Marie",
+      "lastName": "Fayette",
+      "displayName": "Marie Fayette",
+      "birthSurname": "Fayette",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "FAYETTE Marie. Married 1689 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "links": [
+        {
+          "type": "source",
+          "label": "PRDH-IGD",
+          "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r11-maurice-menard",
+      "firstName": "Maurice",
+      "lastName": "Ménard",
+      "displayName": "Maurice Ménard",
+      "birthSurname": "Ménard",
+      "sex": "male",
+      "birthDate": "1664-06-06",
+      "deathDate": "1741",
+      "confirmed": true,
+      "notes": "Maurice Ménard dit Lafontaine (1664–1741), interpreter and fur trader at Fort Michilimackinac; son of Jacques Ménard dit Lafontaine & Catherine Forestier. Married Madeleine Couc at Saint-Ignace, Michilimackinac (WikiTree Couc-1; PRDH shows Louis Ménard's 1725 Longueuil marriage naming parents Maurice Ménard & Madeleine Couc).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree",
+          "url": "https://www.wikitree.com/wiki/Couc-1"
+        }
+      ],
+      "birthplace": "Trois-Rivières, Mauricie, Quebec, Canada",
+      "birthplaceLat": 46.343,
+      "birthplaceLon": -72.543,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r11-madeleine-couc",
+      "firstName": "Madeleine",
+      "lastName": "Couc",
+      "displayName": "Madeleine Couc",
+      "birthSurname": "Couc",
+      "sex": "female",
+      "birthDate": "1669",
+      "deathDate": "1763",
+      "confirmed": true,
+      "notes": "Métis (c.1669–1763), daughter of Pierre Couc dit Lafleur and the Algonquin Marie Miteouamigoukoué; in the 1681 census at Saint-François aged 12. Sister of Élisabeth Couc ('Madame Montour', famous interpreter) and Louis Couc dit Montour. Died at Fort Michilimackinac. Birth year estimated.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree",
+          "url": "https://www.wikitree.com/wiki/Couc-1"
+        }
+      ],
+      "birthplace": "Cap-de-la-Madeleine, Trois-Rivières, Quebec, Canada",
+      "birthplaceLat": 46.373,
+      "birthplaceLon": -72.52,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r11-pierre-couc",
+      "firstName": "Pierre",
+      "lastName": "Couc",
+      "displayName": "Pierre Couc",
+      "birthSurname": "Couc",
+      "sex": "male",
+      "birthDate": "1630-06-02",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Pierre Couc dit Lafleur (1630–c.1690), soldier/interpreter from Saint-Léger de Cognac, Angoumois; married the Algonquin Marie Miteouamigoukoué (Trois-Rivières, 1657). Per WikiTree his parents were Nicolas Couc & Élisabeth Templair (b. 1602, Cognac) — not added (WikiTree-only, unverified here).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree",
+          "url": "https://www.wikitree.com/wiki/Couc-1"
+        }
+      ],
+      "birthplace": "Cognac, Charente, France",
+      "birthplaceLat": 45.695,
+      "birthplaceLon": -0.329,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r11-marie-miteouamigoukoue",
+      "firstName": "Marie",
+      "lastName": "Miteouamigoukoué",
+      "displayName": "Marie Miteouamigoukoué",
+      "birthSurname": "Miteouamigoukoué",
+      "sex": "female",
+      "birthDate": "1631",
+      "deathDate": "1699",
+      "confirmed": true,
+      "notes": "Birth year estimated (c.1631–1699). Algonquin woman, wife of Pierre Couc dit Lafleur; Finn's earliest documented Indigenous ancestor on this line.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree",
+          "url": "https://www.wikitree.com/wiki/Couc-1"
+        }
+      ],
+      "birthplace": "Algonquin territory (Trois-Rivières region), Quebec, Canada",
+      "birthplaceLat": 46.343,
+      "birthplaceLon": -72.543,
       "birthplacePrecision": "city"
     }
   ],
@@ -11534,6 +13982,526 @@
       "spouses": [
         "r9-paradis-25",
         "r9-pesle-9"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r10-boucherot-legras",
+      "spouses": [
+        "r10-boucherot-louis",
+        "r10-legras-claude"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r10-legras-liesse",
+      "spouses": [
+        "r10-legras-guillaume",
+        "r10-liesse-catherine"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-louis-menard-1830-r11-martine-perrier-1827",
+      "spouses": [
+        "r11-louis-menard-1830",
+        "r11-martine-perrier-1827"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-genevieve-guerin-r11-michel-menard-1821",
+      "spouses": [
+        "r11-genevieve-guerin",
+        "r11-michel-menard-1821"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-archange-meny-r11-francois-perrier-1812",
+      "spouses": [
+        "r11-archange-meny",
+        "r11-francois-perrier-1812"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-barbe-poissant-r11-michel-menard-1799",
+      "spouses": [
+        "r11-barbe-poissant",
+        "r11-michel-menard-1799"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-francois-regis-perrier-r11-mj-lamarre",
+      "spouses": [
+        "r11-francois-regis-perrier",
+        "r11-mj-lamarre"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bergevin-angelique-r11-menard-joseph",
+      "spouses": [
+        "r11-bergevin-angelique",
+        "r11-menard-joseph"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bourdeau-barbe-r11-poissant-jacques",
+      "spouses": [
+        "r11-bourdeau-barbe",
+        "r11-poissant-jacques"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-lemieux-mj-r11-perrier-pierre",
+      "spouses": [
+        "r11-lemieux-mj",
+        "r11-perrier-pierre"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-gadoua-mj-r11-lamarre-joseph",
+      "spouses": [
+        "r11-gadoua-mj",
+        "r11-lamarre-joseph"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-giroux-mf-r11-guerin-louis",
+      "spouses": [
+        "r11-giroux-mf",
+        "r11-guerin-louis"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-chardonnereau-ma-r11-meny-hilaire",
+      "spouses": [
+        "r11-chardonnereau-ma",
+        "r11-meny-hilaire"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bergevin-angelique-F-r11-bergevin-angelique-M",
+      "spouses": [
+        "r11-bergevin-angelique-F",
+        "r11-bergevin-angelique-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-menard-joseph-F-r11-menard-joseph-M",
+      "spouses": [
+        "r11-menard-joseph-F",
+        "r11-menard-joseph-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-poissant-jacques-F-r11-poissant-jacques-M",
+      "spouses": [
+        "r11-poissant-jacques-F",
+        "r11-poissant-jacques-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-perrier-pierre-F-r11-perrier-pierre-M",
+      "spouses": [
+        "r11-perrier-pierre-F",
+        "r11-perrier-pierre-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-lemieux-mj-F-r11-lemieux-mj-M",
+      "spouses": [
+        "r11-lemieux-mj-F",
+        "r11-lemieux-mj-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bourdeau-barbe-F-r11-bourdeau-barbe-M",
+      "spouses": [
+        "r11-bourdeau-barbe-F",
+        "r11-bourdeau-barbe-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-guerin-louis-F-r11-guerin-louis-M",
+      "spouses": [
+        "r11-guerin-louis-F",
+        "r11-guerin-louis-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-lamarre-joseph-F-r11-lamarre-joseph-M",
+      "spouses": [
+        "r11-lamarre-joseph-F",
+        "r11-lamarre-joseph-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-chardonnereau-ma-F-r11-chardonnereau-ma-M",
+      "spouses": [
+        "r11-chardonnereau-ma-F",
+        "r11-chardonnereau-ma-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-gadoua-mj-F-r11-gadoua-mj-M",
+      "spouses": [
+        "r11-gadoua-mj-F",
+        "r11-gadoua-mj-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-giroux-mf-F-r11-giroux-mf-M",
+      "spouses": [
+        "r11-giroux-mf-F",
+        "r11-giroux-mf-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-meny-hilaire-F-r11-meny-hilaire-M",
+      "spouses": [
+        "r11-meny-hilaire-F",
+        "r11-meny-hilaire-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-poissant-jacques-F-F-r11-poissant-jacques-F-M",
+      "spouses": [
+        "r11-poissant-jacques-F-F",
+        "r11-poissant-jacques-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bergevin-angelique-F-F-r11-bergevin-angelique-F-M",
+      "spouses": [
+        "r11-bergevin-angelique-F-F",
+        "r11-bergevin-angelique-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-menard-joseph-M-F-r11-menard-joseph-M-M",
+      "spouses": [
+        "r11-menard-joseph-M-F",
+        "r11-menard-joseph-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-poissant-jacques-M-F-r11-poissant-jacques-M-M",
+      "spouses": [
+        "r11-poissant-jacques-M-F",
+        "r11-poissant-jacques-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bergevin-angelique-M-F-r11-bergevin-angelique-M-M",
+      "spouses": [
+        "r11-bergevin-angelique-M-F",
+        "r11-bergevin-angelique-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-lemieux-mj-M-F-r11-lemieux-mj-M-M",
+      "spouses": [
+        "r11-lemieux-mj-M-F",
+        "r11-lemieux-mj-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-perrier-pierre-F-F-r11-perrier-pierre-F-M",
+      "spouses": [
+        "r11-perrier-pierre-F-F",
+        "r11-perrier-pierre-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-perrier-pierre-M-F-r11-perrier-pierre-M-M",
+      "spouses": [
+        "r11-perrier-pierre-M-F",
+        "r11-perrier-pierre-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bourdeau-barbe-F-F-r11-bourdeau-barbe-F-M",
+      "spouses": [
+        "r11-bourdeau-barbe-F-F",
+        "r11-bourdeau-barbe-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bourdeau-barbe-M-F-r11-bourdeau-barbe-M-M",
+      "spouses": [
+        "r11-bourdeau-barbe-M-F",
+        "r11-bourdeau-barbe-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-lemieux-mj-F-F-r11-lemieux-mj-F-M",
+      "spouses": [
+        "r11-lemieux-mj-F-F",
+        "r11-lemieux-mj-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-gadoua-mj-M-F-r11-gadoua-mj-M-M",
+      "spouses": [
+        "r11-gadoua-mj-M-F",
+        "r11-gadoua-mj-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-gadoua-mj-F-F-r11-gadoua-mj-F-M",
+      "spouses": [
+        "r11-gadoua-mj-F-F",
+        "r11-gadoua-mj-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-guerin-louis-F-F-r11-guerin-louis-F-M",
+      "spouses": [
+        "r11-guerin-louis-F-F",
+        "r11-guerin-louis-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-lamarre-joseph-M-F-r11-lamarre-joseph-M-M",
+      "spouses": [
+        "r11-lamarre-joseph-M-F",
+        "r11-lamarre-joseph-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-lamarre-joseph-F-F-r11-lamarre-joseph-F-M",
+      "spouses": [
+        "r11-lamarre-joseph-F-F",
+        "r11-lamarre-joseph-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-menard-joseph-M-F-F-r11-menard-joseph-M-F-M",
+      "spouses": [
+        "r11-menard-joseph-M-F-F",
+        "r11-menard-joseph-M-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-poissant-jacques-M-M-F-r11-poissant-jacques-M-M-M",
+      "spouses": [
+        "r11-poissant-jacques-M-M-F",
+        "r11-poissant-jacques-M-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-menard-joseph-M-M-F-r11-menard-joseph-M-M-M",
+      "spouses": [
+        "r11-menard-joseph-M-M-F",
+        "r11-menard-joseph-M-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bergevin-angelique-M-F-F-r11-bergevin-angelique-M-F-M",
+      "spouses": [
+        "r11-bergevin-angelique-M-F-F",
+        "r11-bergevin-angelique-M-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bourdeau-barbe-M-F-F-r11-bourdeau-barbe-M-F-M",
+      "spouses": [
+        "r11-bourdeau-barbe-M-F-F",
+        "r11-bourdeau-barbe-M-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bourdeau-barbe-F-M-F-r11-bourdeau-barbe-F-M-M",
+      "spouses": [
+        "r11-bourdeau-barbe-F-M-F",
+        "r11-bourdeau-barbe-F-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bourdeau-barbe-M-M-F-r11-bourdeau-barbe-M-M-M",
+      "spouses": [
+        "r11-bourdeau-barbe-M-M-F",
+        "r11-bourdeau-barbe-M-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bergevin-angelique-M-M-F-r11-bergevin-angelique-M-M-M",
+      "spouses": [
+        "r11-bergevin-angelique-M-M-F",
+        "r11-bergevin-angelique-M-M-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-bourdeau-barbe-F-F-F-r11-bourdeau-barbe-F-F-M",
+      "spouses": [
+        "r11-bourdeau-barbe-F-F-F",
+        "r11-bourdeau-barbe-F-F-M"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-madeleine-couc-r11-maurice-menard",
+      "spouses": [
+        "r11-madeleine-couc",
+        "r11-maurice-menard"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r11-marie-miteouamigoukoue-r11-pierre-couc",
+      "spouses": [
+        "r11-marie-miteouamigoukoue",
+        "r11-pierre-couc"
       ],
       "startDate": "",
       "endDate": "",
@@ -14378,6 +17346,662 @@
         "mother"
       ],
       "marriageId": "m-r9-miloy-4-r9-paradis-18"
+    },
+    {
+      "childId": "r9-boucherot-1",
+      "parentIds": [
+        "r10-boucherot-louis",
+        "r10-legras-claude"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r10-boucherot-legras"
+    },
+    {
+      "childId": "r10-legras-claude",
+      "parentIds": [
+        "r10-legras-guillaume",
+        "r10-liesse-catherine"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r10-legras-liesse"
+    },
+    {
+      "childId": "r11-louis-menard-1830",
+      "parentIds": [
+        "r11-michel-menard-1821",
+        "r11-genevieve-guerin"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-genevieve-guerin-r11-michel-menard-1821"
+    },
+    {
+      "childId": "r11-martine-perrier-1827",
+      "parentIds": [
+        "r11-francois-perrier-1812",
+        "r11-archange-meny"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-archange-meny-r11-francois-perrier-1812"
+    },
+    {
+      "childId": "r11-michel-menard-1821",
+      "parentIds": [
+        "r11-michel-menard-1799",
+        "r11-barbe-poissant"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-barbe-poissant-r11-michel-menard-1799"
+    },
+    {
+      "childId": "r11-genevieve-guerin",
+      "parentIds": [
+        "r11-guerin-louis",
+        "r11-giroux-mf"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-giroux-mf-r11-guerin-louis"
+    },
+    {
+      "childId": "r11-francois-perrier-1812",
+      "parentIds": [
+        "r11-francois-regis-perrier",
+        "r11-mj-lamarre"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-francois-regis-perrier-r11-mj-lamarre"
+    },
+    {
+      "childId": "r11-archange-meny",
+      "parentIds": [
+        "r11-meny-hilaire",
+        "r11-chardonnereau-ma"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-chardonnereau-ma-r11-meny-hilaire"
+    },
+    {
+      "childId": "r11-michel-menard-1799",
+      "parentIds": [
+        "r11-menard-joseph",
+        "r11-bergevin-angelique"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bergevin-angelique-r11-menard-joseph"
+    },
+    {
+      "childId": "r11-barbe-poissant",
+      "parentIds": [
+        "r11-poissant-jacques",
+        "r11-bourdeau-barbe"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bourdeau-barbe-r11-poissant-jacques"
+    },
+    {
+      "childId": "r11-francois-regis-perrier",
+      "parentIds": [
+        "r11-perrier-pierre",
+        "r11-lemieux-mj"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-lemieux-mj-r11-perrier-pierre"
+    },
+    {
+      "childId": "r11-mj-lamarre",
+      "parentIds": [
+        "r11-lamarre-joseph",
+        "r11-gadoua-mj"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-gadoua-mj-r11-lamarre-joseph"
+    },
+    {
+      "childId": "r11-menard-joseph",
+      "parentIds": [
+        "r11-menard-joseph-F",
+        "r11-menard-joseph-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-menard-joseph-F-r11-menard-joseph-M"
+    },
+    {
+      "childId": "r11-bergevin-angelique",
+      "parentIds": [
+        "r11-bergevin-angelique-F",
+        "r11-bergevin-angelique-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bergevin-angelique-F-r11-bergevin-angelique-M"
+    },
+    {
+      "childId": "r11-poissant-jacques",
+      "parentIds": [
+        "r11-poissant-jacques-F",
+        "r11-poissant-jacques-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-poissant-jacques-F-r11-poissant-jacques-M"
+    },
+    {
+      "childId": "r11-bourdeau-barbe",
+      "parentIds": [
+        "r11-bourdeau-barbe-F",
+        "r11-bourdeau-barbe-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bourdeau-barbe-F-r11-bourdeau-barbe-M"
+    },
+    {
+      "childId": "r11-perrier-pierre",
+      "parentIds": [
+        "r11-perrier-pierre-F",
+        "r11-perrier-pierre-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-perrier-pierre-F-r11-perrier-pierre-M"
+    },
+    {
+      "childId": "r11-lemieux-mj",
+      "parentIds": [
+        "r11-lemieux-mj-F",
+        "r11-lemieux-mj-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-lemieux-mj-F-r11-lemieux-mj-M"
+    },
+    {
+      "childId": "r11-lamarre-joseph",
+      "parentIds": [
+        "r11-lamarre-joseph-F",
+        "r11-lamarre-joseph-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-lamarre-joseph-F-r11-lamarre-joseph-M"
+    },
+    {
+      "childId": "r11-gadoua-mj",
+      "parentIds": [
+        "r11-gadoua-mj-F",
+        "r11-gadoua-mj-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-gadoua-mj-F-r11-gadoua-mj-M"
+    },
+    {
+      "childId": "r11-guerin-louis",
+      "parentIds": [
+        "r11-guerin-louis-F",
+        "r11-guerin-louis-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-guerin-louis-F-r11-guerin-louis-M"
+    },
+    {
+      "childId": "r11-giroux-mf",
+      "parentIds": [
+        "r11-giroux-mf-F",
+        "r11-giroux-mf-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-giroux-mf-F-r11-giroux-mf-M"
+    },
+    {
+      "childId": "r11-meny-hilaire",
+      "parentIds": [
+        "r11-meny-hilaire-F",
+        "r11-meny-hilaire-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-meny-hilaire-F-r11-meny-hilaire-M"
+    },
+    {
+      "childId": "r11-chardonnereau-ma",
+      "parentIds": [
+        "r11-chardonnereau-ma-F",
+        "r11-chardonnereau-ma-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-chardonnereau-ma-F-r11-chardonnereau-ma-M"
+    },
+    {
+      "childId": "r11-bergevin-angelique-F",
+      "parentIds": [
+        "r11-bergevin-angelique-F-F",
+        "r11-bergevin-angelique-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bergevin-angelique-F-F-r11-bergevin-angelique-F-M"
+    },
+    {
+      "childId": "r11-bergevin-angelique-M",
+      "parentIds": [
+        "r11-bergevin-angelique-M-F",
+        "r11-bergevin-angelique-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bergevin-angelique-M-F-r11-bergevin-angelique-M-M"
+    },
+    {
+      "childId": "r11-menard-joseph-F",
+      "parentIds": [
+        "r11-maurice-menard",
+        "r11-madeleine-couc"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-madeleine-couc-r11-maurice-menard"
+    },
+    {
+      "childId": "r11-menard-joseph-M",
+      "parentIds": [
+        "r11-menard-joseph-M-F",
+        "r11-menard-joseph-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-menard-joseph-M-F-r11-menard-joseph-M-M"
+    },
+    {
+      "childId": "r11-poissant-jacques-F",
+      "parentIds": [
+        "r11-poissant-jacques-F-F",
+        "r11-poissant-jacques-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-poissant-jacques-F-F-r11-poissant-jacques-F-M"
+    },
+    {
+      "childId": "r11-poissant-jacques-M",
+      "parentIds": [
+        "r11-poissant-jacques-M-F",
+        "r11-poissant-jacques-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-poissant-jacques-M-F-r11-poissant-jacques-M-M"
+    },
+    {
+      "childId": "r11-perrier-pierre-F",
+      "parentIds": [
+        "r11-perrier-pierre-F-F",
+        "r11-perrier-pierre-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-perrier-pierre-F-F-r11-perrier-pierre-F-M"
+    },
+    {
+      "childId": "r11-perrier-pierre-M",
+      "parentIds": [
+        "r11-perrier-pierre-M-F",
+        "r11-perrier-pierre-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-perrier-pierre-M-F-r11-perrier-pierre-M-M"
+    },
+    {
+      "childId": "r11-lemieux-mj-F",
+      "parentIds": [
+        "r11-lemieux-mj-F-F",
+        "r11-lemieux-mj-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-lemieux-mj-F-F-r11-lemieux-mj-F-M"
+    },
+    {
+      "childId": "r11-lemieux-mj-M",
+      "parentIds": [
+        "r11-lemieux-mj-M-F",
+        "r11-lemieux-mj-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-lemieux-mj-M-F-r11-lemieux-mj-M-M"
+    },
+    {
+      "childId": "r11-bourdeau-barbe-F",
+      "parentIds": [
+        "r11-bourdeau-barbe-F-F",
+        "r11-bourdeau-barbe-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bourdeau-barbe-F-F-r11-bourdeau-barbe-F-M"
+    },
+    {
+      "childId": "r11-bourdeau-barbe-M",
+      "parentIds": [
+        "r11-bourdeau-barbe-M-F",
+        "r11-bourdeau-barbe-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bourdeau-barbe-M-F-r11-bourdeau-barbe-M-M"
+    },
+    {
+      "childId": "r11-guerin-louis-F",
+      "parentIds": [
+        "r11-guerin-louis-F-F",
+        "r11-guerin-louis-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-guerin-louis-F-F-r11-guerin-louis-F-M"
+    },
+    {
+      "childId": "r11-guerin-louis-M",
+      "parentIds": [
+        "r11-guerin-louis-M-F"
+      ],
+      "parentRoles": [
+        "father"
+      ],
+      "marriageId": ""
+    },
+    {
+      "childId": "r11-lamarre-joseph-F",
+      "parentIds": [
+        "r11-lamarre-joseph-F-F",
+        "r11-lamarre-joseph-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-lamarre-joseph-F-F-r11-lamarre-joseph-F-M"
+    },
+    {
+      "childId": "r11-lamarre-joseph-M",
+      "parentIds": [
+        "r11-lamarre-joseph-M-F",
+        "r11-lamarre-joseph-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-lamarre-joseph-M-F-r11-lamarre-joseph-M-M"
+    },
+    {
+      "childId": "r11-gadoua-mj-F",
+      "parentIds": [
+        "r11-gadoua-mj-F-F",
+        "r11-gadoua-mj-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-gadoua-mj-F-F-r11-gadoua-mj-F-M"
+    },
+    {
+      "childId": "r11-gadoua-mj-M",
+      "parentIds": [
+        "r11-gadoua-mj-M-F",
+        "r11-gadoua-mj-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-gadoua-mj-M-F-r11-gadoua-mj-M-M"
+    },
+    {
+      "childId": "r11-menard-joseph-M-F",
+      "parentIds": [
+        "r11-menard-joseph-M-F-F",
+        "r11-menard-joseph-M-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-menard-joseph-M-F-F-r11-menard-joseph-M-F-M"
+    },
+    {
+      "childId": "r11-menard-joseph-M-M",
+      "parentIds": [
+        "r11-menard-joseph-M-M-F",
+        "r11-menard-joseph-M-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-menard-joseph-M-M-F-r11-menard-joseph-M-M-M"
+    },
+    {
+      "childId": "r11-poissant-jacques-M-F",
+      "parentIds": [
+        "r11-lemieux-mj-F-F",
+        "r11-lemieux-mj-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-lemieux-mj-F-F-r11-lemieux-mj-F-M"
+    },
+    {
+      "childId": "r11-poissant-jacques-M-M",
+      "parentIds": [
+        "r11-poissant-jacques-M-M-F",
+        "r11-poissant-jacques-M-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-poissant-jacques-M-M-F-r11-poissant-jacques-M-M-M"
+    },
+    {
+      "childId": "r11-bergevin-angelique-M-F",
+      "parentIds": [
+        "r11-bergevin-angelique-M-F-F",
+        "r11-bergevin-angelique-M-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bergevin-angelique-M-F-F-r11-bergevin-angelique-M-F-M"
+    },
+    {
+      "childId": "r11-bergevin-angelique-M-M",
+      "parentIds": [
+        "r11-bergevin-angelique-M-M-F",
+        "r11-bergevin-angelique-M-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bergevin-angelique-M-M-F-r11-bergevin-angelique-M-M-M"
+    },
+    {
+      "childId": "r11-lemieux-mj-M-M",
+      "parentIds": [
+        "r11-lemieux-mj-M-M-F"
+      ],
+      "parentRoles": [
+        "father"
+      ],
+      "marriageId": ""
+    },
+    {
+      "childId": "r11-bourdeau-barbe-F-F",
+      "parentIds": [
+        "r11-bourdeau-barbe-F-F-F",
+        "r11-bourdeau-barbe-F-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bourdeau-barbe-F-F-F-r11-bourdeau-barbe-F-F-M"
+    },
+    {
+      "childId": "r11-bourdeau-barbe-F-M",
+      "parentIds": [
+        "r11-bourdeau-barbe-F-M-F",
+        "r11-bourdeau-barbe-F-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bourdeau-barbe-F-M-F-r11-bourdeau-barbe-F-M-M"
+    },
+    {
+      "childId": "r11-bourdeau-barbe-M-F",
+      "parentIds": [
+        "r11-bourdeau-barbe-M-F-F",
+        "r11-bourdeau-barbe-M-F-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bourdeau-barbe-M-F-F-r11-bourdeau-barbe-M-F-M"
+    },
+    {
+      "childId": "r11-bourdeau-barbe-M-M",
+      "parentIds": [
+        "r11-bourdeau-barbe-M-M-F",
+        "r11-bourdeau-barbe-M-M-M"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-bourdeau-barbe-M-M-F-r11-bourdeau-barbe-M-M-M"
+    },
+    {
+      "childId": "r11-madeleine-couc",
+      "parentIds": [
+        "r11-pierre-couc",
+        "r11-marie-miteouamigoukoue"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-marie-miteouamigoukoue-r11-pierre-couc"
+    },
+    {
+      "childId": "obit-lea-neveux",
+      "parentIds": [
+        "r11-louis-menard-1830",
+        "r11-martine-perrier-1827"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r11-louis-menard-1830-r11-martine-perrier-1827"
     }
   ]
 }

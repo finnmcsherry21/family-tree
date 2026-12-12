@@ -21,6 +21,7 @@ test("a birthplace is read as the country or region it names", () => {
   assert.equal(originFromPlace("Belfast, Northern Ireland"), "Ireland");
   assert.equal(originFromPlace("Taunton, Bristol County, Massachusetts, USA"), "United States");
   assert.equal(originFromPlace("Mohawk River valley, New York (then New England frontier), USA"), "United States");
+  assert.equal(originFromPlace("Algonquin territory (Trois-Rivières region), Quebec, Canada"), "Algonquin");
   assert.equal(originFromPlace(""), "Undocumented");
   assert.equal(colorForOrigin("Ireland"), "#10b981");
   assert.equal(colorForOrigin("Québec / French"), "#38bdf8");
@@ -29,6 +30,7 @@ test("a birthplace is read as the country or region it names", () => {
   assert.equal(colorForOrigin("Britain"), "#a78bfa");
   assert.equal(colorForOrigin("Canada"), "#14b8a6");
   assert.equal(colorForOrigin("Germany"), "#fb923c");
+  assert.equal(colorForOrigin("Algonquin"), "#c026d3");
 });
 
 test("recorded parents split the chart, and a single recorded parent carries the line", () => {
@@ -91,6 +93,7 @@ test("Finn's chart shows known origins only, scaled to the full ring", () => {
   assert.ok(labels.includes("United States"));
   assert.ok(labels.includes("France"));
   assert.ok(labels.includes("Germany"));
+  assert.ok(labels.includes("Algonquin"));
   const germany = result.slices.find((slice) => slice.label === "Germany");
   assert.ok(germany.share > 0 && germany.percent < 0.1);
   const pierre = ancestryBreakdown(family, "r4-desjardins-105");
