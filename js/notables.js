@@ -5,6 +5,7 @@ export const NOTABLE_GROUPS = [
   { id: "renaissance", label: "Renaissance Printers" },
   { id: "new-france", label: "Pioneers & New France" },
   { id: "military", label: "Military" },
+  { id: "frontier", label: "Frontier" },
   { id: "modern", label: "Modern" },
 ];
 

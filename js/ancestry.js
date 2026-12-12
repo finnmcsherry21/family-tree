@@ -15,6 +15,7 @@ export const ORIGIN_COLORS = {
   Canada: "#14b8a6",
   Germany: "#fb923c",
   Algonquin: "#c026d3",
+  Belgium: "#6366f1",
 };
 
 const FALLBACK_COLORS = ["#8d8494", "#7d8b86", "#9a9084", "#6e7d8a"];
@@ -36,7 +37,8 @@ export function originFromPlace(place) {
   if (/\b(ireland|northern ireland|antrim|armagh|fermanagh|tyrone|donegal|galway|kerry|limerick|mayo|clare|kilkenny|tipperary|meath|kildare|wicklow|sligo|leitrim|roscommon|cavan|monaghan|offaly|laois|westmeath|longford|carlow|cork|wexford|dublin|derry|londonderry)\b/.test(value)) return "Ireland";
   if (/\bunited states\b|\busa\b|\bu\.s\./.test(value) || US_STATE.test(value)) return "United States";
   if (/\bengland\b|\bbritain\b|\bscotland\b|\bwales\b|united kingdom|\buk\b/.test(value) && !/new england/.test(value)) return "Britain";
-  if (/\bgermany\b|\bgerman\b|\bprussia\b|\bbavaria\b/.test(value)) return "Germany";
+  if (/\bgermany\b|\bgerman\b|\bprussia\b|\bbavaria\b|\bpalatinate\b/.test(value)) return "Germany";
+  if (/\bbelgium\b|\bflanders\b/.test(value)) return "Belgium";
   if (/\bcanada\b|\bontario\b/.test(value)) return "Canada";
   const last = text.split(",").map((part) => part.trim()).filter(Boolean).pop();
   return last || "Other";

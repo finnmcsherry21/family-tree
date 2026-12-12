@@ -548,7 +548,7 @@ export const family = {
       "birthDate": "1890-07-06",
       "deathDate": "1978-04-13",
       "confirmed": true,
-      "notes": "Rev., ordained United Methodist minister for 37 years (Pacific Northwest Conference); WWI Army veteran. Died in Bellingham, Washington, aged 87. Buried at Greenacres Memorial Park, Ferndale. Kansas United Methodist Archives (Baker University) holds a pastor file for Ben H. Davis, \"b. July 6, 1890\". VA veterans' records document WWI U.S. Army service from 6 Jun 1917 to 16 Jun 1919.",
+      "notes": "Rev., ordained United Methodist minister for 37 years (Pacific Northwest Conference); WWI Army veteran. Died in Bellingham, Washington, aged 87. Buried at Greenacres Memorial Park, Ferndale. Kansas United Methodist Archives (Baker University) holds a pastor file for Ben H. Davis, \"b. July 6, 1890\". VA veterans' records document WWI U.S. Army service from 6 Jun 1917 to 16 Jun 1919. Round 12: Find a Grave gives birth in Kansas and parents Calvin Davis and Amelia Gee (names only; no memorials or records for them found yet). Married Olive Smith 27 Jan 1920 in Lewis, Kansas.",
       "links": [
         {
           "type": "source",
@@ -559,12 +559,17 @@ export const family = {
           "type": "source",
           "label": "Kansas United Methodist Archives – Ben H. Davis",
           "url": "https://bakeruarchives.libraryhost.com/repositories/2/resources/2156"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave – Rev Benjamin H Davis",
+          "url": "https://www.findagrave.com/memorial/94921768"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Kansas, USA",
+      "birthplaceLat": 38.5,
+      "birthplaceLon": -98,
+      "birthplacePrecision": "state"
     },
     {
       "id": "fe-TKBXR",
@@ -576,12 +581,17 @@ export const family = {
       "birthDate": "1900-06-12",
       "deathDate": "1993-02-04",
       "confirmed": true,
-      "notes": "Born in Pearl, Oklahoma. Died in Bellingham, Washington, aged 92. Buried at Greenacres Memorial Park, Ferndale.",
+      "notes": "Born in Pearl, Oklahoma. Died in Bellingham, Washington, aged 92. Buried at Greenacres Memorial Park, Ferndale. Round 12: Find a Grave gives Woodward County, OK; obituary: daughter of Harry and Etta (Miller) Smith; married Ben Davis 27 Jan 1920, Lewis, Kansas; sister Mae Spence of Greensburg, KS.",
       "links": [
         {
           "type": "source",
           "label": "Obituary (Bellingham Herald, 1993)",
           "url": "https://usgenwebsites.org/WAWhatcom/wgsobits/deathsDavis.htm"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave – Olive Georgia Smith Davis",
+          "url": "https://www.findagrave.com/memorial/94922465"
         }
       ],
       "birthplace": "Pearl, Oklahoma, USA",
@@ -747,7 +757,7 @@ export const family = {
       "birthDate": "1916-02-13",
       "deathDate": "1995-12-04",
       "confirmed": true,
-      "notes": "Born in Oklahoma; her SSA record gives both McAlester and Stuart (Hughes County) as birthplace. Daughter of Eddie E. Edwards and Emma E. Henley. Also recorded as Irene Edwards Butler. Last residence ZIP 95966 (Oroville, CA).",
+      "notes": "Born in Oklahoma; her SSA record gives both McAlester and Stuart (Hughes County) as birthplace. Daughter of Eddie E. Edwards and Emma E. Henley. Also recorded as Irene Edwards Butler. Last residence ZIP 95966 (Oroville, CA). Round 12: Find a Grave gives born 14 Feb 1916 Oklahoma City and died 4 Jan 1996 Oroville (the SSA dates, 13 Feb 1916 and 4 Dec 1995, are kept); parents Edwin Everette Edwards and Emma Ellen Henley.",
       "links": [
         {
           "type": "source",
@@ -758,6 +768,11 @@ export const family = {
           "type": "source",
           "label": "SSA NUMIDENT (SortedByName) – Irene Cleo Ronsse",
           "url": "https://sortedbyname.com/letter_r/ronsse/index_1.html"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave – Irene Cleo Edwards Ronsse",
+          "url": "https://www.findagrave.com/memorial/95119034"
         }
       ],
       "birthplace": "Oklahoma, USA (record gives both McAlester and Stuart, Hughes County)",
@@ -2173,7 +2188,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
+      "notes": "Round 12: named as Harry E Smith on Olive's Find a Grave memorial. Dates not found.",
       "links": [
         {
           "type": "source",
@@ -2196,7 +2211,7 @@ export const family = {
       "birthDate": "",
       "deathDate": "",
       "confirmed": true,
-      "notes": "",
+      "notes": "Round 12: named as Etta L Miller on Olive's Find a Grave memorial. Dates not found.",
       "links": [
         {
           "type": "source",
@@ -2504,10 +2519,10 @@ export const family = {
       "displayName": "Peter H. Ronsse Sr.",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1872-09-21",
+      "deathDate": "1949-10-17",
       "confirmed": true,
-      "notes": "Bangor, then Butte County, California. Round 6: named as Peter H. Ronsse (father) in the SSA NUMIDENT of Peter Harry Ronsse Jr. (b. 24 Mar 1916, Bangor, CA). No NUMIDENT, grave or census extract for Peter Sr. himself was found.",
+      "notes": "Bangor, then Butte County, California. Round 6: named as Peter H. Ronsse (father) in the SSA NUMIDENT of Peter Harry Ronsse Jr. (b. 24 Mar 1916, Bangor, CA). No NUMIDENT, grave or census extract for Peter Sr. himself was found. Round 12: Find a Grave gives born 21 Sep 1872 Troy, NY; died 17 Oct 1949 Oroville, CA; buried Bangor Cemetery; son of Leonard Francois Ronsse and Mary Cecilia Vanderputer.",
       "links": [
         {
           "type": "source",
@@ -2518,12 +2533,17 @@ export const family = {
           "type": "source",
           "label": "SortedByName – Ronsse (SSA NUMIDENT)",
           "url": "https://sortedbyname.com/letter_r/ronsse/index_2.html"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave – Peter Henry Ronsse",
+          "url": "https://www.findagrave.com/memorial/42918606"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Troy, Rensselaer County, New York, USA",
+      "birthplaceLat": 42.7284,
+      "birthplaceLon": -73.6918,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-emily-ronsse",
@@ -2532,10 +2552,10 @@ export const family = {
       "displayName": "Emily R. Ronsse",
       "birthSurname": "Rotterdam",
       "sex": "female",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1881-12-25",
+      "deathDate": "1959-01-13",
       "confirmed": true,
-      "notes": "Butte County, California. Round 6: maiden name Rotterdam (Emily R. Rotterdam) per her son's SSA NUMIDENT.",
+      "notes": "Butte County, California. Round 6: maiden name Rotterdam (Emily R. Rotterdam) per her son's SSA NUMIDENT. Round 12: Find a Grave gives born 25 Dec 1881 Erie, Michigan; died 13 Jan 1959 Oroville; daughter of John G. Rotterdam and Paulina Brinkman.",
       "links": [
         {
           "type": "source",
@@ -2551,12 +2571,17 @@ export const family = {
           "type": "source",
           "label": "SortedByName – Rotterdam (SSA NUMIDENT)",
           "url": "https://sortedbyname.com/letter_r/rotterdam.html"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave – Emaline Rose \"Emily\" Rotterdam Ronsse",
+          "url": "https://www.findagrave.com/memorial/209891456"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Erie, Monroe County, Michigan, USA",
+      "birthplaceLat": 41.785,
+      "birthplaceLon": -83.52,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-eddie-edwards",
@@ -2565,21 +2590,26 @@ export const family = {
       "displayName": "Eddie E. Edwards",
       "birthSurname": "",
       "sex": "male",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1859-01-22",
+      "deathDate": "1952-08-18",
       "confirmed": true,
-      "notes": "Probably McAlester, Oklahoma.",
+      "notes": "Probably McAlester, Oklahoma. Round 12: Find a Grave gives born 22 Jan 1859 Lancaster, MO; died 18 Aug 1952 Muskogee, OK; married Emma Henley 1896; son of John Morris Edwards and Mary Elizabeth Brown.",
       "links": [
         {
           "type": "source",
           "label": "SS records",
           "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave – Edwin Everette Edwards",
+          "url": "https://www.findagrave.com/memorial/89086854"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Lancaster, Schuyler County, Missouri, USA",
+      "birthplaceLat": 40.5206,
+      "birthplaceLon": -92.5277,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-emma-edwards",
@@ -2588,21 +2618,26 @@ export const family = {
       "displayName": "Emma E. Edwards",
       "birthSurname": "Henley",
       "sex": "female",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1881-01-28",
+      "deathDate": "1960-02-09",
       "confirmed": true,
-      "notes": "",
+      "notes": "Round 12: Find a Grave gives born 28 Jan 1881 Corinth, MS; died 9 Feb 1960 Muskogee, OK; daughter of John Gains Henley and Amanda Jane Hamman.",
       "links": [
         {
           "type": "source",
           "label": "SS records",
           "url": "https://sortedbyname.com/letter_r/ronsse.html"
+        },
+        {
+          "type": "source",
+          "label": "Find a Grave – Emma Ellen Henley Edwards",
+          "url": "https://www.findagrave.com/memorial/89086855"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Corinth, Alcorn County, Mississippi, USA",
+      "birthplaceLat": 34.9343,
+      "birthplaceLon": -88.5223,
+      "birthplacePrecision": "city"
     },
     {
       "id": "obit-phil-boyd",
@@ -12455,6 +12490,815 @@ export const family = {
       "birthplaceLat": 46.343,
       "birthplaceLon": -72.543,
       "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-leonard-ronsse",
+      "firstName": "Leonard Francois",
+      "lastName": "Ronsse",
+      "displayName": "Leonard Francois Ronsse",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1839-11-23",
+      "deathDate": "1928-02-08",
+      "confirmed": true,
+      "notes": "Belgian immigrant born in Ronse (Renaix), East Flanders, the town his surname comes from. Died Watsonville, Santa Cruz Co., California; buried Valley Catholic Cemetery. Father of Peter Henry Ronsse.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Leonard Francois Ronsse",
+          "url": "https://www.findagrave.com/memorial/207228258"
+        }
+      ],
+      "birthplace": "Ronse, East Flanders, Belgium",
+      "birthplaceLat": 50.7464,
+      "birthplaceLon": 3.6004,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-mary-vanderputer",
+      "firstName": "Mary Cecilia",
+      "lastName": "Vanderputer",
+      "displayName": "Mary Cecilia Vanderputer",
+      "birthSurname": "Vanderputer",
+      "sex": "female",
+      "birthDate": "1833-12-26",
+      "deathDate": "1913-11-20",
+      "confirmed": true,
+      "notes": "Born in Belgium; died Watsonville, California. Wife of Leonard Francois Ronsse; mother of Peter Henry Ronsse.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Mary Cecilia Vanderputer Ronsse",
+          "url": "https://www.findagrave.com/memorial/207227352"
+        }
+      ],
+      "birthplace": "Belgium",
+      "birthplaceLat": 50.64,
+      "birthplaceLon": 4.67,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r12-john-rotterdam",
+      "firstName": "John G.",
+      "lastName": "Rotterdam",
+      "displayName": "John G. Rotterdam",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1836-06-20",
+      "deathDate": "1910-09-09",
+      "confirmed": true,
+      "notes": "German immigrant (arrived 1856), living in Ohio 1859; Union Civil War veteran, Co. H, 125th Ohio Infantry. Married Paulina Brinkman 21 Aug 1866, Toledo, Lucas Co., Ohio; in Michigan 1877–1910. Died La Salle, Monroe Co., Michigan.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – John G. Rotterdam",
+          "url": "https://www.findagrave.com/memorial/49606560"
+        }
+      ],
+      "birthplace": "Germany",
+      "birthplaceLat": 51.17,
+      "birthplaceLon": 10.45,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r12-paulina-brinkman",
+      "firstName": "Paulina Appolina",
+      "lastName": "Brinkman",
+      "displayName": "Paulina Appolina Brinkman",
+      "birthSurname": "Brinkman",
+      "sex": "female",
+      "birthDate": "1844-06",
+      "deathDate": "1923-03-27",
+      "confirmed": true,
+      "notes": "Born June 1844 in New York; daughter of Herman Brinkman and Elizabeth Berger (per memorial). Died La Salle, Monroe Co., Michigan; buried St. Joseph Cemetery, Erie.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Paulina Appolina Brinkman Rotterdam",
+          "url": "https://www.findagrave.com/memorial/210037925"
+        }
+      ],
+      "birthplace": "New York, USA",
+      "birthplaceLat": 42.9,
+      "birthplaceLon": -75.5,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r12-john-morris-edwards",
+      "firstName": "John Morris",
+      "lastName": "Edwards",
+      "displayName": "John Morris Edwards",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1835-07-06",
+      "deathDate": "1907-08-25",
+      "confirmed": true,
+      "notes": "Died Bartholomew Co., Indiana. Father of Edwin Everette Edwards (b. 1859 Lancaster, Missouri).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – John Morris Edwards",
+          "url": "https://www.findagrave.com/memorial/26198058"
+        }
+      ],
+      "birthplace": "Rochester, Fulton County, Indiana, USA",
+      "birthplaceLat": 41.0645,
+      "birthplaceLon": -86.2158,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-mary-elizabeth-brown",
+      "firstName": "Mary Elizabeth",
+      "lastName": "Brown",
+      "displayName": "Mary Elizabeth Brown",
+      "birthSurname": "Brown",
+      "sex": "female",
+      "birthDate": "1838-06-23",
+      "deathDate": "1865-04-04",
+      "confirmed": true,
+      "notes": "First wife of John Morris Edwards; mother of Edwin Everette Edwards. Her Brown/Hartzog/Callaway line descends from the Boone family.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Mary Elizabeth Brown Edwards",
+          "url": "https://www.findagrave.com/memorial/45845907"
+        }
+      ],
+      "birthplace": "Tennessee, USA",
+      "birthplaceLat": 35.86,
+      "birthplaceLon": -86.35,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r12-benjamin-f-brown",
+      "firstName": "Benjamin F.",
+      "lastName": "Brown",
+      "displayName": "Benjamin F. Brown",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1804-05-22",
+      "deathDate": "1861-08-16",
+      "confirmed": true,
+      "notes": "Died Schuyler Co., Missouri.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Benjamin F Brown",
+          "url": "https://www.findagrave.com/memorial/37145844"
+        }
+      ],
+      "birthplace": "Mecklenburg County, North Carolina, USA",
+      "birthplaceLat": 35.25,
+      "birthplaceLon": -80.83,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r12-charlotte-hartzog",
+      "firstName": "Charlotte",
+      "lastName": "Hartzog",
+      "displayName": "Charlotte Hartzog",
+      "birthSurname": "Hartzog",
+      "sex": "female",
+      "birthDate": "1811-11-04",
+      "deathDate": "1889-02-09",
+      "confirmed": true,
+      "notes": "Died Dade Co., Missouri. Daughter of David Hartzog and Elizabeth Callaway (Find a Grave and WikiTree agree).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Charlotte Hartzog Brown",
+          "url": "https://www.findagrave.com/memorial/37145993"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – mother Elizabeth Callaway lists daughter Charlotte (Hartzog) Brown",
+          "url": "https://www.wikitree.com/wiki/Callaway-392"
+        }
+      ],
+      "birthplace": "North Carolina, USA",
+      "birthplaceLat": 35.6,
+      "birthplaceLon": -79.4,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r12-david-hartzog",
+      "firstName": "David",
+      "lastName": "Hartzog",
+      "displayName": "David Hartzog",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1785-06-15",
+      "deathDate": "1833-12-28",
+      "confirmed": true,
+      "notes": "Died West Jefferson, Ashe Co., North Carolina.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – David Winston Hartzog",
+          "url": "https://www.findagrave.com/memorial/90536520"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – wife Elizabeth Callaway",
+          "url": "https://www.wikitree.com/wiki/Callaway-392"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r12-elizabeth-callaway",
+      "firstName": "Elizabeth",
+      "lastName": "Callaway",
+      "displayName": "Elizabeth Callaway",
+      "birthSurname": "Callaway",
+      "sex": "female",
+      "birthDate": "1790-09-09",
+      "deathDate": "1864-05-04",
+      "confirmed": true,
+      "notes": "Died West Jefferson, Ashe Co., NC. WikiTree cites the 1850 U.S. Census.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Elizabeth Calloway Hartzog",
+          "url": "https://www.findagrave.com/memorial/90536565"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Elizabeth Callaway (1790–1864)",
+          "url": "https://www.wikitree.com/wiki/Callaway-392"
+        }
+      ],
+      "birthplace": "Ashe County, North Carolina, USA",
+      "birthplaceLat": 36.43,
+      "birthplaceLon": -81.5,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r12-elijah-callaway",
+      "firstName": "Elijah",
+      "lastName": "Callaway",
+      "displayName": "Elijah Callaway",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1769-10-12",
+      "deathDate": "1847-03-03",
+      "confirmed": true,
+      "notes": "Early Ashe County, North Carolina settler; died Ashe Co. His own parentage is disputed (Find a Grave: Capt. Thomas Calloway Sr., b. 1711; WikiTree: Thomas Calloway Jr., b. 1757), so it is left open.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Elijah Calloway",
+          "url": "https://www.findagrave.com/memorial/43291888"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – father of Elizabeth Callaway",
+          "url": "https://www.wikitree.com/wiki/Callaway-392"
+        }
+      ],
+      "birthplace": "Bedford County, Virginia, USA",
+      "birthplaceLat": 37.31,
+      "birthplaceLon": -79.52,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r12-mary-cutbirth",
+      "firstName": "Mary Jane",
+      "lastName": "Cutbirth",
+      "displayName": "Mary Jane Cutbirth",
+      "birthSurname": "Cutbirth",
+      "sex": "female",
+      "birthDate": "1772",
+      "deathDate": "1843-12-17",
+      "confirmed": true,
+      "notes": "Born c. 1770–1772 (Find a Grave 1770; WikiTree 10 Oct 1772, Rowan Co., NC Colony). Died Ashe Co., NC. Granddaughter of Sarah (Boone) Wilcoxson, Daniel Boone's sister.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Mary Jane Cutbirth Calloway",
+          "url": "https://www.findagrave.com/memorial/43291977"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – mother of Elizabeth Callaway",
+          "url": "https://www.wikitree.com/wiki/Callaway-392"
+        }
+      ],
+      "birthplace": "Rowan County, North Carolina, USA",
+      "birthplaceLat": 35.64,
+      "birthplaceLon": -80.52,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r12-benjamin-cutbirth",
+      "firstName": "Benjamin",
+      "lastName": "Cutbirth",
+      "displayName": "Benjamin Cutbirth",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1740",
+      "deathDate": "1817",
+      "confirmed": true,
+      "notes": "\"Big Ben\" Cutbirth, a long hunter and frontiersman who married Daniel Boone's niece. Died Maury Co., Tennessee.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Benjamin \"Big Ben\" Cutbirth",
+          "url": "https://www.findagrave.com/memorial/28299200"
+        }
+      ],
+      "birthplace": "Pennsylvania, USA",
+      "birthplaceLat": 40.9,
+      "birthplaceLon": -77.8,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r12-elizabeth-wilcoxson",
+      "firstName": "Elizabeth",
+      "lastName": "Wilcoxson",
+      "displayName": "Elizabeth Wilcoxson",
+      "birthSurname": "Wilcoxson",
+      "sex": "female",
+      "birthDate": "1743-03-17",
+      "deathDate": "1819",
+      "confirmed": true,
+      "notes": "\"Betsy\". Daughter of John Wilcoxson and Sarah Boone, and niece of Daniel Boone. Died Maury Co., Tennessee.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Elizabeth \"Betsy\" Wilcoxson Cutbirth",
+          "url": "https://www.findagrave.com/memorial/28299279"
+        }
+      ],
+      "birthplace": "Bucks County, Pennsylvania, USA",
+      "birthplaceLat": 40.34,
+      "birthplaceLon": -75.13,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r12-john-wilcoxson",
+      "firstName": "John",
+      "lastName": "Wilcoxson",
+      "displayName": "John Wilcoxson",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1720-09-06",
+      "deathDate": "1798-02-26",
+      "confirmed": true,
+      "notes": "Married Sarah Boone, eldest daughter of Squire Boone, on 29 May 1742 in Exeter, Berks Co., PA. Died Rowan Co., NC.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – John Wilcoxson Sr",
+          "url": "https://www.findagrave.com/memorial/39781779"
+        }
+      ],
+      "birthplace": "Berks County, Pennsylvania, USA",
+      "birthplaceLat": 40.42,
+      "birthplaceLon": -75.93,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r12-sarah-boone",
+      "firstName": "Sarah",
+      "lastName": "Boone",
+      "displayName": "Sarah Boone",
+      "birthSurname": "Boone",
+      "sex": "female",
+      "birthDate": "1724-06-07",
+      "deathDate": "1815-07-18",
+      "confirmed": true,
+      "notes": "Eldest daughter of Squire Boone Sr. and Sarah Morgan, and older sister of frontiersman Daniel Boone. Died Madison Co., Kentucky.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Sarah Boone Wilcoxson",
+          "url": "https://www.findagrave.com/memorial/39781990"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Squire Boone Sr. lists daughter Sarah (Boone) Wilcoxson",
+          "url": "https://www.wikitree.com/wiki/Boone-32"
+        }
+      ],
+      "birthplace": "New Britain, Bucks County, Pennsylvania, USA",
+      "birthplaceLat": 40.299,
+      "birthplaceLon": -75.18,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-squire-boone",
+      "firstName": "Squire",
+      "lastName": "Boone",
+      "displayName": "Squire Boone",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1696-11-25",
+      "deathDate": "1765-01-02",
+      "confirmed": true,
+      "notes": "English Quaker immigrant to Pennsylvania who moved to the Yadkin Valley in North Carolina; father of Daniel Boone. Married Sarah Morgan 23 Sep 1720 at Gwynedd Meeting, PA. Died Salisbury, Rowan Co., NC.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Squire Boone",
+          "url": "https://www.findagrave.com/memorial/8318855"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Squire Boone Sr. (1696–1765)",
+          "url": "https://www.wikitree.com/wiki/Boone-32"
+        }
+      ],
+      "birthplace": "Bradninch, Devon, England",
+      "birthplaceLat": 50.8277,
+      "birthplaceLon": -3.4231,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-sarah-morgan",
+      "firstName": "Sarah",
+      "lastName": "Morgan",
+      "displayName": "Sarah Morgan",
+      "birthSurname": "Morgan",
+      "sex": "female",
+      "birthDate": "1700-09-23",
+      "deathDate": "1777-01-01",
+      "confirmed": true,
+      "notes": "Welsh Quaker family; mother of Daniel Boone. Died Mocksville, Davie Co., NC.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Sarah Morgan Boone",
+          "url": "https://www.findagrave.com/memorial/8117559"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – wife of Squire Boone Sr.",
+          "url": "https://www.wikitree.com/wiki/Boone-32"
+        }
+      ],
+      "birthplace": "Gwynedd, Montgomery County, Pennsylvania, USA",
+      "birthplaceLat": 40.215,
+      "birthplaceLon": -75.28,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-george-boone-iii",
+      "firstName": "George",
+      "lastName": "Boone III",
+      "displayName": "George Boone III",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1666",
+      "deathDate": "1744-07-27",
+      "confirmed": true,
+      "notes": "Baptized before 19 Mar 1666. Weaver who brought the Boone family from Devon to Pennsylvania in 1717; grandfather of Daniel Boone. Died in Berks Co., Pennsylvania.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – father of Squire Boone Sr.",
+          "url": "https://www.wikitree.com/wiki/Boone-32"
+        }
+      ],
+      "birthplace": "Stoke Canon, Devon, England",
+      "birthplaceLat": 50.763,
+      "birthplaceLon": -3.513,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-mary-maugridge",
+      "firstName": "Mary",
+      "lastName": "Maugridge",
+      "displayName": "Mary Maugridge",
+      "birthSurname": "Maugridge",
+      "sex": "female",
+      "birthDate": "1669",
+      "deathDate": "1740-04-02",
+      "confirmed": true,
+      "notes": "Born 1669 in Bradninch (Find a Grave gives 23 Sep; WikiTree gives 23 Dec). Died Berks Co., Pennsylvania. Her mother is recorded as Mary Milton. Claims that this Mary Milton was a daughter of the poet John Milton are wrong and were not used.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Mary Maugridge Boone",
+          "url": "https://www.findagrave.com/memorial/7232441"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – mother of Squire Boone Sr.",
+          "url": "https://www.wikitree.com/wiki/Boone-32"
+        }
+      ],
+      "birthplace": "Bradninch, Devon, England",
+      "birthplaceLat": 50.8277,
+      "birthplaceLon": -3.4231,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-george-boon",
+      "firstName": "George",
+      "lastName": "Boon",
+      "displayName": "George Boon",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1636",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born c. 1636. Blacksmith of Stoke Canon, Devon; died before 31 May 1696 at Exeter, Devon. Great-grandfather of Daniel Boone.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – grandfather of Squire Boone Sr.",
+          "url": "https://www.wikitree.com/wiki/Boone-32"
+        }
+      ],
+      "birthplace": "Devon, England",
+      "birthplaceLat": 50.72,
+      "birthplaceLon": -3.53,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r12-sarah-uppey",
+      "firstName": "Sarah",
+      "lastName": "Uppey",
+      "displayName": "Sarah Uppey",
+      "birthSurname": "Uppey",
+      "sex": "female",
+      "birthDate": "1628",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Wife of George Boon. Born about 1628, she is the oldest verified ancestor found on Kelli's side. Died before 5 Feb 1709.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – grandmother of Squire Boone Sr.",
+          "url": "https://www.wikitree.com/wiki/Boone-32"
+        }
+      ],
+      "birthplace": "Devon, England",
+      "birthplaceLat": 50.72,
+      "birthplaceLon": -3.53,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r12-john-maugridge",
+      "firstName": "John",
+      "lastName": "Maugridge",
+      "displayName": "John Maugridge",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1630-09-11",
+      "deathDate": "1700-11",
+      "confirmed": true,
+      "notes": "Of Bradninch, Devon. Born 11 Sep 1630, the oldest exact date on Kelli's side.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – John Maugridge",
+          "url": "https://www.findagrave.com/memorial/86511318"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – maternal grandfather of Squire Boone Sr.",
+          "url": "https://www.wikitree.com/wiki/Boone-32"
+        }
+      ],
+      "birthplace": "Bradninch, Devon, England",
+      "birthplaceLat": 50.8277,
+      "birthplaceLon": -3.4231,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r12-edward-morgan",
+      "firstName": "Edward",
+      "lastName": "Morgan",
+      "displayName": "Edward Morgan",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1660",
+      "deathDate": "1734",
+      "confirmed": true,
+      "notes": "Welsh Quaker who settled Gwynedd, Pennsylvania, in 1708 (Morgan Log House); maternal grandfather of Daniel Boone.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Edward Morgan",
+          "url": "https://www.findagrave.com/memorial/59096959"
+        }
+      ],
+      "birthplace": "Wales",
+      "birthplaceLat": 52.13,
+      "birthplaceLon": -3.78,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r12-elizabeth-jarman",
+      "firstName": "Elizabeth Margaret",
+      "lastName": "Jarman",
+      "displayName": "Elizabeth Margaret Jarman",
+      "birthSurname": "Jarman",
+      "sex": "female",
+      "birthDate": "",
+      "deathDate": "1731-06-09",
+      "confirmed": true,
+      "notes": "Wife of Edward Morgan; mother of Sarah (Morgan) Boone. Died in Pennsylvania.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Elizabeth Margaret Jarman Morgan",
+          "url": "https://www.findagrave.com/memorial/59097005"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r12-john-jarman",
+      "firstName": "John",
+      "lastName": "Jarman",
+      "displayName": "John Jarman",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1654-10-05",
+      "deathDate": "1698-02-14",
+      "confirmed": true,
+      "notes": "Welsh Quaker immigrant; died Radnor, Delaware Co., PA. The parent link rests on Find a Grave only.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – John Jarman",
+          "url": "https://www.findagrave.com/memorial/119024443"
+        }
+      ],
+      "birthplace": "Wales",
+      "birthplaceLat": 52.13,
+      "birthplaceLon": -3.78,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r12-margaret-jarman",
+      "firstName": "Margaret",
+      "lastName": "Jarman",
+      "displayName": "Margaret Jarman",
+      "birthSurname": "Jarman",
+      "sex": "female",
+      "birthDate": "1658-07-02",
+      "deathDate": "1740-12-26",
+      "confirmed": true,
+      "notes": "Died Radnor, Delaware Co., PA. The parent link rests on Find a Grave only.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Margaret Jarman",
+          "url": "https://www.findagrave.com/memorial/119024594"
+        }
+      ],
+      "birthplace": "Wales",
+      "birthplaceLat": 52.13,
+      "birthplaceLon": -3.78,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r12-john-gains-henley",
+      "firstName": "John Gains",
+      "lastName": "Henley",
+      "displayName": "John Gains Henley",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1851-05",
+      "deathDate": "1906-06-29",
+      "confirmed": true,
+      "notes": "Died Sherman, Grayson Co., Texas. Father of Emma Ellen (Henley) Edwards.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – John Gains Henley",
+          "url": "https://www.findagrave.com/memorial/134539155"
+        }
+      ],
+      "birthplace": "Mississippi, USA",
+      "birthplaceLat": 32.7,
+      "birthplaceLon": -89.7,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r12-amanda-hamman",
+      "firstName": "Amanda Jane",
+      "lastName": "Hamman",
+      "displayName": "Amanda Jane Hamman",
+      "birthSurname": "Hamman",
+      "sex": "female",
+      "birthDate": "1852-01-25",
+      "deathDate": "1940-12-30",
+      "confirmed": true,
+      "notes": "Died Sherman, Grayson Co., Texas.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Amanda Jane Hamman Henley",
+          "url": "https://www.findagrave.com/memorial/10560442"
+        }
+      ],
+      "birthplace": "Tishomingo County, Mississippi, USA",
+      "birthplaceLat": 34.74,
+      "birthplaceLon": -88.23,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r12-phillip-hamman-jr",
+      "firstName": "Phillip",
+      "lastName": "Hamman Jr.",
+      "displayName": "Phillip Hamman Jr.",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1801-08-24",
+      "deathDate": "1871-06-21",
+      "confirmed": true,
+      "notes": "Lived and died in what is now Alcorn Co. (then Tishomingo Co.), Mississippi.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Phillip Hamman Jr",
+          "url": "https://www.findagrave.com/memorial/21908552"
+        }
+      ],
+      "birthplace": "Montgomery County, Kentucky, USA",
+      "birthplaceLat": 38.03,
+      "birthplaceLon": -83.91,
+      "birthplacePrecision": "county"
+    },
+    {
+      "id": "r12-polly-lewallen",
+      "firstName": "Mary Ann \"Polly\"",
+      "lastName": "Lewallen",
+      "displayName": "Mary Ann \"Polly\" Lewallen",
+      "birthSurname": "Lewallen",
+      "sex": "female",
+      "birthDate": "1817",
+      "deathDate": "1903-12-17",
+      "confirmed": true,
+      "notes": "Died Hightown, Alcorn Co., Mississippi.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Mary Ann \"Polly\" Lewallen Hamman",
+          "url": "https://www.findagrave.com/memorial/21908635"
+        }
+      ],
+      "birthplace": "Alabama, USA",
+      "birthplaceLat": 32.8,
+      "birthplaceLon": -86.8,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r12-phillip-hamman-sr",
+      "firstName": "Phillip",
+      "lastName": "Hamman",
+      "displayName": "Phillip Hamman",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1750",
+      "deathDate": "1832",
+      "confirmed": true,
+      "notes": "Born in the Palatinate. Fought at Point Pleasant (Dunmore's War, 10 Oct 1774); later a soldier and scout of the 12th Virginia line in the Revolution. Died Jackson Co., Alabama. The link to Phillip Jr. rests on Find a Grave family links.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Phillip Hamman",
+          "url": "https://www.findagrave.com/memorial/25251543"
+        }
+      ],
+      "birthplace": "Palatinate, Germany",
+      "birthplaceLat": 49.4,
+      "birthplaceLon": 8,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r12-christina-cook",
+      "firstName": "Christina",
+      "lastName": "Cook",
+      "displayName": "Christina Cook",
+      "birthSurname": "Cook",
+      "sex": "female",
+      "birthDate": "1763",
+      "deathDate": "1842-01-28",
+      "confirmed": true,
+      "notes": "Died Valley Head, DeKalb Co., Alabama.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Find a Grave – Christina Cook Hamman",
+          "url": "https://www.findagrave.com/memorial/25251587"
+        }
+      ],
+      "birthplace": "York County, Pennsylvania, USA",
+      "birthplaceLat": 39.92,
+      "birthplaceLon": -76.73,
+      "birthplacePrecision": "county"
     }
   ],
   "marriages": [
@@ -14503,6 +15347,166 @@ export const family = {
       "spouses": [
         "r11-marie-miteouamigoukoue",
         "r11-pierre-couc"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-leonard-ronsse-r12-mary-vanderputer",
+      "spouses": [
+        "r12-leonard-ronsse",
+        "r12-mary-vanderputer"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-john-rotterdam-r12-paulina-brinkman",
+      "spouses": [
+        "r12-john-rotterdam",
+        "r12-paulina-brinkman"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-john-morris-edwards-r12-mary-elizabeth-brown",
+      "spouses": [
+        "r12-john-morris-edwards",
+        "r12-mary-elizabeth-brown"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-benjamin-f-brown-r12-charlotte-hartzog",
+      "spouses": [
+        "r12-benjamin-f-brown",
+        "r12-charlotte-hartzog"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-david-hartzog-r12-elizabeth-callaway",
+      "spouses": [
+        "r12-david-hartzog",
+        "r12-elizabeth-callaway"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-elijah-callaway-r12-mary-cutbirth",
+      "spouses": [
+        "r12-elijah-callaway",
+        "r12-mary-cutbirth"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-benjamin-cutbirth-r12-elizabeth-wilcoxson",
+      "spouses": [
+        "r12-benjamin-cutbirth",
+        "r12-elizabeth-wilcoxson"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-john-wilcoxson-r12-sarah-boone",
+      "spouses": [
+        "r12-john-wilcoxson",
+        "r12-sarah-boone"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-sarah-morgan-r12-squire-boone",
+      "spouses": [
+        "r12-sarah-morgan",
+        "r12-squire-boone"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-george-boone-iii-r12-mary-maugridge",
+      "spouses": [
+        "r12-george-boone-iii",
+        "r12-mary-maugridge"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-george-boon-r12-sarah-uppey",
+      "spouses": [
+        "r12-george-boon",
+        "r12-sarah-uppey"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-edward-morgan-r12-elizabeth-jarman",
+      "spouses": [
+        "r12-edward-morgan",
+        "r12-elizabeth-jarman"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-john-jarman-r12-margaret-jarman",
+      "spouses": [
+        "r12-john-jarman",
+        "r12-margaret-jarman"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-amanda-hamman-r12-john-gains-henley",
+      "spouses": [
+        "r12-amanda-hamman",
+        "r12-john-gains-henley"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-phillip-hamman-jr-r12-polly-lewallen",
+      "spouses": [
+        "r12-phillip-hamman-jr",
+        "r12-polly-lewallen"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r12-m-r12-christina-cook-r12-phillip-hamman-sr",
+      "spouses": [
+        "r12-christina-cook",
+        "r12-phillip-hamman-sr"
       ],
       "startDate": "",
       "endDate": "",
@@ -18003,6 +19007,208 @@ export const family = {
         "mother"
       ],
       "marriageId": "m-r11-louis-menard-1830-r11-martine-perrier-1827"
+    },
+    {
+      "childId": "r12-mary-elizabeth-brown",
+      "parentIds": [
+        "r12-benjamin-f-brown",
+        "r12-charlotte-hartzog"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-benjamin-f-brown-r12-charlotte-hartzog"
+    },
+    {
+      "childId": "r12-charlotte-hartzog",
+      "parentIds": [
+        "r12-david-hartzog",
+        "r12-elizabeth-callaway"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-david-hartzog-r12-elizabeth-callaway"
+    },
+    {
+      "childId": "r12-elizabeth-callaway",
+      "parentIds": [
+        "r12-elijah-callaway",
+        "r12-mary-cutbirth"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-elijah-callaway-r12-mary-cutbirth"
+    },
+    {
+      "childId": "r12-mary-cutbirth",
+      "parentIds": [
+        "r12-benjamin-cutbirth",
+        "r12-elizabeth-wilcoxson"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-benjamin-cutbirth-r12-elizabeth-wilcoxson"
+    },
+    {
+      "childId": "r12-elizabeth-wilcoxson",
+      "parentIds": [
+        "r12-john-wilcoxson",
+        "r12-sarah-boone"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-john-wilcoxson-r12-sarah-boone"
+    },
+    {
+      "childId": "r12-sarah-boone",
+      "parentIds": [
+        "r12-squire-boone",
+        "r12-sarah-morgan"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-sarah-morgan-r12-squire-boone"
+    },
+    {
+      "childId": "r12-squire-boone",
+      "parentIds": [
+        "r12-george-boone-iii",
+        "r12-mary-maugridge"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-george-boone-iii-r12-mary-maugridge"
+    },
+    {
+      "childId": "r12-sarah-morgan",
+      "parentIds": [
+        "r12-edward-morgan",
+        "r12-elizabeth-jarman"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-edward-morgan-r12-elizabeth-jarman"
+    },
+    {
+      "childId": "r12-george-boone-iii",
+      "parentIds": [
+        "r12-george-boon",
+        "r12-sarah-uppey"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-george-boon-r12-sarah-uppey"
+    },
+    {
+      "childId": "r12-mary-maugridge",
+      "parentIds": [
+        "r12-john-maugridge"
+      ],
+      "parentRoles": [
+        "father"
+      ],
+      "marriageId": ""
+    },
+    {
+      "childId": "r12-elizabeth-jarman",
+      "parentIds": [
+        "r12-john-jarman",
+        "r12-margaret-jarman"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-john-jarman-r12-margaret-jarman"
+    },
+    {
+      "childId": "r12-amanda-hamman",
+      "parentIds": [
+        "r12-phillip-hamman-jr",
+        "r12-polly-lewallen"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-phillip-hamman-jr-r12-polly-lewallen"
+    },
+    {
+      "childId": "r12-phillip-hamman-jr",
+      "parentIds": [
+        "r12-phillip-hamman-sr",
+        "r12-christina-cook"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-christina-cook-r12-phillip-hamman-sr"
+    },
+    {
+      "childId": "obit-peter-ronsse-sr",
+      "parentIds": [
+        "r12-leonard-ronsse",
+        "r12-mary-vanderputer"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-leonard-ronsse-r12-mary-vanderputer"
+    },
+    {
+      "childId": "obit-emily-ronsse",
+      "parentIds": [
+        "r12-john-rotterdam",
+        "r12-paulina-brinkman"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-john-rotterdam-r12-paulina-brinkman"
+    },
+    {
+      "childId": "obit-eddie-edwards",
+      "parentIds": [
+        "r12-john-morris-edwards",
+        "r12-mary-elizabeth-brown"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-john-morris-edwards-r12-mary-elizabeth-brown"
+    },
+    {
+      "childId": "obit-emma-edwards",
+      "parentIds": [
+        "r12-john-gains-henley",
+        "r12-amanda-hamman"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r12-m-r12-amanda-hamman-r12-john-gains-henley"
     }
   ]
 };

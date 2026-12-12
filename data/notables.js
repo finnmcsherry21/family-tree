@@ -183,5 +183,77 @@ export const notables = [
     "category": "Fille du Roi",
     "group": "new-france",
     "bio": "One of Louis XIV's Filles du Roi (King's Daughters), sponsored by the French Crown to settle New France; married François Allard in Québec in 1671."
+  },
+  {
+    "id": "r12-squire-boone",
+    "name": "Squire Boone Sr.",
+    "years": "1696–1765",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "English Quaker weaver's son from Bradninch, Devon, who moved to Pennsylvania and then to North Carolina's Yadkin Valley frontier. He was the father of the legendary frontiersman Daniel Boone, which makes Daniel Finn's 8th-great-granduncle."
+  },
+  {
+    "id": "r12-sarah-boone",
+    "name": "Sarah (Boone) Wilcoxson",
+    "years": "1724–1815",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "Eldest daughter of Squire Boone and older sister of Daniel Boone. She went from Pennsylvania to the Carolina frontier and lived to 91 in Kentucky, the land her brother opened."
+  },
+  {
+    "id": "r12-sarah-morgan",
+    "name": "Sarah (Morgan) Boone",
+    "years": "1700–1777",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "Daughter of Welsh Quaker settlers in Gwynedd, Pennsylvania, and mother of Daniel Boone. She raised 11 children on the colonial frontier."
+  },
+  {
+    "id": "r12-george-boone-iii",
+    "name": "George Boone III",
+    "years": "1666–1744",
+    "category": "Immigrant",
+    "group": "frontier",
+    "bio": "Devon weaver who brought the Boone family to Pennsylvania in 1717 and founded the American Boone line, which includes his grandson Daniel Boone."
+  },
+  {
+    "id": "r12-phillip-hamman-sr",
+    "name": "Phillip Hamman",
+    "years": "1750–1832",
+    "category": "Military",
+    "group": "military",
+    "bio": "Palatine German who fought at the Battle of Point Pleasant in 1774 and then served as a soldier and scout of the 12th Virginia line in the Revolutionary War, before moving on to Kentucky and Alabama."
+  },
+  {
+    "id": "r12-benjamin-cutbirth",
+    "name": "Benjamin \"Big Ben\" Cutbirth",
+    "years": "1740–1817",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "Long hunter and frontiersman who married Daniel Boone's niece Betsy Wilcoxson and helped settle the North Carolina and Tennessee frontier."
+  },
+  {
+    "id": "r12-john-rotterdam",
+    "name": "John G. Rotterdam",
+    "years": "1836–1910",
+    "category": "Military",
+    "group": "military",
+    "bio": "German immigrant (arrived 1856) who served in the Union Army in Co. H, 125th Ohio Infantry, during the Civil War, then farmed in Monroe County, Michigan."
+  },
+  {
+    "id": "r12-leonard-ronsse",
+    "name": "Leonard Francois Ronsse",
+    "years": "1839–1928",
+    "category": "Immigrant",
+    "group": "modern",
+    "bio": "Born in Ronse (Renaix), Flanders, the Belgian town the Ronsse surname comes from. He emigrated to America and died in Watsonville, California, at 88."
+  },
+  {
+    "id": "r12-edward-morgan",
+    "name": "Edward Morgan",
+    "years": "1660–1734",
+    "category": "Immigrant",
+    "group": "frontier",
+    "bio": "Welsh Quaker who settled Gwynedd, Pennsylvania, in 1708. His Morgan Log House still stands, and he was Daniel Boone's maternal grandfather."
   }
 ];
