@@ -35,6 +35,7 @@
         <button type="button" id="tab-tree" class="tab on" role="tab" aria-selected="true">Tree</button>
         <button type="button" id="tab-map" class="tab" role="tab" aria-selected="false">Map</button>
         <button type="button" id="tab-search" class="tab" role="tab" aria-selected="false">Search</button>
+        <button type="button" id="tab-notable" class="tab" role="tab" aria-selected="false">Notable People <span id="notable-count" class="tab-count">0</span></button>
       </div>
       <div class="tools">
         <button type="button" id="oldest-ancestor">Oldest Ancestor</button>
@@ -67,6 +68,12 @@
         </div>
       </div>
       <div id="map-people" hidden></div>
+    </section>
+    <section id="notable-view" hidden>
+      <div class="notable-page">
+        <div id="notable-filters" class="query-presets"></div>
+        <div id="notable-grid" class="notable-grid"></div>
+      </div>
     </section>
     <section id="search-view" hidden>
       <div class="query-page">

@@ -262,9 +262,26 @@ export function relationTo(doc, personId, focusId = doc.focusId || "fe-START") {
     return options[0] || null;
   }
 
+  function ancestorThroughSpouse(id) {
+    let best = null;
+    for (const marriage of marriagesOf.get(focusId) || []) {
+      const spouseId = marriage.spouses.find((spouseId) => spouseId !== focusId);
+      if (!spouseId) continue;
+      const relation = bloodRelation(id, spouseId);
+      if (!relation || !isDirectAncestorPhrase(relation.text)) continue;
+      const word = spouseWord(marriage, byId.get(spouseId)?.sex);
+      const candidate = { text: `${relation.text} of your ${word}`, score: 11 + relation.distance };
+      if (!best || candidate.score < best.score) best = candidate;
+    }
+    return best;
+  }
+
   if (!byId.has(personId)) return "Not connected";
+  if (blood.has(personId)) return blood.get(personId).text;
   const described = describe(personId, 0, new Set());
-  return described?.text || "Not connected";
+  const throughSpouse = ancestorThroughSpouse(personId);
+  const chosen = [described, throughSpouse].filter(Boolean).sort((a, b) => a.score - b.score)[0];
+  return chosen?.text || "Not connected";
 }
 
 export function relationsFor(doc, focusId = doc.focusId || "fe-START") {

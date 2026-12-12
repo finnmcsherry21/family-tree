@@ -10,6 +10,7 @@ import { fileURLToPath } from "node:url";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const fixturePath = path.join(root, "tests", "fixtures", "fake-family.json");
+const fakeNotablesPath = path.join(root, "tests", "fixtures", "fake-notables.json");
 const realFamilyPath = path.join(root, "data", "family.json");
 
 const MIME = {
@@ -69,6 +70,12 @@ export function createFakeServer() {
   const doc = fixtureDocument();
   const json = `${JSON.stringify(doc, null, 2)}\n`;
   const moduleText = `// Synthetic crawl fixture. Not the real family.\nexport const family = ${JSON.stringify(doc, null, 2)};\n`;
+  const notables = JSON.parse(fs.readFileSync(fakeNotablesPath, "utf8"));
+  if (JSON.stringify(notables).includes("fe-MAEX6") || JSON.stringify(notables).includes("Higman")) {
+    throw new Error("Refusing to serve notable bios that are not the fictional fixture.");
+  }
+  const notablesJson = `${JSON.stringify(notables, null, 2)}\n`;
+  const notablesModule = `// Synthetic crawl fixture.\nexport const notables = ${JSON.stringify(notables, null, 2)};\n`;
 
   return http.createServer((req, res) => {
     if (req.method !== "GET" && req.method !== "HEAD") {
@@ -86,6 +93,14 @@ export function createFakeServer() {
     }
     if (pathname === "/data/family.js") {
       send(res, 200, req.method === "HEAD" ? "" : moduleText, MIME[".js"]);
+      return;
+    }
+    if (pathname === "/data/notables.json") {
+      send(res, 200, req.method === "HEAD" ? "" : notablesJson, MIME[".json"]);
+      return;
+    }
+    if (pathname === "/data/notables.js") {
+      send(res, 200, req.method === "HEAD" ? "" : notablesModule, MIME[".js"]);
       return;
     }
     const file = fileFor(pathname);

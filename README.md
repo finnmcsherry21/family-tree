@@ -10,7 +10,7 @@ The live site is https://finnmcsherry21.github.io/family-tree/. You can also ope
 
 On a normal page load the app reads `data/family.json`. When you open the file directly, browsers block that fetch, so it loads `data/family.js` instead. If neither file is there, it falls back to the fictional sample in `data/sample.json` (or `data/sample.js` when fetch is blocked).
 
-Click a card for the detail panel. It includes **Relation to me**, computed from the tree relative to Finn, a birthplace when one is known, and an ancestry chart based only on the ancestors recorded here. **Map** is a dark chart with a plain dot for each known birthplace. Click a dot for the people born there, then a name to open that person on the tree.
+Click a card for the detail panel. It includes **Relation to me**, computed from the tree relative to whoever is selected in **Viewing as**, a birthplace when one is known, and an ancestry chart based only on the ancestors recorded here. **Map** is a dark chart with a plain dot for each known birthplace. Click a dot for the people born there, then a name to open that person on the tree. **Notable People** lists short bios for ancestors with a recorded story; choosing one opens that person on the tree. Estimated birth years are shown as approximate, such as c. 1460.
 
 ## Add and edit people
 

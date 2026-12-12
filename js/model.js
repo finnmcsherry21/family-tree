@@ -109,11 +109,25 @@ export function formatDate(date) {
   return value;
 }
 
+export function birthIsApproximate(person) {
+  const date = String(person?.birthDate || "").trim();
+  if (!/^\d{4}$/.test(date)) return false;
+  const notes = String(person?.notes || "");
+  return /birth year estimated|\bborn c\.|\bborn about\b|\babout \d{3,4}\b/i.test(notes);
+}
+
+export function formatBirth(person) {
+  if (!person?.birthDate) return "";
+  if (birthIsApproximate(person)) return `c. ${yearOf(person.birthDate)}`;
+  return formatDate(person.birthDate);
+}
+
 export function lifespan(person) {
   const birth = yearOf(person?.birthDate);
   const death = yearOf(person?.deathDate);
-  if (birth && death) return `${birth}–${death}`;
-  if (birth) return `b. ${birth}`;
+  const birthLabel = birth ? (birthIsApproximate(person) ? `c. ${birth}` : birth) : "";
+  if (birthLabel && death) return `${birthLabel}–${death}`;
+  if (birthLabel) return birthLabel.startsWith("c. ") ? birthLabel : `b. ${birthLabel}`;
   if (death) return `d. ${death}`;
   return "";
 }
@@ -607,9 +621,11 @@ export function findOldestAncestor(doc, personId = doc.focusId || "fe-START") {
     if (id === personId) continue;
     const year = birthYearOf(byId.get(id));
     if (year == null) continue;
-    if (!best || year < best.year || (year === best.year && generation > best.generation)) {
-      best = { id, year, generation };
-    }
+    const noted = /oldest documented blood ancestor/i.test(byId.get(id)?.notes || "");
+    const betterYear = !best || year < best.year;
+    const deeperTie = best && year === best.year && generation > best.generation;
+    const sameSpot = best && year === best.year && generation === best.generation && noted && !best.noted;
+    if (betterYear || deeperTie || sameSpot) best = { id, year, generation, noted };
   }
   return best ? best.id : "";
 }

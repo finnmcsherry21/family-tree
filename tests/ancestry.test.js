@@ -89,6 +89,10 @@ test("Finn's chart shows known origins only, scaled to the full ring", () => {
   const labels = result.slices.map((slice) => slice.label);
   assert.ok(labels.includes("Québec / French"));
   assert.ok(labels.includes("United States"));
+  assert.ok(labels.includes("France"));
+  assert.ok(labels.includes("Germany"));
+  const germany = result.slices.find((slice) => slice.label === "Germany");
+  assert.ok(germany.share > 0 && germany.percent < 0.1);
   const pierre = ancestryBreakdown(family, "r4-desjardins-105");
   assert.equal(shares(pierre).France, 1);
 });
@@ -120,8 +124,9 @@ test("full siblings share both parents, and a different second parent is a half-
 test("the oldest ancestor is Finn's earliest-born direct ancestor", () => {
   const id = findOldestAncestor(family, "fe-START");
   const person = family.people.find((item) => item.id === id);
-  assert.equal(person.displayName, "Jean Proulx");
-  assert.equal(person.birthDate.slice(0, 4), "1633");
+  assert.equal(person.id, "r9-higman-jean");
+  assert.equal(person.displayName, "Jean (Johann) Higman");
+  assert.equal(person.birthDate, "1460");
   const ancestors = new Set();
   const parents = new Map(family.people.map((item) => [item.id, []]));
   for (const link of family.childLinks) {
@@ -139,7 +144,7 @@ test("the oldest ancestor is Finn's earliest-born direct ancestor", () => {
   assert.equal(ancestors.has(id), true);
   for (const ancestorId of ancestors) {
     const year = Number(String(family.people.find((item) => item.id === ancestorId)?.birthDate || "").slice(0, 4));
-    if (year) assert.ok(year >= 1633);
+    if (year) assert.ok(year >= 1460);
   }
 });
 

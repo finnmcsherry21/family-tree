@@ -18,7 +18,7 @@ test("the crawl fixture is fictional, mapped, and multi-origin", () => {
   assert.equal(fake.focusId, "fake-riley");
   assert.ok(fake.people.length < 40);
   assert.equal(fake.people.some((person) => person.id.startsWith("fe-")), false);
-  assert.equal(real.people.length, 337);
+  assert.equal(real.people.length, 395);
   assert.equal(real.people.some((person) => person.id === "fe-START"), true);
 
   const mapped = fake.people.filter((person) => typeof person.birthplaceLat === "number");
@@ -62,6 +62,12 @@ test("the fake server substitutes the fixture and hides the real family file", a
     assert.match(source, /export const family = /);
     assert.equal(source.includes("fe-START"), false);
     assert.equal(source.includes("Fictional crawl family"), true);
+
+    const notables = await fetch(`http://127.0.0.1:${port}/data/notables.json`);
+    const notableText = await notables.text();
+    assert.equal(notableText.includes("fake-riley"), true);
+    assert.equal(notableText.includes("Higman"), false);
+    assert.equal(notableText.includes("fe-MAEX6"), false);
 
     const index = await fetch(`http://127.0.0.1:${port}/`);
     assert.equal(index.status, 200);

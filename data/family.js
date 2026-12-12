@@ -6384,12 +6384,17 @@ export const family = {
       "birthDate": "1649",
       "deathDate": "1708-12-20",
       "confirmed": true,
-      "notes": "Mother of Marie Thérèse Faucher; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Elbeuf, Normandie, France.",
+      "notes": "Mother of Marie Thérèse Faucher; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Elbeuf, Normandie, France. Fille du Roi: arrived at Québec 30 Jun 1669 aboard the Saint-Jean-Baptiste with goods worth 350 livres plus a royal gift of 50 livres; marriage contract with Léonard Faucher 5 Oct 1669 (notary Pierre Duquet). Listed on PRDH's Filles du Roi list.",
       "links": [
         {
           "type": "source",
           "label": "WikiTree – Damois-1",
           "url": "https://www.wikitree.com/wiki/Damois-1"
+        },
+        {
+          "type": "source",
+          "label": "PRDH – Liste des filles du roi",
+          "url": "https://www.prdh-igd.com/fr/les-filles-du-roi"
         }
       ],
       "birthplace": "Elbeuf, Normandie, France",
@@ -6568,12 +6573,17 @@ export const family = {
       "birthDate": "1653",
       "deathDate": "1715-03-01",
       "confirmed": true,
-      "notes": "Mother of Jacques Lussier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Paris, Île-de-France, France.",
+      "notes": "Mother of Jacques Lussier; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Paris, Île-de-France, France. Fille du Roi: arrived at Québec 15 Aug 1671 aboard the Saint-Jean-Baptiste with a 250-livre dowry, 50 of it from the King; from Saint-Sulpice parish, faubourg Saint-Germain, Paris. Married Jacques Lussier. Listed on PRDH's Filles du Roi list.",
       "links": [
         {
           "type": "source",
           "label": "WikiTree – Clerice-1",
           "url": "https://www.wikitree.com/wiki/Clerice-1"
+        },
+        {
+          "type": "source",
+          "label": "PRDH – Liste des filles du roi",
+          "url": "https://www.prdh-igd.com/fr/les-filles-du-roi"
         }
       ],
       "birthplace": "Paris, Île-de-France, France",
@@ -6867,7 +6877,7 @@ export const family = {
       "birthDate": "1671-05-10",
       "deathDate": "1702-08-20",
       "confirmed": true,
-      "notes": "Mother of Marie Louise Maranda; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Sainte-Famille, Île d'Orléans, Canada, Nouvelle-France.",
+      "notes": "Mother of Marie Louise Maranda; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Sainte-Famille, Île d'Orléans, Canada, Nouvelle-France. Daughter of Jacques Paradis and Jeanne Françoise Miloy; granddaughter of Barbe Guyon and great-granddaughter of the Percheron pioneer Jean Guyon du Buisson.",
       "links": [
         {
           "type": "source",
@@ -6936,7 +6946,7 @@ export const family = {
       "birthDate": "1685-02-16",
       "deathDate": "1777-04-11",
       "confirmed": true,
-      "notes": "Father of Cunegonde Langevin; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France.",
+      "notes": "Father of Cunegonde Langevin; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Montréal, Canada, Nouvelle-France. Son of Mathurin Langevin dit Lacroix (Grande Recrue of 1653) and Marie Thérèse Martin; baptized 16 Feb 1685 at Notre-Dame de Montréal (PRDH).",
       "links": [
         {
           "type": "source",
@@ -7005,7 +7015,7 @@ export const family = {
       "birthDate": "1648-12-10",
       "deathDate": "1700-11-24",
       "confirmed": true,
-      "notes": "Father of Jean-François Dussault; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Québec, Canada, Nouvelle-France.",
+      "notes": "Father of Jean-François Dussault; link documented by the child's parish baptism/marriage record as cited on WikiTree (PRDH / Drouin / NosOrigines / Jetté). Recorded birthplace: Québec, Canada, Nouvelle-France. Son of Toussaint Toupin, sieur Dussault, seigneur des Écureuils, and Marguerite Boucher; grandson of the Percheron pioneer Gaspard Boucher; nephew of Pierre Boucher, governor of Trois-Rivières.",
       "links": [
         {
           "type": "source",
@@ -7911,8 +7921,8 @@ export const family = {
         }
       ],
       "birthplace": "",
-      "birthplaceLat": "",
-      "birthplaceLon": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
       "birthplacePrecision": ""
     },
     {
@@ -7934,8 +7944,8 @@ export const family = {
         }
       ],
       "birthplace": "",
-      "birthplaceLat": "",
-      "birthplaceLon": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
       "birthplacePrecision": ""
     },
     {
@@ -7962,8 +7972,8 @@ export const family = {
         }
       ],
       "birthplace": "",
-      "birthplaceLat": "",
-      "birthplaceLon": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
       "birthplacePrecision": ""
     },
     {
@@ -8110,38 +8120,16 @@ export const family = {
       "birthplacePrecision": "country"
     },
     {
-      "birthDate": "",
-      "deathDate": "",
-      "birthSurname": "",
-      "confirmed": true,
-      "links": [
-        {
-          "type": "source",
-          "label": "Irish Civil Marriage 1871 (GR-ID 2766672)",
-          "url": "https://www.irishgenealogy.ie/view?record_id=cima-2766672"
-        },
-        {
-          "type": "source",
-          "label": "Irish Civil Birth 1875 (GR-ID 9113106)",
-          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9113106"
-        }
-      ],
       "id": "ie-john-spillane",
       "firstName": "John",
       "lastName": "Spillane",
       "displayName": "John Spillane",
+      "birthSurname": "",
       "sex": "male",
-      "birthplace": "Ringabella, Kinsale, County Cork, Ireland",
-      "birthplaceLat": 51.7667,
-      "birthplaceLon": -8.3167,
-      "birthplacePrecision": "city",
-      "notes": "Farm labourer. Resided at Ringabella in the 11 Feb 1871 marriage at the RC Chapel of Minane Bridge, Ballyfeard, Kinsale, County Cork, and in his son Thomas's 1875 birth. Married Honora Revatto."
-    },
-    {
       "birthDate": "",
       "deathDate": "",
-      "birthSurname": "Revatto",
       "confirmed": true,
+      "notes": "Farm labourer. Resided at Ringabella in the 11 Feb 1871 marriage at the RC Chapel of Minane Bridge, Ballyfeard, Kinsale, County Cork, and in his son Thomas's 1875 birth. Married Honora Revatto.",
       "links": [
         {
           "type": "source",
@@ -8154,45 +8142,50 @@ export const family = {
           "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9113106"
         }
       ],
+      "birthplace": "Ringabella, Kinsale, County Cork, Ireland",
+      "birthplaceLat": 51.7667,
+      "birthplaceLon": -8.3167,
+      "birthplacePrecision": "city"
+    },
+    {
       "id": "ie-honora-revatto",
       "firstName": "Honora",
       "lastName": "Spillane",
       "displayName": "Honora Spillane (Revatto)",
+      "birthSurname": "Revatto",
       "sex": "female",
-      "birthplace": "Ringabella, Kinsale, County Cork, Ireland",
-      "birthplaceLat": 51.7667,
-      "birthplaceLon": -8.3167,
-      "birthplacePrecision": "county",
-      "notes": "Resided at Ringabella at her 11 Feb 1871 marriage. The register spells the surname Revatto, Ruatto, or Rivalls. Mother of Thomas Joseph Spillane."
-    },
-    {
       "birthDate": "",
       "deathDate": "",
-      "birthSurname": "",
       "confirmed": true,
+      "notes": "Resided at Ringabella at her 11 Feb 1871 marriage. The register spells the surname Revatto, Ruatto, or Rivalls. Mother of Thomas Joseph Spillane.",
       "links": [
         {
           "type": "source",
           "label": "Irish Civil Marriage 1871 (GR-ID 2766672)",
           "url": "https://www.irishgenealogy.ie/view?record_id=cima-2766672"
+        },
+        {
+          "type": "source",
+          "label": "Irish Civil Birth 1875 (GR-ID 9113106)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9113106"
         }
       ],
+      "birthplace": "Ringabella, Kinsale, County Cork, Ireland",
+      "birthplaceLat": 51.7667,
+      "birthplaceLon": -8.3167,
+      "birthplacePrecision": "county"
+    },
+    {
       "id": "ie-william-spillane",
       "firstName": "William",
       "lastName": "Spillane",
       "displayName": "William Spillane",
+      "birthSurname": "",
       "sex": "male",
-      "birthplace": "County Cork, Ireland",
-      "birthplaceLat": 51.9175359,
-      "birthplaceLon": -8.5859773,
-      "birthplacePrecision": "county",
-      "notes": "Farm labourer. Named as the father of John Spillane on the 11 Feb 1871 Minane Bridge marriage register."
-    },
-    {
       "birthDate": "",
       "deathDate": "",
-      "birthSurname": "",
       "confirmed": true,
+      "notes": "Farm labourer. Named as the father of John Spillane on the 11 Feb 1871 Minane Bridge marriage register.",
       "links": [
         {
           "type": "source",
@@ -8200,50 +8193,45 @@ export const family = {
           "url": "https://www.irishgenealogy.ie/view?record_id=cima-2766672"
         }
       ],
+      "birthplace": "County Cork, Ireland",
+      "birthplaceLat": 51.9175359,
+      "birthplaceLon": -8.5859773,
+      "birthplacePrecision": "county"
+    },
+    {
       "id": "ie-william-revatto",
       "firstName": "William",
       "lastName": "Revatto",
       "displayName": "William Revatto",
+      "birthSurname": "",
       "sex": "male",
-      "birthplace": "County Cork, Ireland",
-      "birthplaceLat": 51.9175359,
-      "birthplaceLon": -8.5859773,
-      "birthplacePrecision": "county",
-      "notes": "Farm labourer. Named as the father of Honora Revatto on the 11 Feb 1871 Minane Bridge marriage register."
-    },
-    {
       "birthDate": "",
       "deathDate": "",
-      "birthSurname": "",
       "confirmed": true,
+      "notes": "Farm labourer. Named as the father of Honora Revatto on the 11 Feb 1871 Minane Bridge marriage register.",
       "links": [
         {
           "type": "source",
-          "label": "Irish Civil Marriage 1869 (GR-ID 3087980)",
-          "url": "https://www.irishgenealogy.ie/view?record_id=cima-3087980"
-        },
-        {
-          "type": "source",
-          "label": "Irish Civil Birth 1875 (GR-ID 9127080)",
-          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9127080"
+          "label": "Irish Civil Marriage 1871 (GR-ID 2766672)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-2766672"
         }
       ],
+      "birthplace": "County Cork, Ireland",
+      "birthplaceLat": 51.9175359,
+      "birthplaceLon": -8.5859773,
+      "birthplacePrecision": "county"
+    },
+    {
       "id": "ie-john-wright",
       "firstName": "John",
       "lastName": "Wright",
       "displayName": "John Wright",
+      "birthSurname": "",
       "sex": "male",
-      "birthplace": "County Wexford, Ireland",
-      "birthplaceLat": 52.4601875,
-      "birthplaceLon": -6.6065155,
-      "birthplacePrecision": "county",
-      "notes": "Labourer. Resided at Grantstown in 1869 and on Green Street, Wexford in 1875. Married Mary Kinsella on 14 Nov 1869 at the RC Chapel of Taghmon, County Wexford."
-    },
-    {
       "birthDate": "",
       "deathDate": "",
-      "birthSurname": "Kinsella",
       "confirmed": true,
+      "notes": "Labourer. Resided at Grantstown in 1869 and on Green Street, Wexford in 1875. Married Mary Kinsella on 14 Nov 1869 at the RC Chapel of Taghmon, County Wexford.",
       "links": [
         {
           "type": "source",
@@ -8256,45 +8244,50 @@ export const family = {
           "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9127080"
         }
       ],
+      "birthplace": "County Wexford, Ireland",
+      "birthplaceLat": 52.4601875,
+      "birthplaceLon": -6.6065155,
+      "birthplacePrecision": "county"
+    },
+    {
       "id": "ie-mary-kinsella",
       "firstName": "Mary",
       "lastName": "Wright",
       "displayName": "Mary Wright (Kinsella)",
+      "birthSurname": "Kinsella",
       "sex": "female",
-      "birthplace": "County Wexford, Ireland",
-      "birthplaceLat": 52.4601875,
-      "birthplaceLon": -6.6065155,
-      "birthplacePrecision": "county",
-      "notes": "Resided at Grantstown in 1869 and on Green Street, Wexford in 1875. Married John Wright on 14 Nov 1869 at Taghmon."
-    },
-    {
       "birthDate": "",
       "deathDate": "",
-      "birthSurname": "",
       "confirmed": true,
+      "notes": "Resided at Grantstown in 1869 and on Green Street, Wexford in 1875. Married John Wright on 14 Nov 1869 at Taghmon.",
       "links": [
         {
           "type": "source",
           "label": "Irish Civil Marriage 1869 (GR-ID 3087980)",
           "url": "https://www.irishgenealogy.ie/view?record_id=cima-3087980"
+        },
+        {
+          "type": "source",
+          "label": "Irish Civil Birth 1875 (GR-ID 9127080)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cibi-9127080"
         }
       ],
+      "birthplace": "County Wexford, Ireland",
+      "birthplaceLat": 52.4601875,
+      "birthplaceLon": -6.6065155,
+      "birthplacePrecision": "county"
+    },
+    {
       "id": "ie-joseph-wright",
       "firstName": "Joseph",
       "lastName": "Wright",
       "displayName": "Joseph Wright",
+      "birthSurname": "",
       "sex": "male",
-      "birthplace": "County Wexford, Ireland",
-      "birthplaceLat": 52.4601875,
-      "birthplaceLon": -6.6065155,
-      "birthplacePrecision": "county",
-      "notes": "Labourer. Named as the father of John Wright on the 14 Nov 1869 Taghmon marriage register."
-    },
-    {
       "birthDate": "",
       "deathDate": "",
-      "birthSurname": "",
       "confirmed": true,
+      "notes": "Labourer. Named as the father of John Wright on the 14 Nov 1869 Taghmon marriage register.",
       "links": [
         {
           "type": "source",
@@ -8302,16 +8295,33 @@ export const family = {
           "url": "https://www.irishgenealogy.ie/view?record_id=cima-3087980"
         }
       ],
+      "birthplace": "County Wexford, Ireland",
+      "birthplaceLat": 52.4601875,
+      "birthplaceLon": -6.6065155,
+      "birthplacePrecision": "county"
+    },
+    {
       "id": "ie-james-kinsella",
       "firstName": "James",
       "lastName": "Kinsella",
       "displayName": "James Kinsella",
+      "birthSurname": "",
       "sex": "male",
+      "birthDate": "",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Labourer. Named as the father of Mary Kinsella on the 14 Nov 1869 Taghmon marriage register.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Irish Civil Marriage 1869 (GR-ID 3087980)",
+          "url": "https://www.irishgenealogy.ie/view?record_id=cima-3087980"
+        }
+      ],
       "birthplace": "County Wexford, Ireland",
       "birthplaceLat": 52.4601875,
       "birthplaceLon": -6.6065155,
-      "birthplacePrecision": "county",
-      "notes": "Labourer. Named as the father of Mary Kinsella on the 14 Nov 1869 Taghmon marriage register."
+      "birthplacePrecision": "county"
     },
     {
       "id": "r7-patrick-mcsharry-1853",
@@ -8533,6 +8543,1470 @@ export const family = {
       "birthplaceLat": null,
       "birthplaceLon": null,
       "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-langevin-30",
+      "firstName": "Mathurin",
+      "lastName": "Langevin dit Lacroix",
+      "displayName": "Mathurin Langevin dit Lacroix",
+      "birthSurname": "Langevin dit Lacroix",
+      "sex": "male",
+      "birthDate": "1632-10-30",
+      "deathDate": "1722-10",
+      "confirmed": true,
+      "notes": "Father of Antoine Langevin (bapt. 16 Feb 1685, Notre-Dame de Montréal). Baptized 30 Oct 1632 at St-Vincent du Lude, Anjou. Member of the 1653 Grande Recrue, the ~100-man recruitment that saved Ville-Marie (Montréal) from abandonment during the Iroquois wars. Marriage contract with Marie Thérèse Martin 8 Oct 1674 before notary Pierre Duquet (Québec); married 9 Oct 1674 at Notre-Dame de Québec. Died Oct 1722 at the Hôpital général de Montréal.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Langevin-30",
+          "url": "https://www.wikitree.com/wiki/Langevin-30"
+        }
+      ],
+      "birthplace": "Le Lude (St-Vincent), Anjou, France",
+      "birthplaceLat": 47.6461,
+      "birthplaceLon": 0.1569,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-martin-2028",
+      "firstName": "Marie Thérèse",
+      "lastName": "Martin",
+      "displayName": "Marie Thérèse Martin",
+      "birthSurname": "Martin",
+      "sex": "female",
+      "birthDate": "1656-11-28",
+      "deathDate": "1725-10-03",
+      "confirmed": true,
+      "notes": "Mother of Antoine Langevin. Born 28 Nov 1656, baptized 30 Nov at Notre-Dame de Québec, daughter of Antoine Martin dit Montpellier and Denise Sevestre. Died 3 Oct 1725 at Saint-Laurent, Montréal.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Martin-2028",
+          "url": "https://www.wikitree.com/wiki/Martin-2028"
+        }
+      ],
+      "birthplace": "Québec, Nouvelle-France",
+      "birthplaceLat": 46.8131,
+      "birthplaceLon": -71.2075,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-langevin-29",
+      "firstName": "Mathurin",
+      "lastName": "Langevin",
+      "displayName": "Mathurin Langevin",
+      "birthSurname": "Langevin",
+      "sex": "male",
+      "birthDate": "1601-01-31",
+      "deathDate": "1666-11",
+      "confirmed": true,
+      "notes": "Baptized 31 Jan 1601 at Le Lude, son of Mathurin Langevin and Françoise Disle. Married Marguerite Mahay Nov 1627 at St-Germain-d'Arcé; nine children baptized at St-Vincent du Lude including the pioneer Mathurin (30 Oct 1632). Stayed in France.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Langevin-29",
+          "url": "https://www.wikitree.com/wiki/Langevin-29"
+        }
+      ],
+      "birthplace": "Le Lude, Anjou, France",
+      "birthplaceLat": 47.6461,
+      "birthplaceLon": 0.1569,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-mahay-1",
+      "firstName": "Marguerite",
+      "lastName": "Mahay",
+      "displayName": "Marguerite Mahay",
+      "birthSurname": "Mahay",
+      "sex": "female",
+      "birthDate": "1605",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1600–1610). Eldest of nine children of Julien Mahay and Marguerite de La Tremblaie. Married Mathurin Langevin Nov 1627. Death date differs between sources (1654 vs 1665), so it is left blank.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Mahay-1",
+          "url": "https://www.wikitree.com/wiki/Mahay-1"
+        }
+      ],
+      "birthplace": "Saint-Germain-d'Arcé, Anjou, France",
+      "birthplaceLat": 47.6236,
+      "birthplaceLon": 0.2939,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-langevin-26",
+      "firstName": "Mathurin",
+      "lastName": "Langevin",
+      "displayName": "Mathurin Langevin",
+      "birthSurname": "Langevin",
+      "sex": "male",
+      "birthDate": "1576",
+      "deathDate": "1626-11-17",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1576). Married Françoise Disle 25 May 1600 at Le Lude; buried 17 Nov 1626 at Le Lude (parish registers, Archives départementales de la Sarthe, as transcribed on WikiTree; the line is also given in the Fichier Origine entry for his grandson, fiche 242278).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Langevin-26",
+          "url": "https://www.wikitree.com/wiki/Langevin-26"
+        }
+      ],
+      "birthplace": "Le Lude, Anjou, France",
+      "birthplaceLat": 47.6461,
+      "birthplaceLon": 0.1569,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-disle-1",
+      "firstName": "Françoise",
+      "lastName": "Disle",
+      "displayName": "Françoise Disle",
+      "birthSurname": "Disle",
+      "sex": "female",
+      "birthDate": "1578-10-12",
+      "deathDate": "1620-07-09",
+      "confirmed": true,
+      "notes": "Baptized 12 Oct 1578 at Le Lude, 'fille de Jacques Disle et de Françoise Fureau'. One godmother was her maternal grandmother, 'Thennelinne Fauchart, femme de Mathurin Fureau'. The baptism entry is transcribed from the Le Lude register (AD Sarthe). Died 9 Jul 1620.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Disle-1",
+          "url": "https://www.wikitree.com/wiki/Disle-1"
+        }
+      ],
+      "birthplace": "Le Lude, Anjou, France",
+      "birthplaceLat": 47.6461,
+      "birthplaceLon": 0.1569,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-disle-2",
+      "firstName": "Jacques",
+      "lastName": "Disle",
+      "displayName": "Jacques Disle",
+      "birthSurname": "Disle",
+      "sex": "male",
+      "birthDate": "1550",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1550). Named as the father in his daughter Françoise's 12 Oct 1578 baptism at Le Lude (AD Sarthe register). Married Françoise Foureau c. 1574.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Disle-2",
+          "url": "https://www.wikitree.com/wiki/Disle-2"
+        }
+      ],
+      "birthplace": "Anjou, France",
+      "birthplaceLat": 47.4739,
+      "birthplaceLon": -0.554,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r9-foureau-10",
+      "firstName": "Françoise",
+      "lastName": "Foureau",
+      "displayName": "Françoise Foureau",
+      "birthSurname": "Foureau",
+      "sex": "female",
+      "birthDate": "1557-11-07",
+      "deathDate": "1624-04-17",
+      "confirmed": true,
+      "notes": "Baptized 7 Nov 1557 at Le Lude, daughter of Mathurin Foureau and Thennelienne Fauchard. This is the earliest exact-dated baptism in the tree. Buried 17 Apr 1624 at Le Lude ('Foureau femme de Jacques Disle'). Source: Le Lude parish registers (AD Sarthe), transcribed on WikiTree.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Foureau-10",
+          "url": "https://www.wikitree.com/wiki/Foureau-10"
+        }
+      ],
+      "birthplace": "Le Lude, Anjou, France",
+      "birthplaceLat": 47.6461,
+      "birthplaceLon": 0.1569,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-foureau-4",
+      "firstName": "Mathurin",
+      "lastName": "Foureau",
+      "displayName": "Mathurin Foureau",
+      "birthSurname": "Foureau",
+      "sex": "male",
+      "birthDate": "1522",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1520s). Named as the father in daughter Françoise's 7 Nov 1557 baptism. His wife is named as godmother in their granddaughter's 1578 baptism at Le Lude.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Foureau-4",
+          "url": "https://www.wikitree.com/wiki/Foureau-4"
+        }
+      ],
+      "birthplace": "Le Lude, Anjou, France",
+      "birthplaceLat": 47.6461,
+      "birthplaceLon": 0.1569,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-fauchard-1",
+      "firstName": "Thennelienne",
+      "lastName": "Fauchard",
+      "displayName": "Thennelienne Fauchard",
+      "birthSurname": "Fauchard",
+      "sex": "female",
+      "birthDate": "1525",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1525). Mother of Françoise Foureau (bapt. 1557). She was alive and served as godmother at her granddaughter Françoise Disle's baptism on 12 Oct 1578 at Le Lude.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Fauchard-1",
+          "url": "https://www.wikitree.com/wiki/Fauchard-1"
+        }
+      ],
+      "birthplace": "Anjou, France",
+      "birthplaceLat": 47.4739,
+      "birthplaceLon": -0.554,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r9-mahay-2",
+      "firstName": "Julien",
+      "lastName": "Mahay",
+      "displayName": "Julien Mahay",
+      "birthSurname": "Mahay",
+      "sex": "male",
+      "birthDate": "1576",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1576). Procureur fabricier (church-warden attorney) and sieur de l'Aunay at Saint-Germain-d'Arcé; father of nine. His death is recorded as 7 Nov 1650 or 1660 depending on the source, so it is left blank.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Mahay-2",
+          "url": "https://www.wikitree.com/wiki/Mahay-2"
+        }
+      ],
+      "birthplace": "Saint-Germain-d'Arcé, Anjou, France",
+      "birthplaceLat": 47.6236,
+      "birthplaceLon": 0.2939,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-la-tremblaie-1",
+      "firstName": "Marguerite",
+      "lastName": "de La Tremblaie",
+      "displayName": "Marguerite de La Tremblaie",
+      "birthSurname": "de La Tremblaie",
+      "sex": "female",
+      "birthDate": "1580",
+      "deathDate": "1645-01-12",
+      "confirmed": true,
+      "notes": "Birth year estimated. Wife of Julien Mahay; died 12 Jan 1645 at Saint-Germain-d'Arcé (Sarthe).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – La_Tremblaie-1",
+          "url": "https://www.wikitree.com/wiki/La_Tremblaie-1"
+        }
+      ],
+      "birthplace": "Anjou, France",
+      "birthplaceLat": 47.4739,
+      "birthplaceLon": -0.554,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r9-martin-2027",
+      "firstName": "Antoine",
+      "lastName": "Martin dit Montpellier",
+      "displayName": "Antoine Martin dit Montpellier",
+      "birthSurname": "Martin dit Montpellier",
+      "sex": "male",
+      "birthDate": "1620",
+      "deathDate": "1659-05-11",
+      "confirmed": true,
+      "notes": "Birth year estimated. From the parish of St-Xiste, Montpellier. Marriage contract 17 Jun 1646 (greffe Tronquet); married Denise Sevestre 18 Jun 1646 at Notre-Dame de Québec. Died 11 May 1659 at Québec. His parents are named in his 1646 marriage record (Fichier Origine fiche 243059, remarks).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Martin-2027",
+          "url": "https://www.wikitree.com/wiki/Martin-2027"
+        }
+      ],
+      "birthplace": "Montpellier (St-Xiste), Languedoc, France",
+      "birthplaceLat": 43.6108,
+      "birthplaceLon": 3.8767,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-martin-2180",
+      "firstName": "Jean",
+      "lastName": "Martin",
+      "displayName": "Jean Martin",
+      "birthSurname": "Martin",
+      "sex": "male",
+      "birthDate": "1590",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Named as the father in his son Antoine's 1646 marriage at Québec. Did not emigrate.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Martin-2180",
+          "url": "https://www.wikitree.com/wiki/Martin-2180"
+        }
+      ],
+      "birthplace": "Montpellier, Languedoc, France",
+      "birthplaceLat": 43.6108,
+      "birthplaceLon": 3.8767,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-cote-319",
+      "firstName": "Isabelle",
+      "lastName": "Costé (Côté)",
+      "displayName": "Isabelle Costé (Côté)",
+      "birthSurname": "Costé (Côté)",
+      "sex": "female",
+      "birthDate": "1595",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Named as the mother in her son Antoine Martin's 1646 marriage at Québec. Did not emigrate.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Côté-319",
+          "url": "https://www.wikitree.com/wiki/C%C3%B4t%C3%A9-319"
+        }
+      ],
+      "birthplace": "Montpellier, Languedoc, France",
+      "birthplaceLat": 43.6108,
+      "birthplaceLon": 3.8767,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-sevestre-3",
+      "firstName": "Denise",
+      "lastName": "Sevestre",
+      "displayName": "Denise Sevestre",
+      "birthSurname": "Sevestre",
+      "sex": "female",
+      "birthDate": "1632-10-29",
+      "deathDate": "1700-12-14",
+      "confirmed": true,
+      "notes": "Baptized 29 Oct 1632 at Saint-Étienne-du-Mont, Paris. Arrived in Québec in 1636 at age three with her parents and grandmother Marguerite Petitpas. Married Antoine Martin dit Montpellier in 1646, then Philippe Nepveu in 1659. Died 14 Dec 1700 at Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Sevestre-3",
+          "url": "https://www.wikitree.com/wiki/Sevestre-3"
+        },
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marie Pichon (fiche 250006)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/pichon"
+        }
+      ],
+      "birthplace": "Saint-Étienne-du-Mont, Paris, France",
+      "birthplaceLat": 48.8462,
+      "birthplaceLon": 2.348,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-sevestre-13",
+      "firstName": "Charles",
+      "lastName": "Sevestre",
+      "displayName": "Charles Sevestre",
+      "birthSurname": "Sevestre",
+      "sex": "male",
+      "birthDate": "1609-01-17",
+      "deathDate": "1657-12-08",
+      "confirmed": true,
+      "notes": "Baptized 17 Jan 1609 at Saint-Benoît, Paris. Son and grandson of Paris master printers and booksellers. Marriage contract with Marie Pichon 23 Feb 1632 (notary Jean II Charles, Paris). Came to Québec in 1636 as a clerk (commis) of the Compagnie des Cent-Associés and later served as lieutenant particulier in Québec's court. Died 8 Dec 1657 at Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Charles Sevestre (fiche 243792)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/sevestre"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Sevestre-13",
+          "url": "https://www.wikitree.com/wiki/Sevestre-13"
+        }
+      ],
+      "birthplace": "Saint-Benoît, Paris, France",
+      "birthplaceLat": 48.8496,
+      "birthplaceLon": 2.3434,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-pichon-3",
+      "firstName": "Marie",
+      "lastName": "Pichon",
+      "displayName": "Marie Pichon",
+      "birthSurname": "Pichon",
+      "sex": "female",
+      "birthDate": "1600",
+      "deathDate": "1661-05-03",
+      "confirmed": true,
+      "notes": "Born c. 1598–1600 in Paris. First married the master printer Philippe Gaultier (1618), then Charles Sevestre (1632). Emigrated to Québec in 1636 with both families of children. Died 3 May 1661 at Québec. Fichier Origine (fiche 250006) names her parents and both sets of grandparents from Paris notarial acts.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marie Pichon (fiche 250006)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/pichon"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Pichon-3",
+          "url": "https://www.wikitree.com/wiki/Pichon-3"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-sevestre-16",
+      "firstName": "Charles",
+      "lastName": "Sevestre",
+      "displayName": "Charles Sevestre",
+      "birthSurname": "Sevestre",
+      "sex": "male",
+      "birthDate": "1585",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born c. 1585 in Paris, son of Thomas Sevestre and Jeanne Boucherot. Married Marguerite Petitpas by contract before Paris notary Jean Charles on 2 Feb 1605 (St-Hilaire). Printer and bookseller of the University of Paris. Died before 1636 (c. 1624–1627).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Charles Sevestre (fiche 243792)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/sevestre"
+        },
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Thomas Sevestre et Jeanne Boucherot' (2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/28/thomas-sevestre-et-jeanne-boucherot/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Sevestre-16",
+          "url": "https://www.wikitree.com/wiki/Sevestre-16"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-petitpas-70",
+      "firstName": "Marguerite",
+      "lastName": "Petitpas",
+      "displayName": "Marguerite Petitpas",
+      "birthSurname": "Petitpas",
+      "sex": "female",
+      "birthDate": "1585",
+      "deathDate": "1640-09-13",
+      "confirmed": true,
+      "notes": "Born c. 1585 in Paris, daughter of Jean Petitpas, a wine merchant, and Marguerite Macé (Fichier Origine fiche 250005). Married Charles Sevestre 2 Feb 1605 at St-Hilaire, Paris. As a widow she emigrated to Québec in 1636 with her four sons. Died 13 Sep 1640 at Québec.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marguerite Petitpas (fiche 250005)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/petitpas"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Petitpas-70",
+          "url": "https://www.wikitree.com/wiki/Petitpas-70"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-sevestre-5",
+      "firstName": "Thomas",
+      "lastName": "Sevestre",
+      "displayName": "Thomas Sevestre",
+      "birthSurname": "Sevestre",
+      "sex": "male",
+      "birthDate": "1560",
+      "deathDate": "1608",
+      "confirmed": true,
+      "notes": "Birth year estimated. Paris printer and bookseller, sworn printer (juré) of the University of Paris 1586–1604. Alive 22 Oct 1607; Jeanne is called his widow by 4 May 1608 (Paris notarial acts). His father's identity is debated, so no earlier generation is added.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Thomas Sevestre et Jeanne Boucherot' (2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/28/thomas-sevestre-et-jeanne-boucherot/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Sevestre-5",
+          "url": "https://www.wikitree.com/wiki/Sevestre-5"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-boucherot-1",
+      "firstName": "Jeanne",
+      "lastName": "Boucherot",
+      "displayName": "Jeanne Boucherot",
+      "birthSurname": "Boucherot",
+      "sex": "female",
+      "birthDate": "1555",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Wife of Thomas Sevestre. Widowed by May 1608 and dead before 8 Aug 1623, when her estate was divided (Paris notarial act before Mathurin Périer).",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Thomas Sevestre et Jeanne Boucherot' (2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/28/thomas-sevestre-et-jeanne-boucherot/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Boucherot-1",
+          "url": "https://www.wikitree.com/wiki/Boucherot-1"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-petitpas-40",
+      "firstName": "Jean",
+      "lastName": "Petitpas",
+      "displayName": "Jean Petitpas",
+      "birthSurname": "Petitpas",
+      "sex": "male",
+      "birthDate": "1560",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Paris wine merchant (marchand de vins). He and his wife Marguerite Macé were both dead by 3 May 1591, when the master printer Léger Delas acted as guardian of their minor children (Paris notarial act).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marguerite Petitpas (fiche 250005)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/petitpas"
+        },
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Petitpas-40",
+          "url": "https://www.wikitree.com/wiki/Petitpas-40"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-mace-925",
+      "firstName": "Marguerite",
+      "lastName": "Macé",
+      "displayName": "Marguerite Macé",
+      "birthSurname": "Macé",
+      "sex": "female",
+      "birthDate": "1560",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Daughter of the Paris printer-bookseller Jean Macé and Catherine Chaudière. Named as Marguerite Petitpas's mother in Fichier Origine (fiche 250005). Her parentage is reconstructed from the 3 May 1591 estate division of her brother Jacques Macé (Minutier central, Paris). Dead before May 1591.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marguerite Petitpas (fiche 250005)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/petitpas"
+        },
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Macé-925",
+          "url": "https://www.wikitree.com/wiki/Mac%C3%A9-925"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-mace-716",
+      "firstName": "Jean",
+      "lastName": "Macé",
+      "displayName": "Jean Macé",
+      "birthSurname": "Macé",
+      "sex": "male",
+      "birthDate": "1515",
+      "deathDate": "1583",
+      "confirmed": true,
+      "notes": "Born c. 1515. Paris merchant bookseller, printer, and sworn officer (juré) of the University of Paris; succeeded Pierre Gaudoul and took over his printer's mark. His works are catalogued for 1533–1551. His mother was Marie Osanne. He was alive 5 Mar 1583 and dead by summer 1583.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Macé-716",
+          "url": "https://www.wikitree.com/wiki/Mac%C3%A9-716"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-chaudiere-8",
+      "firstName": "Catherine",
+      "lastName": "Chaudière",
+      "displayName": "Catherine Chaudière",
+      "birthSurname": "Chaudière",
+      "sex": "female",
+      "birthDate": "1520",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Daughter of the printer Regnault Chaudière and Geneviève Higman. Married to Jean Macé before Dec 1547: a 24 Feb 1548 act names Jean Macé among Regnault Chaudière's sons-in-law ('ses gendres et filles'). Alive 10 Aug 1564; dead by 6 Aug 1581.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Chaudière-8",
+          "url": "https://www.wikitree.com/wiki/Chaudi%C3%A8re-8"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-chaudiere-9",
+      "firstName": "Regnault",
+      "lastName": "Chaudière",
+      "displayName": "Regnault Chaudière",
+      "birthSurname": "Chaudière",
+      "sex": "male",
+      "birthDate": "1490",
+      "deathDate": "1554",
+      "confirmed": true,
+      "notes": "Birth year estimated (BnF authority: 14..–1554?). Renaissance printer-bookseller in Paris, active from 1516 (BnF/IdRef/BaTyR). Son-in-law of Guyonne Viart, widow of Jean Higman and later wife of Henri Estienne and Simon de Colines. In a 23 Dec 1521 notarial act he settled the estate of his parents, Nicolas Chaudière and Collette (Tassine?).",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        },
+        {
+          "type": "source",
+          "label": "BaTyR (Univ. Tours) – Regnault Chaudière, printer",
+          "url": "https://batyr.univ-tours.fr/fr/personne/115/"
+        },
+        {
+          "type": "source",
+          "label": "BnF – Chaudière, Regnault (14..–1554?)",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb12239039m"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Chaudière-9",
+          "url": "https://www.wikitree.com/wiki/Chaudi%C3%A8re-9"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-higman-281",
+      "firstName": "Geneviève",
+      "lastName": "Higman",
+      "displayName": "Geneviève Higman",
+      "birthSurname": "Higman",
+      "sex": "female",
+      "birthDate": "1496",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated (before 1500, when her father died). Daughter of the German-born Paris printer Jean Higman and Guyonne Viart. On 22–23 Oct 1523 she and Regnault Chaudière sold rents from her own property near Château-Thierry (notarial acts). Half-sister of the famous Estienne printers through her mother's second marriage.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Higman-281",
+          "url": "https://www.wikitree.com/wiki/Higman-281"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-higman-jean",
+      "firstName": "Jean (Johann)",
+      "lastName": "Higman",
+      "displayName": "Jean (Johann) Higman",
+      "birthSurname": "Higman",
+      "sex": "male",
+      "birthDate": "1460",
+      "deathDate": "1500",
+      "confirmed": true,
+      "notes": "Birth year estimated (he was a working printer by 1484). German-born printer-bookseller who settled in Paris by 1484 and worked with Wolfgang Hopyl. Died 1500. His widow Guyonne Viart then married Henri Estienne I, founder of the Estienne printing dynasty. He is the oldest documented blood ancestor in the tree.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Edward Worth Library – Women in the Estienne Family (Guyonne Viart)",
+          "url": "https://estiennes.edwardworthlibrary.ie/estienne-family/women-printers/"
+        },
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        }
+      ],
+      "birthplace": "Germany (Holy Roman Empire)",
+      "birthplaceLat": 51.1657,
+      "birthplaceLon": 10.4515,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r9-viart-guyonne",
+      "firstName": "Guyonne",
+      "lastName": "Viart",
+      "displayName": "Guyonne Viart",
+      "birthSurname": "Viart",
+      "sex": "female",
+      "birthDate": "1475",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. A printer's daughter who married three famous Paris printers: Jean Higman (d. 1500), Henri Estienne I (founder of the Estienne press), and Simon de Colines. Mother of Geneviève Higman. Birthplace unknown, so she has no map pin.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Edward Worth Library – Women in the Estienne Family (Guyonne Viart)",
+          "url": "https://estiennes.edwardworthlibrary.ie/estienne-family/women-printers/"
+        },
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-chaudiere-nicolas",
+      "firstName": "Nicolas",
+      "lastName": "Chaudière",
+      "displayName": "Nicolas Chaudière",
+      "birthSurname": "Chaudière",
+      "sex": "male",
+      "birthDate": "1460",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Named, already deceased, as Regnault Chaudière's father in a 23 Dec 1521 Paris notarial act settling the parents' estate. The family held property at Fleury-sous-Meudon. Birthplace unknown.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-tassine-collette",
+      "firstName": "Collette",
+      "lastName": "Tassine (?)",
+      "displayName": "Collette Tassine (?)",
+      "birthSurname": "Tassine (?)",
+      "sex": "female",
+      "birthDate": "1465",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Named, already deceased, as Regnault Chaudière's mother in a 23 Dec 1521 Paris notarial act. Her surname reading is uncertain in the source ('Tassine ( ? )'). Birthplace unknown.",
+      "links": [
+        {
+          "type": "source",
+          "label": "G. Brassard, 'Jean Macé et Catherine Chaudière' (Minutier central notarial acts, 2018)",
+          "url": "https://conversationsancetres.wordpress.com/2018/07/16/jean-mace-et-catherine-chaudiere/"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-pichon-7",
+      "firstName": "Philippe",
+      "lastName": "Pichon",
+      "displayName": "Philippe Pichon",
+      "birthSurname": "Pichon",
+      "sex": "male",
+      "birthDate": "1565",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born before c. 1565. Paris master wood-turner (maître tourneur en bois). Marriage contract with Médarde Vaquemoulin 28 Dec 1588 before Paris notaries Nicolas Robinot and Jean Charpentier (Minutier central, étude LXXXVIII), per Fichier Origine fiche 250006.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marie Pichon (fiche 250006)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/pichon"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Pichon-7",
+          "url": "https://www.wikitree.com/wiki/Pichon-7"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-vaquemoulin-1",
+      "firstName": "Médarde",
+      "lastName": "Vaquemoulin",
+      "displayName": "Médarde Vaquemoulin",
+      "birthSurname": "Vaquemoulin",
+      "sex": "female",
+      "birthDate": "1568",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Married Philippe Pichon by contract on 28 Dec 1588 (Paris). Mother of Marie Pichon (Fichier Origine fiche 250006).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marie Pichon (fiche 250006)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/pichon"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Vaquemoulin-1",
+          "url": "https://www.wikitree.com/wiki/Vaquemoulin-1"
+        }
+      ],
+      "birthplace": "Paris, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-pichon-75",
+      "firstName": "Claude",
+      "lastName": "Pichon",
+      "displayName": "Claude Pichon",
+      "birthSurname": "Pichon",
+      "sex": "male",
+      "birthDate": "1538",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Paternal grandfather of Marie Pichon per Fichier Origine (fiche 250006, researchers J.-P. Macouin and D. Savard). Dead before 1588.",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marie Pichon (fiche 250006)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/pichon"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Pichon-75",
+          "url": "https://www.wikitree.com/wiki/Pichon-75"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-perier-15",
+      "firstName": "Marie",
+      "lastName": "Perier",
+      "displayName": "Marie Perier",
+      "birthSurname": "Perier",
+      "sex": "female",
+      "birthDate": "1540",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Paternal grandmother of Marie Pichon per Fichier Origine (fiche 250006).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marie Pichon (fiche 250006)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/pichon"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Perier-15",
+          "url": "https://www.wikitree.com/wiki/Perier-15"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-vaquemoulin-5",
+      "firstName": "Jean",
+      "lastName": "Vaquemoulin",
+      "displayName": "Jean Vaquemoulin",
+      "birthSurname": "Vaquemoulin",
+      "sex": "male",
+      "birthDate": "1534",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Winegrower (vigneron). Maternal grandfather of Marie Pichon per Fichier Origine (fiche 250006).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marie Pichon (fiche 250006)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/pichon"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Vaquemoulin-5",
+          "url": "https://www.wikitree.com/wiki/Vaquemoulin-5"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-morel-176",
+      "firstName": "Jeanne",
+      "lastName": "Morel",
+      "displayName": "Jeanne Morel",
+      "birthSurname": "Morel",
+      "sex": "female",
+      "birthDate": "1537",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Maternal grandmother of Marie Pichon per Fichier Origine (fiche 250006).",
+      "links": [
+        {
+          "type": "source",
+          "label": "Fichier Origine – Marie Pichon (fiche 250006)",
+          "url": "https://www.fichierorigine.com/fr/repertoire/pichon"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Morel-176",
+          "url": "https://www.wikitree.com/wiki/Morel-176"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-toupin-4",
+      "firstName": "Toussaint",
+      "lastName": "Toupin",
+      "displayName": "Toussaint Toupin",
+      "birthSurname": "Toupin",
+      "sex": "male",
+      "birthDate": "1616",
+      "deathDate": "1676-08-10",
+      "confirmed": true,
+      "notes": "Birth year estimated (c. 1616); his parents are unknown. Sieur Dussault and de Bélair, seigneur des Écureuils (Pointe-aux-Écureuils). Probably arrived in Canada c. 1636; recorded at Sillery 25 Apr 1639. Married Marguerite Boucher. Died 10 Aug 1676 at Château-Richer.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Toupin-4",
+          "url": "https://www.wikitree.com/wiki/Toupin-4"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.6034,
+      "birthplaceLon": 1.8883,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r9-boucher-135",
+      "firstName": "Marguerite",
+      "lastName": "Boucher",
+      "displayName": "Marguerite Boucher",
+      "birthSurname": "Boucher",
+      "sex": "female",
+      "birthDate": "1631-07-28",
+      "deathDate": "1669-06-03",
+      "confirmed": true,
+      "notes": "Baptized 28 Jul 1631 at Mortagne-au-Perche, daughter of Gaspard Boucher and Nicole Lemaire (Fichier Origine fiche 240489). Came to New France with her parents in the Percheron migration. Sister of Pierre Boucher, governor of Trois-Rivières and founder of Boucherville. Died 3 Jun 1669 at Château-Richer.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Boucher-135",
+          "url": "https://www.wikitree.com/wiki/Boucher-135"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-boucher-1025",
+      "firstName": "Gaspard",
+      "lastName": "Boucher",
+      "displayName": "Gaspard Boucher",
+      "birthSurname": "Boucher",
+      "sex": "male",
+      "birthDate": "1599",
+      "deathDate": "1663",
+      "confirmed": true,
+      "notes": "Born c. 1599 in Notre-Dame parish, Mortagne-au-Perche, son of Jacques Boucher and Françoise Paigné. Percheron pioneer who brought his family to Québec in the 1630s. Father of Pierre Boucher (1622–1717): interpreter, governor of Trois-Rivières, ennobled by Louis XIV, and founder of Boucherville. Died at Trois-Rivières.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Boucher-1025",
+          "url": "https://www.wikitree.com/wiki/Boucher-1025"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-lemere-35",
+      "firstName": "Nicole",
+      "lastName": "Lemère (Lemaire)",
+      "displayName": "Nicole Lemère (Lemaire)",
+      "birthSurname": "Lemère (Lemaire)",
+      "sex": "female",
+      "birthDate": "1595-03-10",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Baptized 10 Mar 1595 at Notre-Dame de Mamers (diocese of Le Mans), daughter of Nicolas Lemère and Marie Castrie (Fichier Origine fiche 242456). Wife of Gaspard Boucher. Sources disagree on her death year, so it is left blank.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Lemère-35",
+          "url": "https://www.wikitree.com/wiki/Lem%C3%A8re-35"
+        }
+      ],
+      "birthplace": "Mamers, Maine, France",
+      "birthplaceLat": 48.3497,
+      "birthplaceLon": 0.3697,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-boucher-69",
+      "firstName": "Jacques",
+      "lastName": "Boucher",
+      "displayName": "Jacques Boucher",
+      "birthSurname": "Boucher",
+      "sex": "male",
+      "birthDate": "1560",
+      "deathDate": "1611",
+      "confirmed": true,
+      "notes": "Birth year estimated. Carpenter at Mortagne. Married Françoise Paigné (widow of Robert Jousse), perhaps 4 Jul 1582 at Saint-Langis. Died before 30 Jul 1611. His own father is not reliably documented, so no earlier generation is added.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Boucher-69",
+          "url": "https://www.wikitree.com/wiki/Boucher-69"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-paigne-17",
+      "firstName": "Françoise",
+      "lastName": "Paigné",
+      "displayName": "Françoise Paigné",
+      "birthSurname": "Paigné",
+      "sex": "female",
+      "birthDate": "1560",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Widow of Robert Jousse, then wife of Jacques Boucher. Mother of the pioneer Gaspard Boucher; her parents are unknown.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Paigné-17",
+          "url": "https://www.wikitree.com/wiki/Paign%C3%A9-17"
+        }
+      ],
+      "birthplace": "Perche, France",
+      "birthplaceLat": 48.45,
+      "birthplaceLon": 0.75,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r9-lemaire-5",
+      "firstName": "Nicolas",
+      "lastName": "Lemère (Lemaire)",
+      "displayName": "Nicolas Lemère (Lemaire)",
+      "birthSurname": "Lemère (Lemaire)",
+      "sex": "male",
+      "birthDate": "1570",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated from his children's births (1590s–1601). Father of Nicole (bapt. 1595) and Françoise (bapt. 12 Dec 1601), per Fichier Origine fiche 242456.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Lemaire-5",
+          "url": "https://www.wikitree.com/wiki/Lemaire-5"
+        }
+      ],
+      "birthplace": "Maine, France",
+      "birthplaceLat": 48.0061,
+      "birthplaceLon": 0.1996,
+      "birthplacePrecision": "state"
+    },
+    {
+      "id": "r9-castrie-2",
+      "firstName": "Marie",
+      "lastName": "Castrie (Gastrie)",
+      "displayName": "Marie Castrie (Gastrie)",
+      "birthSurname": "Castrie (Gastrie)",
+      "sex": "female",
+      "birthDate": "1570",
+      "deathDate": "1626-10-15",
+      "confirmed": true,
+      "notes": "Birth year estimated. Wife of Nicolas Lemère and mother of Nicole Lemère. Died 15 Oct 1626 at Mamers.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Castrie-2",
+          "url": "https://www.wikitree.com/wiki/Castrie-2"
+        }
+      ],
+      "birthplace": "Mamers, Maine, France",
+      "birthplaceLat": 48.3497,
+      "birthplaceLon": 0.3697,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-paradis-18",
+      "firstName": "Jacques",
+      "lastName": "Paradis",
+      "displayName": "Jacques Paradis",
+      "birthSurname": "Paradis",
+      "sex": "male",
+      "birthDate": "1641-03-24",
+      "deathDate": "1679-03-10",
+      "confirmed": true,
+      "notes": "Baptized 24 Mar 1641 at Notre-Dame de Mortagne, son of Pierre Paradis and Barbe Guyon. Father of Marie Paradis (b. 1671, Sainte-Famille, Île d'Orléans). Died 10 Mar 1679 at Saint-Pierre, Île d'Orléans.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Paradis-18",
+          "url": "https://www.wikitree.com/wiki/Paradis-18"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-miloy-4",
+      "firstName": "Jeanne Françoise",
+      "lastName": "Miloy",
+      "displayName": "Jeanne Françoise Miloy",
+      "birthSurname": "Miloy",
+      "sex": "female",
+      "birthDate": "1653-01-19",
+      "deathDate": "1708-11-25",
+      "confirmed": true,
+      "notes": "Born 19 Jan 1653 at Québec, daughter of Jean Milloir dit Dumaine and Jeanne Le Roy. Mother of Marie Paradis. Died 25 Nov 1708 at Saint-Pierre, Île d'Orléans.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Miloy-4",
+          "url": "https://www.wikitree.com/wiki/Miloy-4"
+        }
+      ],
+      "birthplace": "Québec, Nouvelle-France",
+      "birthplaceLat": 46.8131,
+      "birthplaceLon": -71.2075,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-milloir-1",
+      "firstName": "Jean",
+      "lastName": "Milloir dit Dumaine",
+      "displayName": "Jean Milloir dit Dumaine",
+      "birthSurname": "Milloir dit Dumaine",
+      "sex": "male",
+      "birthDate": "1616",
+      "deathDate": "1679-07-11",
+      "confirmed": true,
+      "notes": "Born c. 1616 at Saint-Léger (en Charnie), Maine, son of Pierre Milloir and Françoise Naoulet. Settled at Beauport, where he died 11 Jul 1679.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Milloir-1",
+          "url": "https://www.wikitree.com/wiki/Milloir-1"
+        }
+      ],
+      "birthplace": "Saint-Léger-en-Charnie, Maine, France",
+      "birthplaceLat": 48.0936,
+      "birthplaceLon": -0.3519,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-leroy-40",
+      "firstName": "Jeanne",
+      "lastName": "Le Roy",
+      "displayName": "Jeanne Le Roy",
+      "birthSurname": "Le Roy",
+      "sex": "female",
+      "birthDate": "1626",
+      "deathDate": "1674-08-23",
+      "confirmed": true,
+      "notes": "Born c. 1626 at Angers. One of the 'Filles à marier', the women who came to New France to marry before the royal Filles du Roi program. Married Jean Milloir 28 Nov 1651 at Notre-Dame de Québec. Died 23 Aug 1674 at Beaumont.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – LeRoy-40",
+          "url": "https://www.wikitree.com/wiki/LeRoy-40"
+        }
+      ],
+      "birthplace": "Angers, Anjou, France",
+      "birthplaceLat": 47.4784,
+      "birthplaceLon": -0.5632,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-paradis-16",
+      "firstName": "Pierre",
+      "lastName": "Paradis",
+      "displayName": "Pierre Paradis",
+      "birthSurname": "Paradis",
+      "sex": "male",
+      "birthDate": "1604-07-20",
+      "deathDate": "1675-01-29",
+      "confirmed": true,
+      "notes": "Born 18 Jul and baptized 20 Jul 1604 at Notre-Dame de Mortagne, son of Jacques Paradis and Michelle Pesle. Percheron pioneer and husband of Barbe Guyon. Died 29 Jan 1675 at Saint-Pierre, Île d'Orléans.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Paradis-16",
+          "url": "https://www.wikitree.com/wiki/Paradis-16"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-guyon-80",
+      "firstName": "Barbe",
+      "lastName": "Guyon",
+      "displayName": "Barbe Guyon",
+      "birthSurname": "Guyon",
+      "sex": "female",
+      "birthDate": "1617-04-19",
+      "deathDate": "1700-11-27",
+      "confirmed": true,
+      "notes": "Baptized 19 Apr 1617 at Saint-Jean de Mortagne, daughter of Jean Guyon du Buisson and Mathurine Robin. Came to Québec with her parents in 1634. Died 27 Nov 1700 at Saint-Pierre, Île d'Orléans.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Guyon-80",
+          "url": "https://www.wikitree.com/wiki/Guyon-80"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-guyon-78",
+      "firstName": "Jean",
+      "lastName": "Guyon du Buisson",
+      "displayName": "Jean Guyon du Buisson",
+      "birthSurname": "Guyon du Buisson",
+      "sex": "male",
+      "birthDate": "1592-09-18",
+      "deathDate": "1663-05-30",
+      "confirmed": true,
+      "notes": "Baptized 18 Sep 1592 at Saint-Aubin de Tourouvre, son of Jacques Guyon and Marie Huet. Master mason who led one of the first Percheron families to Québec in 1634 under Robert Giffard, settling at Beauport. Died 30 May 1663 at Beauport. Ancestor of a very large share of French-Canadian families.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Guyon-78",
+          "url": "https://www.wikitree.com/wiki/Guyon-78"
+        }
+      ],
+      "birthplace": "Tourouvre, Perche, France",
+      "birthplaceLat": 48.5893,
+      "birthplaceLon": 0.652,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-robin-180",
+      "firstName": "Mathurine",
+      "lastName": "Robin",
+      "displayName": "Mathurine Robin",
+      "birthSurname": "Robin",
+      "sex": "female",
+      "birthDate": "1593",
+      "deathDate": "1662-04-16",
+      "confirmed": true,
+      "notes": "Born c. 1593 at Mortagne. Wife of Jean Guyon and pioneer of Beauport (1634). Died 16 Apr 1662 at Beauport. Her parents (Eustache Robin and Mathurine Avrard) are not added because Fichier Origine gives them without citing sources.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Robin-180",
+          "url": "https://www.wikitree.com/wiki/Robin-180"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-guyon-79",
+      "firstName": "Jacques",
+      "lastName": "Guyon",
+      "displayName": "Jacques Guyon",
+      "birthSurname": "Guyon",
+      "sex": "male",
+      "birthDate": "1555",
+      "deathDate": "1623-09-29",
+      "confirmed": true,
+      "notes": "Born mid-1500s in France; birthplace unknown. Married Marie Huet before 15 Apr 1583 at Saint-Jean/Saint-Malo, Mortagne-au-Perche. Died 29 Sep 1623 (Tourouvre). Father of the pioneer Jean Guyon.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Guyon-79",
+          "url": "https://www.wikitree.com/wiki/Guyon-79"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-huet-18",
+      "firstName": "Marie",
+      "lastName": "Huet",
+      "displayName": "Marie Huet",
+      "birthSurname": "Huet",
+      "sex": "female",
+      "birthDate": "1562",
+      "deathDate": "1626-02-26",
+      "confirmed": true,
+      "notes": "Born mid-1500s in France; birthplace unknown. Wife of Jacques Guyon (married 1583, Mortagne). Buried 26 Feb 1626 at Mortagne. Her parents are not added because WikiTree marks them uncertain.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Huet-18",
+          "url": "https://www.wikitree.com/wiki/Huet-18"
+        }
+      ],
+      "birthplace": "",
+      "birthplaceLat": null,
+      "birthplaceLon": null,
+      "birthplacePrecision": ""
+    },
+    {
+      "id": "r9-paradis-25",
+      "firstName": "Jacques",
+      "lastName": "Paradis",
+      "displayName": "Jacques Paradis",
+      "birthSurname": "Paradis",
+      "sex": "male",
+      "birthDate": "1578",
+      "deathDate": "1632",
+      "confirmed": true,
+      "notes": "Birth year estimated. Master cutler (maître coutelier) at Mortagne. Died before 11 Feb 1632, when his widow attended their son Pierre's marriage contract.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Paradis-25",
+          "url": "https://www.wikitree.com/wiki/Paradis-25"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
+    },
+    {
+      "id": "r9-pesle-9",
+      "firstName": "Michelle",
+      "lastName": "Pesle (LePelle)",
+      "displayName": "Michelle Pesle (LePelle)",
+      "birthSurname": "Pesle (LePelle)",
+      "sex": "female",
+      "birthDate": "1580",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated; the spelling of her surname is uncertain (Pesle/Pelle/LePelle). Wife of Jacques Paradis and mother of Pierre Paradis (bapt. 1604). Alive in 1632.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pesle-9",
+          "url": "https://www.wikitree.com/wiki/Pesle-9"
+        }
+      ],
+      "birthplace": "Mortagne-au-Perche, Perche, France",
+      "birthplaceLat": 48.5203,
+      "birthplaceLon": 0.5469,
+      "birthplacePrecision": "city"
     }
   ],
   "marriages": [
@@ -9773,6 +11247,296 @@ export const family = {
         "r7-anna-delia-mcsherry-mahoney"
       ],
       "startDate": "1909-09-04",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-langevin-30-r9-martin-2028",
+      "spouses": [
+        "r9-langevin-30",
+        "r9-martin-2028"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-langevin-29-r9-mahay-1",
+      "spouses": [
+        "r9-langevin-29",
+        "r9-mahay-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-disle-1-r9-langevin-26",
+      "spouses": [
+        "r9-disle-1",
+        "r9-langevin-26"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-disle-2-r9-foureau-10",
+      "spouses": [
+        "r9-disle-2",
+        "r9-foureau-10"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-fauchard-1-r9-foureau-4",
+      "spouses": [
+        "r9-fauchard-1",
+        "r9-foureau-4"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-la-tremblaie-1-r9-mahay-2",
+      "spouses": [
+        "r9-la-tremblaie-1",
+        "r9-mahay-2"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-martin-2027-r9-sevestre-3",
+      "spouses": [
+        "r9-martin-2027",
+        "r9-sevestre-3"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-cote-319-r9-martin-2180",
+      "spouses": [
+        "r9-cote-319",
+        "r9-martin-2180"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-pichon-3-r9-sevestre-13",
+      "spouses": [
+        "r9-pichon-3",
+        "r9-sevestre-13"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-petitpas-70-r9-sevestre-16",
+      "spouses": [
+        "r9-petitpas-70",
+        "r9-sevestre-16"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-boucherot-1-r9-sevestre-5",
+      "spouses": [
+        "r9-boucherot-1",
+        "r9-sevestre-5"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-mace-925-r9-petitpas-40",
+      "spouses": [
+        "r9-mace-925",
+        "r9-petitpas-40"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-chaudiere-8-r9-mace-716",
+      "spouses": [
+        "r9-chaudiere-8",
+        "r9-mace-716"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-chaudiere-9-r9-higman-281",
+      "spouses": [
+        "r9-chaudiere-9",
+        "r9-higman-281"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-higman-jean-r9-viart-guyonne",
+      "spouses": [
+        "r9-higman-jean",
+        "r9-viart-guyonne"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-chaudiere-nicolas-r9-tassine-collette",
+      "spouses": [
+        "r9-chaudiere-nicolas",
+        "r9-tassine-collette"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-pichon-7-r9-vaquemoulin-1",
+      "spouses": [
+        "r9-pichon-7",
+        "r9-vaquemoulin-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-perier-15-r9-pichon-75",
+      "spouses": [
+        "r9-perier-15",
+        "r9-pichon-75"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-morel-176-r9-vaquemoulin-5",
+      "spouses": [
+        "r9-morel-176",
+        "r9-vaquemoulin-5"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-boucher-135-r9-toupin-4",
+      "spouses": [
+        "r9-boucher-135",
+        "r9-toupin-4"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-boucher-1025-r9-lemere-35",
+      "spouses": [
+        "r9-boucher-1025",
+        "r9-lemere-35"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-boucher-69-r9-paigne-17",
+      "spouses": [
+        "r9-boucher-69",
+        "r9-paigne-17"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-castrie-2-r9-lemaire-5",
+      "spouses": [
+        "r9-castrie-2",
+        "r9-lemaire-5"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-miloy-4-r9-paradis-18",
+      "spouses": [
+        "r9-miloy-4",
+        "r9-paradis-18"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-leroy-40-r9-milloir-1",
+      "spouses": [
+        "r9-leroy-40",
+        "r9-milloir-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-guyon-80-r9-paradis-16",
+      "spouses": [
+        "r9-guyon-80",
+        "r9-paradis-16"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-guyon-78-r9-robin-180",
+      "spouses": [
+        "r9-guyon-78",
+        "r9-robin-180"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-guyon-79-r9-huet-18",
+      "spouses": [
+        "r9-guyon-79",
+        "r9-huet-18"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "m-r9-paradis-25-r9-pesle-9",
+      "spouses": [
+        "r9-paradis-25",
+        "r9-pesle-9"
+      ],
+      "startDate": "",
       "endDate": "",
       "status": "married"
     }
@@ -12267,6 +14031,354 @@ export const family = {
         "mother"
       ],
       "marriageId": "m-r7-patrick-mcsharry--bridget-rooney"
+    },
+    {
+      "childId": "r9-langevin-30",
+      "parentIds": [
+        "r9-langevin-29",
+        "r9-mahay-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-langevin-29-r9-mahay-1"
+    },
+    {
+      "childId": "r9-martin-2028",
+      "parentIds": [
+        "r9-martin-2027",
+        "r9-sevestre-3"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-martin-2027-r9-sevestre-3"
+    },
+    {
+      "childId": "r9-langevin-29",
+      "parentIds": [
+        "r9-langevin-26",
+        "r9-disle-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-disle-1-r9-langevin-26"
+    },
+    {
+      "childId": "r9-mahay-1",
+      "parentIds": [
+        "r9-mahay-2",
+        "r9-la-tremblaie-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-la-tremblaie-1-r9-mahay-2"
+    },
+    {
+      "childId": "r9-disle-1",
+      "parentIds": [
+        "r9-disle-2",
+        "r9-foureau-10"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-disle-2-r9-foureau-10"
+    },
+    {
+      "childId": "r9-foureau-10",
+      "parentIds": [
+        "r9-foureau-4",
+        "r9-fauchard-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-fauchard-1-r9-foureau-4"
+    },
+    {
+      "childId": "r9-martin-2027",
+      "parentIds": [
+        "r9-martin-2180",
+        "r9-cote-319"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-cote-319-r9-martin-2180"
+    },
+    {
+      "childId": "r9-sevestre-3",
+      "parentIds": [
+        "r9-sevestre-13",
+        "r9-pichon-3"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-pichon-3-r9-sevestre-13"
+    },
+    {
+      "childId": "r9-sevestre-13",
+      "parentIds": [
+        "r9-sevestre-16",
+        "r9-petitpas-70"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-petitpas-70-r9-sevestre-16"
+    },
+    {
+      "childId": "r9-pichon-3",
+      "parentIds": [
+        "r9-pichon-7",
+        "r9-vaquemoulin-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-pichon-7-r9-vaquemoulin-1"
+    },
+    {
+      "childId": "r9-sevestre-16",
+      "parentIds": [
+        "r9-sevestre-5",
+        "r9-boucherot-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-boucherot-1-r9-sevestre-5"
+    },
+    {
+      "childId": "r9-petitpas-70",
+      "parentIds": [
+        "r9-petitpas-40",
+        "r9-mace-925"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-mace-925-r9-petitpas-40"
+    },
+    {
+      "childId": "r9-mace-925",
+      "parentIds": [
+        "r9-mace-716",
+        "r9-chaudiere-8"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-chaudiere-8-r9-mace-716"
+    },
+    {
+      "childId": "r9-chaudiere-8",
+      "parentIds": [
+        "r9-chaudiere-9",
+        "r9-higman-281"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-chaudiere-9-r9-higman-281"
+    },
+    {
+      "childId": "r9-chaudiere-9",
+      "parentIds": [
+        "r9-chaudiere-nicolas",
+        "r9-tassine-collette"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-chaudiere-nicolas-r9-tassine-collette"
+    },
+    {
+      "childId": "r9-higman-281",
+      "parentIds": [
+        "r9-higman-jean",
+        "r9-viart-guyonne"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-higman-jean-r9-viart-guyonne"
+    },
+    {
+      "childId": "r9-pichon-7",
+      "parentIds": [
+        "r9-pichon-75",
+        "r9-perier-15"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-perier-15-r9-pichon-75"
+    },
+    {
+      "childId": "r9-vaquemoulin-1",
+      "parentIds": [
+        "r9-vaquemoulin-5",
+        "r9-morel-176"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-morel-176-r9-vaquemoulin-5"
+    },
+    {
+      "childId": "r9-boucher-135",
+      "parentIds": [
+        "r9-boucher-1025",
+        "r9-lemere-35"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-boucher-1025-r9-lemere-35"
+    },
+    {
+      "childId": "r9-boucher-1025",
+      "parentIds": [
+        "r9-boucher-69",
+        "r9-paigne-17"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-boucher-69-r9-paigne-17"
+    },
+    {
+      "childId": "r9-lemere-35",
+      "parentIds": [
+        "r9-lemaire-5",
+        "r9-castrie-2"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-castrie-2-r9-lemaire-5"
+    },
+    {
+      "childId": "r9-paradis-18",
+      "parentIds": [
+        "r9-paradis-16",
+        "r9-guyon-80"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-guyon-80-r9-paradis-16"
+    },
+    {
+      "childId": "r9-miloy-4",
+      "parentIds": [
+        "r9-milloir-1",
+        "r9-leroy-40"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-leroy-40-r9-milloir-1"
+    },
+    {
+      "childId": "r9-paradis-16",
+      "parentIds": [
+        "r9-paradis-25",
+        "r9-pesle-9"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-paradis-25-r9-pesle-9"
+    },
+    {
+      "childId": "r9-guyon-80",
+      "parentIds": [
+        "r9-guyon-78",
+        "r9-robin-180"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-guyon-78-r9-robin-180"
+    },
+    {
+      "childId": "r9-guyon-78",
+      "parentIds": [
+        "r9-guyon-79",
+        "r9-huet-18"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-guyon-79-r9-huet-18"
+    },
+    {
+      "childId": "r5-langevin-33",
+      "parentIds": [
+        "r9-langevin-30",
+        "r9-martin-2028"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-langevin-30-r9-martin-2028"
+    },
+    {
+      "childId": "r5-toupin-23",
+      "parentIds": [
+        "r9-toupin-4",
+        "r9-boucher-135"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-boucher-135-r9-toupin-4"
+    },
+    {
+      "childId": "r5-paradis-106",
+      "parentIds": [
+        "r9-paradis-18",
+        "r9-miloy-4"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "m-r9-miloy-4-r9-paradis-18"
     }
   ]
 };

@@ -6,6 +6,7 @@ import { bloodRelativeIds, findOldestAncestor, mcsherryLineIds } from "./model.j
 import { EMPTY_QUERY, describeQuery, runSearch } from "./search.js";
 import { createBirthplaceMap } from "./map.js";
 import { connectorPaths } from "./geometry.js";
+import { NOTABLE_GROUPS, notableCards } from "./notables.js";
 import {
   applyPersonDraft,
   childLinkOf,
@@ -14,6 +15,8 @@ import {
   deletePerson,
   formatDate,
   isEndedStatus,
+  birthIsApproximate,
+  formatBirth,
   lifespan,
   marriagesOf,
   mergeDocuments,
@@ -40,6 +43,8 @@ const state = {
   layout: null,
   view: { tx: 40, ty: 40, scale: 1 },
   fitted: false,
+  notables: [],
+  notableGroup: "all",
 };
 
 const viewport = document.querySelector("#viewport");
@@ -353,7 +358,7 @@ function renderPanel() {
     return personRow(spouse, spouse?.id, statusLabel(marriage.status), dates);
   });
   const fullName = personLabel(person);
-  const born = person.birthDate ? `Born ${formatDate(person.birthDate)}` : "";
+  const born = person.birthDate ? `Born ${formatBirth(person)}` : "";
   const died = person.deathDate ? `Died ${formatDate(person.deathDate)}` : "";
   const { places, notes } = splitDetails(person.notes);
   const siblingButtons = siblingsOf(state.doc, person.id)
@@ -371,12 +376,13 @@ function renderPanel() {
       el("div", {}, [
         el("h2", { id: "panel-name", text: fullName }),
         el("p", { class: "relation", text: relationPhrase(person.id) }),
+        birthIsApproximate(person) ? el("p", { class: "meta", text: lifespan(person) }) : null,
         person.confirmed === false ? el("span", { class: "tag", text: "Unconfirmed" }) : null,
       ]),
       el("button", { type: "button", class: "icon", "aria-label": "Close", onclick: closePanel, text: "×" }),
     ]),
     el("div", { class: "panel-body" }, [
-      person.birthSurname ? el("p", { class: "meta", text: `Maiden name: ${person.birthSurname}` }) : null,
+      birthSurnameLine(person),
       born || died ? el("p", { class: "meta", text: [born, died].filter(Boolean).join(" · ") }) : null,
       person.birthplace ? el("p", { class: "meta", text: birthplaceLine(person) }) : null,
       ancestrySection(person.id),
@@ -420,6 +426,11 @@ function formatPercent(value) {
   return `${Number.isInteger(rounded) ? rounded.toFixed(0) : rounded.toFixed(1)}%`;
 }
 
+function slicePercent(slice) {
+  if (slice.share > 0 && slice.percent < 0.05) return "<0.1%";
+  return formatPercent(slice.percent);
+}
+
 function ancestrySection(personId) {
   const breakdown = ancestryBreakdown(state.doc, personId);
   const slices = breakdown.slices;
@@ -435,7 +446,7 @@ function ancestrySection(personId) {
   svg.setAttribute("class", "ancestry-chart");
   svg.setAttribute("viewBox", "0 0 120 120");
   svg.setAttribute("role", "img");
-  svg.setAttribute("aria-label", slices.map((slice) => `${slice.label} ${formatPercent(slice.percent)}`).join(", "));
+  svg.setAttribute("aria-label", slices.map((slice) => `${slice.label} ${slicePercent(slice)}`).join(", "));
   let offset = 0;
   for (const slice of slices) {
     const gap = slices.length > 1 && slice.share > 0.012 ? 1.4 : 0;
@@ -457,7 +468,7 @@ function ancestrySection(personId) {
   const legend = el("ul", { class: "ancestry-legend" }, slices.map((slice) => el("li", {}, [
     el("i", { style: `background:${colorForOrigin(slice.label)}` }),
     el("span", { text: slice.label }),
-    el("b", { text: formatPercent(slice.percent) }),
+    el("b", { text: slicePercent(slice) }),
   ])));
   const coverage = Math.round(breakdown.documentedShare * 1000) / 10;
   return el("section", { class: "section ancestry" }, [
@@ -865,6 +876,13 @@ async function loadSeed() {
   return { doc: normalize(sample), origin: "sample" };
 }
 
+function birthSurnameLine(person) {
+  const surname = String(person.birthSurname || "").trim();
+  if (!surname || surname.toLowerCase() === String(person.lastName || "").trim().toLowerCase()) return null;
+  const label = person.sex === "female" ? "Maiden name" : "Birth surname";
+  return el("p", { class: "meta", text: `${label}: ${surname}` });
+}
+
 function birthplaceLine(person) {
   const approximate = person.birthplacePrecision && person.birthplacePrecision !== "city";
   return `Birthplace: ${person.birthplace}${approximate ? " (approximate)" : ""}`;
@@ -874,14 +892,17 @@ function showView(mode) {
   const mapView = document.querySelector("#map-view");
   const tree = document.querySelector("#viewport");
   const searchView = document.querySelector("#search-view");
+  const notableView = document.querySelector("#notable-view");
   mapView.hidden = mode !== "map";
   tree.hidden = mode !== "tree";
   searchView.hidden = mode !== "search";
-  for (const [id, view] of [["tab-tree", "tree"], ["tab-map", "map"], ["tab-search", "search"]]) {
+  notableView.hidden = mode !== "notable";
+  for (const [id, view] of [["tab-tree", "tree"], ["tab-map", "map"], ["tab-search", "search"], ["tab-notable", "notable"]]) {
     const tab = document.querySelector(`#${id}`);
     tab.classList.toggle("on", mode === view);
     tab.setAttribute("aria-selected", mode === view ? "true" : "false");
   }
+  if (mode === "notable") paintNotables();
   if (mode === "map") {
     closePanel();
     birthMap.show();
@@ -984,6 +1005,7 @@ function chooseViewer(id) {
   paintViewer();
   if (state.bloodOnly) renderTree(false);
   if (!document.querySelector("#search-view").hidden) paintQuery();
+  if (!document.querySelector("#notable-view").hidden) paintNotables();
   showView("tree");
   selectPerson(person.id, { zoom: true });
 }
@@ -1205,6 +1227,8 @@ function bind() {
   document.querySelector("#tab-tree").addEventListener("click", () => showView("tree"));
   document.querySelector("#tab-map").addEventListener("click", () => showView("map"));
   document.querySelector("#tab-search").addEventListener("click", () => showView("search"));
+  document.querySelector("#tab-notable").addEventListener("click", () => showView("notable"));
+  mountNotables();
   mountQueryPage();
   document.querySelector("#add-person").addEventListener("click", () => openEditor(null));
   document.querySelector("#export-json").addEventListener("click", exportJson);
@@ -1318,6 +1342,68 @@ function bind() {
   viewport.addEventListener("pointercancel", endPointer);
 }
 
+function notableInTree() {
+  return notableCards(state.doc, state.notables, viewerId(), "all");
+}
+
+function paintNotableCount() {
+  const count = state.doc ? notableInTree().length : 0;
+  const badge = document.querySelector("#notable-count");
+  if (badge) badge.textContent = String(count);
+}
+
+function paintNotables() {
+  paintNotableCount();
+  const filters = document.querySelector("#notable-filters");
+  const grid = document.querySelector("#notable-grid");
+  if (!filters || !grid || !state.doc) return;
+  filters.replaceChildren(...NOTABLE_GROUPS.map((group) => el("button", {
+    type: "button",
+    class: `preset${state.notableGroup === group.id ? " on" : ""}`,
+    onclick: () => {
+      state.notableGroup = group.id;
+      paintNotables();
+    },
+  }, [document.createTextNode(group.label)])));
+  const cards = notableCards(state.doc, state.notables, viewerId(), state.notableGroup);
+  grid.replaceChildren(...(cards.length ? cards.map((card) => el("button", {
+    type: "button",
+    class: "notable-card",
+    onclick: () => {
+      showView("tree");
+      selectPerson(card.id, { zoom: true });
+    },
+  }, [
+    el("span", { class: "notable-cat", text: card.category }),
+    el("strong", { text: card.name }),
+    el("span", { class: "notable-years", text: card.years }),
+    el("span", { class: "notable-rel", text: card.relation }),
+    el("p", { text: card.bio }),
+  ])) : [el("p", { class: "quiet", text: "No notable people in this view." })]));
+}
+
+function mountNotables() {
+  paintNotableCount();
+}
+
+async function loadNotables() {
+  if (location.protocol === "file:") {
+    try {
+      const mod = await import("../data/notables.js");
+      return Array.isArray(mod.notables) ? mod.notables : [];
+    } catch {
+      return [];
+    }
+  }
+  try {
+    const response = await fetch("data/notables.json", { cache: "no-store" });
+    if (response.ok) return await response.json();
+  } catch {
+    /* missing file */
+  }
+  return [];
+}
+
 const stored = localStorage.getItem(STORAGE_KEY);
 if (stored) {
   try {
@@ -1331,6 +1417,10 @@ if (stored) {
 }
 
 bind();
+loadNotables().then((notables) => {
+  state.notables = Array.isArray(notables) ? notables : [];
+  paintNotables();
+});
 if (state.doc) {
   initViewer();
   renderTree(true);
@@ -1340,5 +1430,6 @@ if (state.doc) {
     state.origin = seed.origin;
     initViewer();
     renderTree(true);
+    paintNotableCount();
   });
 }

@@ -103,7 +103,7 @@ export function ancestryBreakdown(doc, personId) {
     return { slices: [], documentedShare: 0, documentedAncestors: 0 };
   }
   walk(personId, 1, new Set());
-  const documented = [...weights.entries()].filter(([label, weight]) => label !== "Undocumented" && weight > 0.0005);
+  const documented = [...weights.entries()].filter(([label, weight]) => label !== "Undocumented" && weight > 1e-9);
   const documentedShare = documented.reduce((sum, [, weight]) => sum + weight, 0);
   documented.sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]));
   if (documentedShare <= 0.0005) {

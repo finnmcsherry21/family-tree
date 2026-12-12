@@ -16,10 +16,10 @@ const irishIds = [
 ];
 
 test("the civil-register Irish ancestors and corrected births are in the tree", () => {
-  assert.equal(family.people.length, 337);
+  assert.equal(family.people.length, 395);
   assert.equal(family.people.some((person) => person.confirmed === false), false);
   const known = family.people.filter((person) => typeof person.birthplaceLat === "number" && typeof person.birthplaceLon === "number");
-  assert.equal(known.length, 192);
+  assert.equal(known.length, 241);
   const thomas = family.people.find((person) => person.id === "obit-thomas-spillane");
   assert.equal(thomas.birthplace, "Ringabella, Ballyfeard, Kinsale, County Cork, Ireland");
   assert.equal(thomas.birthplacePrecision, "city");
@@ -83,5 +83,5 @@ test("born before a year keeps only earlier births", () => {
   const result = runSearch(family, { bornBefore: "1700", sort: "oldest" });
   assert.ok(result.total > 0);
   for (const person of result.people) assert.ok(Number(person.birthDate.slice(0, 4)) < 1700);
-  assert.equal(result.people[0].birthDate.slice(0, 4), "1633");
+  assert.equal(result.people[0].birthDate.slice(0, 4), "1460");
 });
