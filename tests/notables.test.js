@@ -34,18 +34,18 @@ function assertClean(layout) {
 }
 
 test("every notable person is in the tree and the files stay in sync", () => {
-  assert.equal(notables.length, 32);
+  assert.equal(notables.length, 50);
   assert.match(notablesModule, /export const notables = /);
   const ids = new Set(family.people.map((person) => person.id));
   for (const notable of notables) assert.equal(ids.has(notable.id), true, notable.id);
-  assert.equal(family.people.length, 534);
+  assert.equal(family.people.length, 617);
   assert.equal(family.people.filter((person) => person.confirmed === false).length, 0);
-  assert.equal(family.people.filter((person) => typeof person.birthplaceLat === "number").length, 288);
+  assert.equal(family.people.filter((person) => typeof person.birthplaceLat === "number").length, 376);
 });
 
 test("notable cards use the saved bio and the relation for whoever is viewing", () => {
   const asFinn = notableCards(family, notables, "fe-START");
-  assert.equal(asFinn.length, 32);
+  assert.equal(asFinn.length, 50);
   const marie = asFinn.find((card) => card.id === "r11-marie-miteouamigoukoue");
   assert.equal(marie.category, "Indigenous Ancestor");
   assert.equal(marie.years, "c. 1631–1699");
@@ -95,7 +95,7 @@ test("the full tree, Kelli's blood relatives, and the McSherry line still have n
   assertClean(filteredLayout(bloodRelativeIds(family, "fe-START")));
   assertClean(filteredLayout(bloodRelativeIds(family, "fe-XTZ6Z")));
   assertClean(filteredLayout(mcsherryLineIds(family, "fe-START")));
-  assert.equal(layoutTree(family, { includeUnconfirmed: true }).cards.length, 534);
+  assert.equal(layoutTree(family, { includeUnconfirmed: true }).cards.length, 617);
   const squire = notableCards(family, notables, "fe-START").find((card) => card.id === "r12-squire-boone");
   assert.equal(squire.relation, "9th-great-grandfather");
   assert.equal(squire.category, "Pioneer");
@@ -107,6 +107,11 @@ test("the full tree, Kelli's blood relatives, and the McSherry line still have n
   const frontier = notableCards(family, notables, "fe-START", "frontier");
   assert.equal(frontier.some((card) => card.id === "r12-sarah-boone"), true);
   assert.equal(frontier.some((card) => card.id === "r12-john-rotterdam"), false);
+  const marguerite = notableCards(family, notables, "fe-START").find((card) => card.id === "r13-wt-tenard-5");
+  assert.equal(marguerite.relation, "10th-great-grandmother");
+  assert.equal(marguerite.category, "Fille du Roi");
+  assert.equal(notableCards(family, notables, "fe-XTZ6Z").find((card) => card.id === "r13-wt-powell-539").relation, "9th-great-grandfather");
+  assert.equal(notableCards(family, notables, "fe-START", "new-france").some((card) => card.id === "r13-wt-lauzon-14"), true);
   const picard = family.people.find((person) => person.id === "r5-picard-82");
   const michelle = family.people.find((person) => person.id === "r11-bourdeau-barbe-M-F-M");
   assert.equal(picard.displayName, "Marie Anne Picard");

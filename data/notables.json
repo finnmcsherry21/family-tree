@@ -254,5 +254,149 @@
     "category": "Immigrant",
     "group": "frontier",
     "bio": "Welsh Quaker who settled Gwynedd, Pennsylvania, in 1708. His Morgan Log House still stands, and he was Daniel Boone's maternal grandfather."
+  },
+  {
+    "id": "r13-wt-tenard-5",
+    "name": "Marguerite Ténard",
+    "years": "1631–1678",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi who arrived in 1665. Born in Milly-la-Forêt, she married Charles Boyer and died at La Prairie in 1678."
+  },
+  {
+    "id": "r13-wt-lauzon-14",
+    "name": "Gilles Lauzon",
+    "years": "1630–1687",
+    "category": "Grande Recrue",
+    "group": "new-france",
+    "bio": "Member of the 1653 Grande Recrue that saved Montréal. He came from Caen and died at Ville-Marie in 1687."
+  },
+  {
+    "id": "r13-wt-pomponnelle-2",
+    "name": "Marie Pomponnelle",
+    "years": "1630–1700",
+    "category": "Fille à marier",
+    "group": "new-france",
+    "bio": "Counted among the Filles à marier. Born at Longèves in Aunis, she died at Varennes in 1700."
+  },
+  {
+    "id": "r13-wt-petit-728",
+    "name": "Marie Thérèse Petit",
+    "years": "1652–1738",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi who arrived in 1669. Born in Paris, she died at Contrecœur in 1738."
+  },
+  {
+    "id": "r13-wt-baille-1",
+    "name": "Catherine Baille",
+    "years": "1642–1677",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi from Fécamp in Normandy. She died at Dombourg, Québec, in 1677."
+  },
+  {
+    "id": "r13-wt-picard-236",
+    "name": "Hugues Picard",
+    "years": "1627–1707",
+    "category": "Grande Recrue",
+    "group": "new-france",
+    "bio": "Hugues Picard dit Lafortune, member of the 1653 Grande Recrue to Montréal. He lived there until 1707."
+  },
+  {
+    "id": "r13-wt-suire-63",
+    "name": "Daniel Suire",
+    "years": "1638–1678",
+    "category": "Merchant",
+    "group": "new-france",
+    "bio": "Protestant La Rochelle merchant-outfitter who chartered supply ships to Québec from 1655 to 1663."
+  },
+  {
+    "id": "r13-wt-gargottin-1",
+    "name": "Louise Gargottin",
+    "years": "1641–1704",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi from La Rochelle. She died at L'Ange-Gardien in 1704."
+  },
+  {
+    "id": "r13-wt-lemaitre-106",
+    "name": "Denise Lemaître",
+    "years": "1636–1691",
+    "category": "New France",
+    "group": "new-france",
+    "bio": "Paris-born mother of the Perras children. She was killed by the Iroquois at Côte Saint-Lambert on 29 Oct 1691."
+  },
+  {
+    "id": "r13-wt-ducharme-69",
+    "name": "Catherine Ducharme",
+    "years": "1657–1719",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi, first mentioned in Canada in 1671. Born in Paris, she died at Montréal in 1719."
+  },
+  {
+    "id": "r13-wt-godillon-1",
+    "name": "Élisabeth Godillon",
+    "years": "1649–1715",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi who arrived in 1670. Born at Blois, she died at Lachenaie in 1715."
+  },
+  {
+    "id": "r13-wt-barbier-43",
+    "name": "Jeanne Barbier",
+    "years": "1650–1689",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi from Rethel in Champagne. She died in New France in 1689."
+  },
+  {
+    "id": "r13-wt-bouvier-36",
+    "name": "Michel Bouvier",
+    "years": "1633–1703",
+    "category": "Grande Recrue",
+    "group": "new-france",
+    "bio": "Member of the 1653 Grande Recrue, contracted at La Flèche on 15 Apr 1653. He died at Lachine in 1703."
+  },
+  {
+    "id": "r13-wt-duval-313",
+    "name": "Michelle Duval",
+    "years": "1652–1711",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi from Chartres. She died at Charlesbourg in 1711."
+  },
+  {
+    "id": "r13-wt-gilles-1",
+    "name": "Jeanne Gilles",
+    "years": "1648–1708",
+    "category": "Fille du Roi",
+    "group": "new-france",
+    "bio": "Fille du Roi who arrived on 31 Jul 1670 aboard La Nouvelle France. She died at Montréal in 1708."
+  },
+  {
+    "id": "r13-wt-sauvageau-44",
+    "name": "René Sauvageau",
+    "years": "1634–1689",
+    "category": "Military",
+    "group": "military",
+    "bio": "Surgeon with the Carignan-Salières Regiment. Born at Saumur, he died at Lachenaie in 1689."
+  },
+  {
+    "id": "r13-wt-fevrier-34",
+    "name": "Christophe Février",
+    "years": "1634–1695",
+    "category": "Military",
+    "group": "military",
+    "bio": "Soldier of the Carignan-Salières Regiment. Born at Mantes, he died at Boucherville in 1695."
+  },
+  {
+    "id": "r13-wt-powell-539",
+    "name": "Rowland Powell",
+    "years": "1670–1726",
+    "category": "Quaker",
+    "group": "frontier",
+    "bio": "Welsh Quaker founder-settler of the Welsh Tract in Pennsylvania, who emigrated from Carmarthen about 1694."
   }
 ]

@@ -21,11 +21,12 @@
       <div class="viewing-as">
         <label for="view-as">Viewing as</label>
         <div class="view-as-box">
-          <input id="view-as" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="view-as-list" placeholder="Choose a person">
+          <input id="view-as" type="search" autocomplete="off" spellcheck="false" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="view-as-list" placeholder="Viewing as">
           <button type="button" id="view-as-reset" hidden aria-label="Back to Finn McSherry">Finn</button>
           <div id="view-as-list" class="search-results" role="listbox" hidden></div>
         </div>
       </div>
+      <button type="button" id="more-tools" aria-expanded="false" aria-controls="tool-actions">More</button>
       <div class="search">
         <label class="sr-only" for="search">Search people</label>
         <input id="search" type="search" placeholder="Search names…" autocomplete="off" spellcheck="false">
@@ -41,16 +42,20 @@
         <button type="button" id="oldest-ancestor">Oldest Ancestor</button>
         <label class="check" for="blood-only">
           <input id="blood-only" type="checkbox">
-          <span>Blood relatives only</span>
+          <span class="check-long">Blood relatives only</span>
+          <span class="check-short">Blood only</span>
         </label>
         <label class="check" for="mcsherry-line">
           <input id="mcsherry-line" type="checkbox">
-          <span>McSherry line</span>
+          <span class="check-long">McSherry line</span>
+          <span class="check-short">McSherry</span>
         </label>
-        <button type="button" id="add-person" class="primary">Add person</button>
-        <button type="button" id="import-open">Import</button>
-        <button type="button" id="export-json">Export</button>
-        <button type="button" id="reset-tree">Reset</button>
+        <div id="tool-actions" class="tool-actions">
+          <button type="button" id="add-person" class="primary">Add person</button>
+          <button type="button" id="import-open">Import</button>
+          <button type="button" id="export-json">Export</button>
+          <button type="button" id="reset-tree">Reset</button>
+        </div>
       </div>
     </header>
     <p id="banner" class="banner" hidden></p>
@@ -98,6 +103,7 @@
           <button type="button" id="zoom-label" class="zoom-label">100%</button>
           <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
           <button type="button" id="zoom-fit">Fit</button>
+          <button type="button" id="zoom-center">Center</button>
         </div>
       </div>
     </main>

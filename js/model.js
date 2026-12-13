@@ -237,7 +237,7 @@ function coordOrNull(value) {
 
 function normPrecision(value) {
   const precision = asString(value).toLowerCase();
-  if (precision === "city" || precision === "county" || precision === "state" || precision === "country" || precision === "region" || precision === "approximate") return precision;
+  if (precision === "city" || precision === "exact" || precision === "county" || precision === "state" || precision === "country" || precision === "region" || precision === "approximate") return precision;
   return "";
 }
 

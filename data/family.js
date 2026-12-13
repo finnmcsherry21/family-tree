@@ -11463,21 +11463,26 @@ export const family = {
       "displayName": "Marie Boyer",
       "birthSurname": "Boyer",
       "sex": "female",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1667-08-24",
+      "deathDate": "1749-10-10",
       "confirmed": true,
-      "notes": "BOYER Marie. Married 1684 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: mother ambiguous ()",
+      "notes": "BOYER Marie. Married 1684 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Research note: mother ambiguous () WikiTree Boyer-683: b. 24 Aug 1667 Montréal, m. André Forand 30 Dec 1684 La Prairie, d. 10 Oct 1749 Yamaska.",
       "links": [
         {
           "type": "source",
           "label": "PRDH-IGD",
           "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Boyer (Boyer-683)",
+          "url": "https://www.wikitree.com/wiki/Boyer-683"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.5019,
+      "birthplaceLon": -73.5674,
+      "birthplacePrecision": "exact"
     },
     {
       "id": "r11-perrier-pierre-F-F",
@@ -12153,21 +12158,26 @@ export const family = {
       "displayName": "Charles Boyer",
       "birthSurname": "Boyer",
       "sex": "male",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1631",
+      "deathDate": "1698-02-16",
       "confirmed": true,
-      "notes": "BOYER Charles. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "notes": "BOYER Charles. Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Identified as WikiTree Boyer-29 (b. c.1631 Vasles, Poitou; d. 16 Feb 1698): his daughter Marie (b. 24 Aug 1667 Montréal) married André Forand 30 Dec 1684 at La Prairie, and his son Antoine Boyer (r5-boyer-28) is already in the tree. Wife: Fille du Roi Marguerite Ténard.",
       "links": [
         {
           "type": "source",
           "label": "PRDH-IGD",
           "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Charles Boyer (Boyer-29)",
+          "url": "https://www.wikitree.com/wiki/Boyer-29"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Vasles, Poitou, France",
+      "birthplaceLat": 46.5767,
+      "birthplaceLon": -0.0833,
+      "birthplacePrecision": "exact"
     },
     {
       "id": "r11-bourdeau-barbe-M-F-F",
@@ -12199,21 +12209,26 @@ export const family = {
       "displayName": "Michelle Picard",
       "birthSurname": "Picard",
       "sex": "female",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1661-07-06",
+      "deathDate": "1710-04-15",
       "confirmed": true,
-      "notes": "PICARD Michelle. Married 1676 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Distinct from Marie Anne Picard (r5-picard-82, b. 1663, mother of Charles Diel).",
+      "notes": "PICARD Michelle. Married 1676 at Montréal (Notre-Dame-de-Montréal). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. Distinct from Marie Anne Picard (r5-picard-82, b. 1663, mother of Charles Diel). WikiTree Picard-14: b. 6 Jul 1661 Montréal, daughter of Hugues Picard dit Lafortune & Antoinette de Liercourt; m. Mathieu Gervais 31 Aug 1676 Notre-Dame de Montréal; d. 15 Apr 1710. Sister of Marie Anne Picard (r5-picard-82) – pedigree collapse.",
       "links": [
         {
           "type": "source",
           "label": "PRDH-IGD",
           "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Michelle Picard (Picard-14)",
+          "url": "https://www.wikitree.com/wiki/Picard-14"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.5019,
+      "birthplaceLon": -73.5674,
+      "birthplacePrecision": "exact"
     },
     {
       "id": "r11-bourdeau-barbe-F-M-F",
@@ -12222,21 +12237,26 @@ export const family = {
       "displayName": "Jean Perras",
       "birthSurname": "Perras",
       "sex": "male",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1668-08-26",
+      "deathDate": "1736-10-12",
       "confirmed": true,
-      "notes": "PERRAS Jean. Married 1701 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "notes": "PERRAS Jean. Married 1701 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. WikiTree Perras-5: b. 26 Aug 1668 Montréal, son of Pierre Perras & Denise Lemaître; m. (2) Marie Madeleine Roy 25 Oct 1701 La Prairie; d. 12 Oct 1736 La Prairie. Brother of Marie Perras (r5-perras-7) – pedigree collapse.",
       "links": [
         {
           "type": "source",
           "label": "PRDH-IGD",
           "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Perras (Perras-5)",
+          "url": "https://www.wikitree.com/wiki/Perras-5"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "Montréal, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.5019,
+      "birthplaceLon": -73.5674,
+      "birthplacePrecision": "exact"
     },
     {
       "id": "r11-bourdeau-barbe-F-M-M",
@@ -12245,21 +12265,26 @@ export const family = {
       "displayName": "Madeleine Roy",
       "birthSurname": "Roy",
       "sex": "female",
-      "birthDate": "",
-      "deathDate": "",
+      "birthDate": "1684-08-19",
+      "deathDate": "1726-02-23",
       "confirmed": true,
-      "notes": "ROY Madeleine. Married 1701 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year.",
+      "notes": "ROY Madeleine. Married 1701 at La Prairie (La-Nativité-de-la-Ste-Vierge). Identified via PRDH-IGD free index: named as parent (P-M role) at child's marriage in the same parish/year. WikiTree Roy-338: b. 19 Aug 1684 La Prairie, daughter of Pierre Roy & Fille du Roi Catherine Ducharme; m. Jean Perras 25 Oct 1701; d. 23 Feb 1726 Hôtel-Dieu de Montréal. Sister of Marie Anne Roy (r5-roy-308) – pedigree collapse.",
       "links": [
         {
           "type": "source",
           "label": "PRDH-IGD",
           "url": "https://www.prdh-igd.com/gratuit/fr/prdh/recherche/Couple"
+        },
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Madeleine Roy (Roy-338)",
+          "url": "https://www.wikitree.com/wiki/Roy-338"
         }
       ],
-      "birthplace": "",
-      "birthplaceLat": null,
-      "birthplaceLon": null,
-      "birthplacePrecision": ""
+      "birthplace": "La Prairie, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.4167,
+      "birthplaceLon": -73.5,
+      "birthplacePrecision": "exact"
     },
     {
       "id": "r11-bourdeau-barbe-M-M-F",
@@ -13299,6 +13324,1915 @@ export const family = {
       "birthplaceLat": 39.92,
       "birthplaceLon": -76.73,
       "birthplacePrecision": "county"
+    },
+    {
+      "id": "r13-wt-tenard-5",
+      "firstName": "Marguerite",
+      "lastName": "Ténard",
+      "displayName": "Marguerite Ténard",
+      "birthSurname": "Ténard",
+      "sex": "female",
+      "birthDate": "1631",
+      "deathDate": "1678-03",
+      "confirmed": true,
+      "notes": "Born 1631 in Milly-la-Forêt, Île-de-France,  France; died 1678-03 at La Prairie, Canada, Nouvelle-France. Mother of Antoine Boyer (b. 1671). Fille du Roi (arrived 1665, Landry). Parent-child link per WikiTree Ténard-5 (citing PRDH, Drouin Collection, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marguerite Ténard (Ténard-5)",
+          "url": "https://www.wikitree.com/wiki/T%C3%A9nard-5"
+        }
+      ],
+      "birthplace": "Milly-la-Forêt, Île-de-France, France",
+      "birthplaceLat": 48.4044,
+      "birthplaceLon": 2.4697,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-cousineau-37",
+      "firstName": "Jean",
+      "lastName": "Cousineau",
+      "displayName": "Jean Cousineau",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1665",
+      "deathDate": "1731-12-22",
+      "confirmed": true,
+      "notes": "Born 1665 in Jumilhac, Périgord, France; died 1731-12-22 at Saint-Laurent de Montréal, Canada, Nouvelle-France. Father of Marie Jeanne Cousineau (b. 1691), Marie Louise Cousineau (b. 1697). Parent-child link per WikiTree Cousineau-37 (citing PRDH, Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Cousineau (Cousineau-37)",
+          "url": "https://www.wikitree.com/wiki/Cousineau-37"
+        }
+      ],
+      "birthplace": "Jumilhac-le-Grand, Périgord, France",
+      "birthplaceLat": 45.4947,
+      "birthplaceLon": 1.0636,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-benard-10",
+      "firstName": "Marie Jeanne",
+      "lastName": "Benard",
+      "displayName": "Marie Jeanne Benard",
+      "birthSurname": "Benard",
+      "sex": "female",
+      "birthDate": "1675-01-06",
+      "deathDate": "1749-05-08",
+      "confirmed": true,
+      "notes": "Born 1675-01-06 in Chambly, Canada, Nouvelle-France; died 1749-05-08 at Sault-au-Récollet, Canada, Nouvelle-France. Mother of Marie Jeanne Cousineau (b. 1691), Marie Louise Cousineau (b. 1697). Parent-child link per WikiTree Benard-10 (citing PRDH, Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Jeanne Benard (Benard-10)",
+          "url": "https://www.wikitree.com/wiki/Benard-10"
+        }
+      ],
+      "birthplace": "Chambly, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 45.45,
+      "birthplaceLon": -73.2833,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-lauzon-14",
+      "firstName": "Gilles",
+      "lastName": "Lauzon",
+      "displayName": "Gilles Lauzon",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1630",
+      "deathDate": "1687-09-21",
+      "confirmed": true,
+      "notes": "Born 1630 in Caën, Normandie, France; died 1687-09-21 at Ville-Marie, Montréal, Canada, Nouvelle-France. Father of Michel Lauzon (b. 1673). Member of the 1653 Grande Recrue that saved Montréal. Parent-child link per WikiTree Lauzon-14 (citing PRDH, Drouin Collection, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Gilles Lauzon (Lauzon-14)",
+          "url": "https://www.wikitree.com/wiki/Lauzon-14"
+        }
+      ],
+      "birthplace": "Caen, Normandie, France",
+      "birthplaceLat": 49.1829,
+      "birthplaceLon": -0.3707,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-archambault-61",
+      "firstName": "Marie Anne",
+      "lastName": "Archambault",
+      "displayName": "Marie Anne Archambault",
+      "birthSurname": "Archambault",
+      "sex": "female",
+      "birthDate": "1644",
+      "deathDate": "1685-08-08",
+      "confirmed": true,
+      "notes": "Born 1644 in Dompierre-sur-Mer, Aunis, France; died 1685-08-08 at Montréal, Canada, Nouvelle-France. Mother of Michel Lauzon (b. 1673). Parent-child link per WikiTree Archambault-61 (citing PRDH, Drouin Collection, Fichier Origine, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Anne Archambault (Archambault-61)",
+          "url": "https://www.wikitree.com/wiki/Archambault-61"
+        }
+      ],
+      "birthplace": "Dompierre-sur-Mer, Aunis, France",
+      "birthplaceLat": 46.1883,
+      "birthplaceLon": -1.0633,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-petit-1330",
+      "firstName": "Nicolas",
+      "lastName": "Petit",
+      "displayName": "Nicolas Petit",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1630",
+      "deathDate": "1697-06-26",
+      "confirmed": true,
+      "notes": "Born 1630 in Le Gué-d'Alleré, Aunis, France; died 1697-06-26 at Varennes, Canada, Nouvelle-France. Father of Marie Gertrude Petit (b. 1669). Parent-child link per WikiTree Petit-1330 (citing PRDH, Drouin Collection, Jetté dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Nicolas Petit (Petit-1330)",
+          "url": "https://www.wikitree.com/wiki/Petit-1330"
+        }
+      ],
+      "birthplace": "Le Gué-d'Alleré, Aunis, France",
+      "birthplaceLat": 46.1892,
+      "birthplaceLon": -0.8661,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-pomponnelle-2",
+      "firstName": "Marie",
+      "lastName": "Pomponnelle",
+      "displayName": "Marie Pomponnelle",
+      "birthSurname": "Pomponnelle",
+      "sex": "female",
+      "birthDate": "1630",
+      "deathDate": "1700-11-18",
+      "confirmed": true,
+      "notes": "Born 1630 in Bourg de Longèves, Aunis, France; died 1700-11-18 at Varennes, Canada, Nouvelle france. Mother of Marie Gertrude Petit (b. 1669). Counted among the Filles à marier. Parent-child link per WikiTree Pomponnelle-2 (citing PRDH, Drouin Collection, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Pomponnelle (Pomponnelle-2)",
+          "url": "https://www.wikitree.com/wiki/Pomponnelle-2"
+        }
+      ],
+      "birthplace": "Longèves, Aunis, France",
+      "birthplaceLat": 46.2236,
+      "birthplaceLon": -0.9725,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-damois-2",
+      "firstName": "Pierre",
+      "lastName": "Damois",
+      "displayName": "Pierre Damois",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1615",
+      "deathDate": "1669-10",
+      "confirmed": true,
+      "notes": "Born 1615 in Normandie, France; died 1669-10 at Elbeuf, Normandie, France. Father of Marie Damois (b. 1649). Parent-child link per WikiTree Damois-2 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Damois (Damois-2)",
+          "url": "https://www.wikitree.com/wiki/Damois-2"
+        }
+      ],
+      "birthplace": "Normandie, France",
+      "birthplaceLat": 49.12,
+      "birthplaceLon": 0.11,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-lefebvre-249",
+      "firstName": "Marie",
+      "lastName": "Lefebvre",
+      "displayName": "Marie Lefebvre",
+      "birthSurname": "Lefebvre",
+      "sex": "female",
+      "birthDate": "1625",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born 1625 in Normandie, France. Mother of Marie Damois (b. 1649). Parent-child link per WikiTree Lefebvre-249 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Lefebvre (Lefebvre-249)",
+          "url": "https://www.wikitree.com/wiki/Lefebvre-249"
+        }
+      ],
+      "birthplace": "Normandie, France",
+      "birthplaceLat": 49.12,
+      "birthplaceLon": 0.11,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-coitou-3",
+      "firstName": "Jean",
+      "lastName": "Coitou",
+      "displayName": "Jean Coitou",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1646-08-27",
+      "deathDate": "1726-11-09",
+      "confirmed": true,
+      "notes": "Born 1646-08-27 in Saint-Étienne-de-Montluc, Bretagne, France; died 1726-11-09 at Pointe-aux-Trembles de Montréal, Canada, Nouvelle France. Father of Marie Anne Coiteux (b. 1687). Parent-child link per WikiTree Coitou-3 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Coitou (Coitou-3)",
+          "url": "https://www.wikitree.com/wiki/Coitou-3"
+        }
+      ],
+      "birthplace": "Saint-Étienne-de-Montluc, Bretagne, France",
+      "birthplaceLat": 47.2764,
+      "birthplaceLon": -1.7811,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-petit-728",
+      "firstName": "Marie Thérèse",
+      "lastName": "Petit",
+      "displayName": "Marie Thérèse Petit",
+      "birthSurname": "Petit",
+      "sex": "female",
+      "birthDate": "1652",
+      "deathDate": "1738-05-24",
+      "confirmed": true,
+      "notes": "Born 1652 in Paris, (St-Étienne-des-Grès), Île-de-France, France; died 1738-05-24 at Contrecoeur, Canada, Nouvelle-France. Mother of Marie Anne Coiteux (b. 1687). Fille du Roi (arrived 1669). Parent-child link per WikiTree Petit-728 (citing PRDH, Drouin Collection, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Thérèse Petit (Petit-728)",
+          "url": "https://www.wikitree.com/wiki/Petit-728"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-bouvier-6",
+      "firstName": "Pierre",
+      "lastName": "Bouvier",
+      "displayName": "Pierre Bouvier",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1631",
+      "deathDate": "1690-12-03",
+      "confirmed": true,
+      "notes": "Born 1631 in Rouen, (Saint-André-de-Hieville), Normandie, France; died 1690-12-03 at Hôtel-Dieu de Québec, Canada, Nouvelle-France. Father of Pierre Bouvier (b. 1675). Parent-child link per WikiTree Bouvier-6 (citing Drouin Collection, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Bouvier (Bouvier-6)",
+          "url": "https://www.wikitree.com/wiki/Bouvier-6"
+        }
+      ],
+      "birthplace": "Rouen, Normandie, France",
+      "birthplaceLat": 49.4431,
+      "birthplaceLon": 1.0993,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-baille-1",
+      "firstName": "Catherine",
+      "lastName": "Ballie",
+      "displayName": "Catherine Baille",
+      "birthSurname": "Baille",
+      "sex": "female",
+      "birthDate": "1642",
+      "deathDate": "1677-10-31",
+      "confirmed": true,
+      "notes": "Born 1642 in Saint-Étienne, Fécamp, Haute-Normandie, France; died 1677-10-31 at Dombourg, Québec, Canada, Nouvelle-France. Mother of Pierre Bouvier (b. 1675). Fille du Roi. Parent-child link per WikiTree Baille-1 (citing Drouin Collection, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Catherine Baille (Baille-1)",
+          "url": "https://www.wikitree.com/wiki/Baille-1"
+        }
+      ],
+      "birthplace": "Fécamp, Normandie, France",
+      "birthplaceLat": 49.7578,
+      "birthplaceLon": 0.3747,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-mounier-18",
+      "firstName": "Mathurin",
+      "lastName": "Mounier",
+      "displayName": "Mathurin Mounier",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1662-12-08",
+      "deathDate": "1743-02-14",
+      "confirmed": true,
+      "notes": "Born 1662-12-08 in Château-Richer, Canada, Nouvelle-France; died 1743-02-14 at Québec, Canada, Nouvelle-France. Father of Marie Meusnier (b. 1685). Parent-child link per WikiTree Mounier-18 (citing PRDH, Drouin Collection, Fichier Origine, Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Mathurin Mounier (Mounier-18)",
+          "url": "https://www.wikitree.com/wiki/Mounier-18"
+        }
+      ],
+      "birthplace": "Château-Richer, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.9667,
+      "birthplaceLon": -71.0333,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-meneux-8",
+      "firstName": "Marie Madeleine",
+      "lastName": "Meneu",
+      "displayName": "Marie Madeleine Meneux",
+      "birthSurname": "Meneux",
+      "sex": "female",
+      "birthDate": "1669",
+      "deathDate": "1703-03-25",
+      "confirmed": true,
+      "notes": "Born 1669 in Canada, Nouvelle-France; died 1703-03-25 at L'Ancienne-Lorette, Canada, Nouvelle-France. Mother of Marie Meusnier (b. 1685). Parent-child link per WikiTree Meneux-8 (citing Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Madeleine Meneux (Meneux-8)",
+          "url": "https://www.wikitree.com/wiki/Meneux-8"
+        }
+      ],
+      "birthplace": "Nouvelle-France (Québec), Canada",
+      "birthplaceLat": 46.81,
+      "birthplaceLon": -71.21,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-clerice-5",
+      "firstName": "Pierre",
+      "lastName": "Clerice",
+      "displayName": "Pierre Clerice",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1620",
+      "deathDate": "1671-10-12",
+      "confirmed": true,
+      "notes": "Born 1620 in St-Sulpice, Paris, Ile-de-France, France; died 1671-10-12 at Paris, Île-de-France, France. Father of Catherine Clerice (b. 1653). Parent-child link per WikiTree Clerice-5 (citing PRDH, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Clerice (Clerice-5)",
+          "url": "https://www.wikitree.com/wiki/Clerice-5"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-lefebvre-259",
+      "firstName": "Marie",
+      "lastName": "Lefebvre",
+      "displayName": "Marie Lefebvre",
+      "birthSurname": "Lefebvre",
+      "sex": "female",
+      "birthDate": "1624",
+      "deathDate": "1708-12-20",
+      "confirmed": true,
+      "notes": "Born 1624 in Paris, Île-de-France, France; died 1708-12-20 at Paris, Île-de-France, France. Mother of Catherine Clerice (b. 1653). Parent-child link per WikiTree Lefebvre-259 (citing Tanguay dictionary, Nos Origines, Godbout).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Lefebvre (Lefebvre-259)",
+          "url": "https://www.wikitree.com/wiki/Lefebvre-259"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-picard-236",
+      "firstName": "Hugues",
+      "lastName": "Picard",
+      "displayName": "Hugues Picard",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1627",
+      "deathDate": "1707-12-22",
+      "confirmed": true,
+      "notes": "Born 1627 in Saint-Colombin, Bretagne, France; died 1707-12-22 at Montréal, Canada, Nouvelle-France. Father of Marie Anne Picard (b. 1663), Michelle Picard. Hugues Picard dit Lafortune, member of the 1653 Grande Recrue to Montréal. Parent-child link per WikiTree Picard-236 (citing PRDH, Drouin Collection, Jetté dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Hugues Picard (Picard-236)",
+          "url": "https://www.wikitree.com/wiki/Picard-236"
+        }
+      ],
+      "birthplace": "Saint-Colombin, Bretagne, France",
+      "birthplaceLat": 47.0153,
+      "birthplaceLon": -1.5764,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-de-liercourt-9",
+      "firstName": "Anne Antoinette",
+      "lastName": "De Liercourt",
+      "displayName": "Anne Antoinette De Liercourt",
+      "birthSurname": "De Liercourt",
+      "sex": "female",
+      "birthDate": "1634",
+      "deathDate": "1707-09-30",
+      "confirmed": true,
+      "notes": "Born 1634 in Beauvais, Sainte-Marguerite, Île-de-France, France; died 1707-09-30 at Montréal, Canada, Nouvelle-France. Mother of Marie Anne Picard (b. 1663), Michelle Picard. Parent-child link per WikiTree De_Liercourt-9 (citing PRDH, Drouin Collection, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Anne Antoinette De Liercourt (De_Liercourt-9)",
+          "url": "https://www.wikitree.com/wiki/De_Liercourt-9"
+        }
+      ],
+      "birthplace": "Beauvais, Picardie, France",
+      "birthplaceLat": 49.43,
+      "birthplaceLon": 2.0833,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-suire-63",
+      "firstName": "Daniel",
+      "lastName": "Suire",
+      "displayName": "Daniel Suire",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1638-11-25",
+      "deathDate": "1678-02-22",
+      "confirmed": true,
+      "notes": "Born 1638-11-25 in Dompierre-sur Mer, Aunis, France; died 1678-02-22 at L'Ange-Gardien, côte de Beaupré, Canada, Nouvelle-France. Father of Anne Perron (b. 1676). Protestant La Rochelle merchant-outfitter who chartered supply ships to Québec 1655–1663. Parent-child link per WikiTree Suire-63 (citing PRDH, Drouin Collection, Fichier Origine, Tanguay dictionary, Godbout).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Daniel Suire (Suire-63)",
+          "url": "https://www.wikitree.com/wiki/Suire-63"
+        }
+      ],
+      "birthplace": "Dompierre-sur-Mer, Aunis, France",
+      "birthplaceLat": 46.1883,
+      "birthplaceLon": -1.0633,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-gargottin-1",
+      "firstName": "Louise",
+      "lastName": "Gargottin",
+      "displayName": "Louise Gargottin",
+      "birthSurname": "Gargottin",
+      "sex": "female",
+      "birthDate": "1641",
+      "deathDate": "1704-05",
+      "confirmed": true,
+      "notes": "Born 1641 in La Rochelle, Aunis, France; died 1704-05 at L'Ange-Gardien, Canada, Nouvelle-France. Mother of Anne Perron (b. 1676). Fille du Roi (Landry). Parent-child link per WikiTree Gargottin-1 (citing PRDH, Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Louise Gargottin (Gargottin-1)",
+          "url": "https://www.wikitree.com/wiki/Gargottin-1"
+        }
+      ],
+      "birthplace": "La Rochelle, Aunis, France",
+      "birthplaceLat": 46.1603,
+      "birthplaceLon": -1.1511,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-morandeau-6",
+      "firstName": "Jean",
+      "lastName": "Morandeau",
+      "displayName": "Jean Morandeau",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1629-02-19",
+      "deathDate": "1711-05-24",
+      "confirmed": true,
+      "notes": "Born 1629-02-19 in Ste-Catherine de La Flotte, Île de Ré, Aunis, France; died 1711-05-24 at Saint-Laurent, Île d'Orléans, Canada, Nouvelle-France. Father of Jean Maranda (b. 1661). Parent-child link per WikiTree Morandeau-6 (citing PRDH, Drouin Collection, Fichier Origine, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Morandeau (Morandeau-6)",
+          "url": "https://www.wikitree.com/wiki/Morandeau-6"
+        }
+      ],
+      "birthplace": "La Flotte, Île de Ré, Aunis, France",
+      "birthplaceLat": 46.1872,
+      "birthplaceLon": -1.325,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-cousin-1",
+      "firstName": "Jeanne",
+      "lastName": "Cousin",
+      "displayName": "Jeanne Cousin",
+      "birthSurname": "Cousin",
+      "sex": "female",
+      "birthDate": "1629-10-07",
+      "deathDate": "1682-11-16",
+      "confirmed": true,
+      "notes": "Born 1629-10-07 in La Flotte, Aunis, France; died 1682-11-16 at Canada, Nouvelle-France. Mother of Jean Maranda (b. 1661). Parent-child link per WikiTree Cousin-1 (citing Fichier Origine, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jeanne Cousin (Cousin-1)",
+          "url": "https://www.wikitree.com/wiki/Cousin-1"
+        }
+      ],
+      "birthplace": "La Flotte, Île de Ré, Aunis, France",
+      "birthplaceLat": 46.1872,
+      "birthplaceLon": -1.325,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-perras-10",
+      "firstName": "Pierre",
+      "lastName": "Perras",
+      "displayName": "Pierre Perras",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1616-08-21",
+      "deathDate": "1684-04-30",
+      "confirmed": true,
+      "notes": "Born 1616-08-21 in La Rochelle, Ste-Marguerite, Aunis, France; died 1684-04-30 at La Prairie, Canada, Nouvelle-France. Father of Marie Perras (b. 1673), Jean Perras. Parent-child link per WikiTree Perras-10 (citing Drouin Collection, Fichier Origine, Godbout).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Perras (Perras-10)",
+          "url": "https://www.wikitree.com/wiki/Perras-10"
+        }
+      ],
+      "birthplace": "La Rochelle, Aunis, France",
+      "birthplaceLat": 46.1603,
+      "birthplaceLon": -1.1511,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-lemaitre-106",
+      "firstName": "Denise",
+      "lastName": "Lemaître",
+      "displayName": "Denise Lemaître",
+      "birthSurname": "Lemaître",
+      "sex": "female",
+      "birthDate": "1636",
+      "deathDate": "1691-10-29",
+      "confirmed": true,
+      "notes": "Born 1636 in Paris, Saint-Paul, Île-de-France, France; died 1691-10-29 at Côte Saint-Lambert, Canada, Nouvelle-France. Mother of Marie Perras (b. 1673), Jean Perras. Killed by the Iroquois at Côte Saint-Lambert, 29 Oct 1691. Parent-child link per WikiTree Lemaître-106 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Denise Lemaître (Lemaître-106)",
+          "url": "https://www.wikitree.com/wiki/Lema%C3%AEtre-106"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-roy-353",
+      "firstName": "Pierre",
+      "lastName": "Roy",
+      "displayName": "Pierre Roy",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1643-10-23",
+      "deathDate": "1721-10-28",
+      "confirmed": true,
+      "notes": "Born 1643-10-23 in Saint-Michel-le-Cloucq, Poitou, France; died 1721-10-28 at Montréal, Canada, Nouvelle-France. Father of Marie Anne Roy (b. 1672), Madeleine Roy. Parent-child link per WikiTree Roy-353 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary, Godbout).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Roy (Roy-353)",
+          "url": "https://www.wikitree.com/wiki/Roy-353"
+        }
+      ],
+      "birthplace": "Saint-Michel-le-Cloucq, Poitou, France",
+      "birthplaceLat": 46.4869,
+      "birthplaceLon": -0.7556,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-ducharme-69",
+      "firstName": "Catherine",
+      "lastName": "Ducharme",
+      "displayName": "Catherine Ducharme",
+      "birthSurname": "Ducharme",
+      "sex": "female",
+      "birthDate": "1657",
+      "deathDate": "1719-02-21",
+      "confirmed": true,
+      "notes": "Born 1657 in Paris, Île-de-France, France; died 1719-02-21 at Montréal, Canada, Nouvelle-France. Mother of Marie Anne Roy (b. 1672), Madeleine Roy. Fille du Roi (first mention in Canada 1671). Parent-child link per WikiTree Ducharme-69 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Catherine Ducharme (Ducharme-69)",
+          "url": "https://www.wikitree.com/wiki/Ducharme-69"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-faucher-25",
+      "firstName": "Barthélemy",
+      "lastName": "Faucher",
+      "displayName": "Barthélemy Faucher",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1607-10-06",
+      "deathDate": "1662-12-11",
+      "confirmed": true,
+      "notes": "Born 1607-10-06 in Limoges, Limousin, France; died 1662-12-11 at Limoges, Limousin, France. Father of Léonard Faucher (b. 1642). Parent-child link per WikiTree Faucher-25 (citing Drouin Collection, Fichier Origine, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Barthélemy Faucher (Faucher-25)",
+          "url": "https://www.wikitree.com/wiki/Faucher-25"
+        }
+      ],
+      "birthplace": "Limoges, Limousin, France",
+      "birthplaceLat": 45.8336,
+      "birthplaceLon": 1.2611,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-briant-25",
+      "firstName": "Sybille",
+      "lastName": "Briance",
+      "displayName": "Sybille Briant",
+      "birthSurname": "Briant",
+      "sex": "female",
+      "birthDate": "1616",
+      "deathDate": "1684-04-12",
+      "confirmed": true,
+      "notes": "Born 1616 in Saint-Pierre-du-Queyroix, Limoges, Limousin, France; died 1684-04-12 at Limoges, Limousin, France. Mother of Léonard Faucher (b. 1642). Parent-child link per WikiTree Briant-25 (citing Drouin Collection, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Sybille Briant (Briant-25)",
+          "url": "https://www.wikitree.com/wiki/Briant-25"
+        }
+      ],
+      "birthplace": "Limoges, Limousin, France",
+      "birthplaceLat": 45.8336,
+      "birthplaceLon": 1.2611,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-ethier-40",
+      "firstName": "Léonard",
+      "lastName": "Éthier",
+      "displayName": "Léonard Éthier",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1638-10-17",
+      "deathDate": "1689-11-13",
+      "confirmed": true,
+      "notes": "Born 1638-10-17 in Puyrichard, Chirac, Saint-Pierre, Angoumois, France; died 1689-11-13 at Lachenaie, Canada, Nouvelle-France. Father of André Éthier (b. 1678). Parent-child link per WikiTree Éthier-40 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Léonard Éthier (Éthier-40)",
+          "url": "https://www.wikitree.com/wiki/%C3%89thier-40"
+        }
+      ],
+      "birthplace": "Chirac, Angoumois, France",
+      "birthplaceLat": 45.9136,
+      "birthplaceLon": 0.6469,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-godillon-1",
+      "firstName": "Élisabeth",
+      "lastName": "Godillon",
+      "displayName": "Élisabeth Godillon",
+      "birthSurname": "Godillon",
+      "sex": "female",
+      "birthDate": "1649-02-04",
+      "deathDate": "1715-03",
+      "confirmed": true,
+      "notes": "Born 1649-02-04 in Blois, Saint-Nicolas, Orléanais, France; died 1715-03 at Lachenaie, Canada, Nouvelle-France. Mother of André Éthier (b. 1678). Fille du Roi (arrived 1670). Parent-child link per WikiTree Godillon-1 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Élisabeth Godillon (Godillon-1)",
+          "url": "https://www.wikitree.com/wiki/Godillon-1"
+        }
+      ],
+      "birthplace": "Blois, Orléanais, France",
+      "birthplaceLat": 47.5861,
+      "birthplaceLon": 1.3359,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-plumereau-2",
+      "firstName": "Julien",
+      "lastName": "Plumereau",
+      "displayName": "Julien Plumereau",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1639-05-20",
+      "deathDate": "1681-01",
+      "confirmed": true,
+      "notes": "Born 1639-05-20 in Château-la-Vallière, Touraine, France; died 1681-01 at Chambly, Canada, Nouvelle-France. Father of Jeanne Plumereau (b. 1675). Parent-child link per WikiTree Plumereau-2 (citing Drouin Collection, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Julien Plumereau (Plumereau-2)",
+          "url": "https://www.wikitree.com/wiki/Plumereau-2"
+        }
+      ],
+      "birthplace": "Château-la-Vallière, Touraine, France",
+      "birthplaceLat": 47.5467,
+      "birthplaceLon": 0.3236,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-barbier-43",
+      "firstName": "Jeanne",
+      "lastName": "Barbier",
+      "displayName": "Jeanne Barbier",
+      "birthSurname": "Barbier",
+      "sex": "female",
+      "birthDate": "1650",
+      "deathDate": "1689-11",
+      "confirmed": true,
+      "notes": "Born 1650 in Rethel, Champagne, France; died 1689-11 at Canada, Nouvelle-France. Mother of Jeanne Plumereau (b. 1675). Fille du Roi (Landry). Parent-child link per WikiTree Barbier-43 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jeanne Barbier (Barbier-43)",
+          "url": "https://www.wikitree.com/wiki/Barbier-43"
+        }
+      ],
+      "birthplace": "Rethel, Champagne, France",
+      "birthplaceLat": 49.5097,
+      "birthplaceLon": 4.3672,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-proulx-251",
+      "firstName": "Nicolas",
+      "lastName": "Proulx",
+      "displayName": "Nicolas Proulx",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1593",
+      "deathDate": "1671-08-09",
+      "confirmed": true,
+      "notes": "Born 1593 in Poitiers, Poitou, France; died 1671-08-09 at Poitiers (St-Jean-l'Évangéliste-de-Montierneuf), Poitou, France. Father of Jean Proulx (b. 1633). Parent-child link per WikiTree Proulx-251 (citing Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Nicolas Proulx (Proulx-251)",
+          "url": "https://www.wikitree.com/wiki/Proulx-251"
+        }
+      ],
+      "birthplace": "Poitiers, Poitou, France",
+      "birthplaceLat": 46.5802,
+      "birthplaceLon": 0.3404,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-montour-11",
+      "firstName": "Catherine",
+      "lastName": "Montour",
+      "displayName": "Catherine Montour",
+      "birthSurname": "Montour",
+      "sex": "female",
+      "birthDate": "1610",
+      "deathDate": "1641-06",
+      "confirmed": true,
+      "notes": "Born 1610 in Poitiers, Poitou, France; died 1641-06 at Poitiers, Poitou, France. Mother of Jean Proulx (b. 1633). Parent-child link per WikiTree Montour-11 (citing Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Catherine Montour (Montour-11)",
+          "url": "https://www.wikitree.com/wiki/Montour-11"
+        }
+      ],
+      "birthplace": "Poitiers, Poitou, France",
+      "birthplaceLat": 46.5802,
+      "birthplaceLon": 0.3404,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-pinel-8",
+      "firstName": "Gilles",
+      "lastName": "Pinel",
+      "displayName": "Gilles Pinel",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1635-02-28",
+      "deathDate": "1700-01-15",
+      "confirmed": true,
+      "notes": "Born 1635-02-28 in La Rochelle, Sainte-Marguerite, Aunis, France; died 1700-01-15 at Neuville, Canada, Nouvelle-France. Father of Catherine Pinel (b. 1658). Parent-child link per WikiTree Pinel-8 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Gilles Pinel (Pinel-8)",
+          "url": "https://www.wikitree.com/wiki/Pinel-8"
+        }
+      ],
+      "birthplace": "La Rochelle, Aunis, France",
+      "birthplaceLat": 46.1603,
+      "birthplaceLon": -1.1511,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-ledet-14",
+      "firstName": "Anne",
+      "lastName": "Ledet",
+      "displayName": "Anne Ledet",
+      "birthSurname": "Ledet",
+      "sex": "female",
+      "birthDate": "1631",
+      "deathDate": "1700-12-14",
+      "confirmed": true,
+      "notes": "Born 1631 in Angoulins, Aunis, France; died 1700-12-14 at Neuville, Canada, Nouvelle-France. Mother of Catherine Pinel (b. 1658). Parent-child link per WikiTree Ledet-14 (citing PRDH, Drouin Collection, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Anne Ledet (Ledet-14)",
+          "url": "https://www.wikitree.com/wiki/Ledet-14"
+        }
+      ],
+      "birthplace": "Angoulins, Aunis, France",
+      "birthplaceLat": 46.1056,
+      "birthplaceLon": -1.1078,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-le-febvre-1999",
+      "firstName": "Simon",
+      "lastName": "le Febvre",
+      "displayName": "Simon le Febvre",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1642",
+      "deathDate": "1722-11-10",
+      "confirmed": true,
+      "notes": "Born 1642 in Saint-Eloi de Tracy-le-Val, Soissonnais, Picardie, France; died 1722-11-10 at Neuville, Canada , Nouvelle-France. Father of Marie Françoise Lefebvre (b. 1669). Parent-child link per WikiTree Le_Febvre-1999 (citing Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Simon le Febvre (Le_Febvre-1999)",
+          "url": "https://www.wikitree.com/wiki/Le_Febvre-1999"
+        }
+      ],
+      "birthplace": "Tracy-le-Val, Picardie, France",
+      "birthplaceLat": 49.4881,
+      "birthplaceLon": 3.0111,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-poithier-1",
+      "firstName": "Marie Charlotte",
+      "lastName": "Poitiers",
+      "displayName": "Marie Charlotte Poithier",
+      "birthSurname": "Poithier",
+      "sex": "female",
+      "birthDate": "1641",
+      "deathDate": "1718-02-09",
+      "confirmed": true,
+      "notes": "Born 1641 in Petit Espagne, Montdidier, Picardie, France; died 1718-02-09 at Neuville, Canada, Nouvelle-France. Mother of Marie Françoise Lefebvre (b. 1669). Parent-child link per WikiTree Poithier-1 (citing PRDH, Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Charlotte Poithier (Poithier-1)",
+          "url": "https://www.wikitree.com/wiki/Poithier-1"
+        }
+      ],
+      "birthplace": "Montdidier, Picardie, France",
+      "birthplaceLat": 49.6481,
+      "birthplaceLon": 2.5694,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-coutancineau-18",
+      "firstName": "Julien",
+      "lastName": "Coutancineau",
+      "displayName": "Julien Coutancineau",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1630",
+      "deathDate": "1677-10-31",
+      "confirmed": true,
+      "notes": "Born 1630 in Saint-Martin, Île de Ré, Aunis, France; died 1677-10-31 at Neuville, Canada, Nouvelle-France. Father of Pierre Constantineau (b. 1664). Parent-child link per WikiTree Coutancineau-18 (citing Fichier Origine, Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Julien Coutancineau (Coutancineau-18)",
+          "url": "https://www.wikitree.com/wiki/Coutancineau-18"
+        }
+      ],
+      "birthplace": "Saint-Martin-de-Ré, Île de Ré, Aunis, France",
+      "birthplaceLat": 46.2028,
+      "birthplaceLon": -1.3672,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-langlois-263",
+      "firstName": "Marie",
+      "lastName": "Langlois",
+      "displayName": "Marie Langlois",
+      "birthSurname": "Langlois",
+      "sex": "female",
+      "birthDate": "1639",
+      "deathDate": "1698-06-07",
+      "confirmed": true,
+      "notes": "Born 1639 in Île de Ré, Aunis, France; died 1698-06-07 at Pointe-aux-Trembles de Neuville, Canada, Nouvelle-France. Mother of Pierre Constantineau (b. 1664). Parent-child link per WikiTree Langlois-263 (citing Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Langlois (Langlois-263)",
+          "url": "https://www.wikitree.com/wiki/Langlois-263"
+        }
+      ],
+      "birthplace": "Île de Ré, Aunis, France",
+      "birthplaceLat": 46.2,
+      "birthplaceLon": -1.4,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-provost-489",
+      "firstName": "Jean",
+      "lastName": "Provost",
+      "displayName": "Jean Provost",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1653-04-05",
+      "deathDate": "1702-01",
+      "confirmed": true,
+      "notes": "Born 1653-04-05 in Rouen, Normandie, France; died 1702-01 at Beauport, Canada, Nouvelle-France. Father of Marie Jeanne Prévost (b. 1687). Parent-child link per WikiTree Provost-489 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Provost (Provost-489)",
+          "url": "https://www.wikitree.com/wiki/Provost-489"
+        }
+      ],
+      "birthplace": "Rouen, Normandie, France",
+      "birthplaceLat": 49.4431,
+      "birthplaceLon": 1.0993,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-leblanc-147",
+      "firstName": "Françoise",
+      "lastName": "Leblanc",
+      "displayName": "Françoise Leblanc",
+      "birthSurname": "Leblanc",
+      "sex": "female",
+      "birthDate": "1662-01-18",
+      "deathDate": "1745-10-22",
+      "confirmed": true,
+      "notes": "Born 1662-01-18 in Beauport, Canada, Nouvelle-France; died 1745-10-22 at Saint-Laurent de Montréal, Canada, Nouvelle-France. Mother of Marie Jeanne Prévost (b. 1687). Parent-child link per WikiTree Leblanc-147 (citing PRDH, Drouin Collection, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Françoise Leblanc (Leblanc-147)",
+          "url": "https://www.wikitree.com/wiki/Leblanc-147"
+        }
+      ],
+      "birthplace": "Beauport, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.8617,
+      "birthplaceLon": -71.195,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-brien-58",
+      "firstName": "Julien Elie",
+      "lastName": "Brien",
+      "displayName": "Julien Elie Brien",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1620",
+      "deathDate": "1700",
+      "confirmed": true,
+      "notes": "Born 1620 in France; died 1700. Father of Louis Brien (b. 1646). Parent-child link per WikiTree Brien-58 (citing Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Julien Elie Brien (Brien-58)",
+          "url": "https://www.wikitree.com/wiki/Brien-58"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.6,
+      "birthplaceLon": 2.4,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r13-wt-liou-1",
+      "firstName": "Jeanne",
+      "lastName": "Brien",
+      "displayName": "Jeanne Liou",
+      "birthSurname": "Liou",
+      "sex": "female",
+      "birthDate": "1620",
+      "deathDate": "1700",
+      "confirmed": true,
+      "notes": "Born 1620 in France; died 1700. Mother of Louis Brien (b. 1646). Parent-child link per WikiTree Liou-1 (citing PRDH, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jeanne Liou (Liou-1)",
+          "url": "https://www.wikitree.com/wiki/Liou-1"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.6,
+      "birthplaceLon": 2.4,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r13-wt-bouvier-36",
+      "firstName": "Michel",
+      "lastName": "Bouvier",
+      "displayName": "Michel Bouvier",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1633-07-29",
+      "deathDate": "1703-08-04",
+      "confirmed": true,
+      "notes": "Born 1633-07-29 in La Flèche, Saint-Thomas, Anjou, France; died 1703-08-04 at Lachine, Canada, Nouvelle-France. Father of Suzanne Bouvier (b. 1664). Member of the 1653 Grande Recrue (contract at La Flèche, 15 Apr 1653). Parent-child link per WikiTree Bouvier-36 (citing Drouin Collection, Fichier Origine, Godbout).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Michel Bouvier (Bouvier-36)",
+          "url": "https://www.wikitree.com/wiki/Bouvier-36"
+        }
+      ],
+      "birthplace": "La Flèche, Anjou, France",
+      "birthplaceLat": 47.6997,
+      "birthplaceLon": -0.0758,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-desbordes-2",
+      "firstName": "Mathurine",
+      "lastName": "Desbordes",
+      "displayName": "Mathurine Desbordes",
+      "birthSurname": "Desbordes",
+      "sex": "female",
+      "birthDate": "1634",
+      "deathDate": "1698-10-22",
+      "confirmed": true,
+      "notes": "Born 1634 in Chagnolet, Aunis, France; died 1698-10-22 at Montréal, Canada, Nouvelle-France. Mother of Suzanne Bouvier (b. 1664). Parent-child link per WikiTree Desbordes-2 (citing Drouin Collection, Fichier Origine, Nos Origines, Godbout).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Mathurine Desbordes (Desbordes-2)",
+          "url": "https://www.wikitree.com/wiki/Desbordes-2"
+        }
+      ],
+      "birthplace": "Chagnolet (Dompierre-sur-Mer), Aunis, France",
+      "birthplaceLat": 46.1872,
+      "birthplaceLon": -1.1061,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-diel-dit-le-petit-1",
+      "firstName": "Philippe",
+      "lastName": "Diel dit Le Petit",
+      "displayName": "Philippe Diel dit Le Petit",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1620",
+      "deathDate": "1678-08-30",
+      "confirmed": true,
+      "notes": "Born 1620 in Dieppe, Seine-Maritime, Haute-Normandie, France; died 1678-08-30 at St-Colomb, Rouen, France. Father of Charles Diel (b. 1653). Parent-child link per WikiTree Diel_dit_Le_Petit-1 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Philippe Diel dit Le Petit (Diel_dit_Le_Petit-1)",
+          "url": "https://www.wikitree.com/wiki/Diel_dit_Le_Petit-1"
+        }
+      ],
+      "birthplace": "Dieppe, Normandie, France",
+      "birthplaceLat": 49.9229,
+      "birthplaceLon": 1.0775,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-anquetin-1",
+      "firstName": "Marie",
+      "lastName": "Anquetin",
+      "displayName": "Marie Anquetin",
+      "birthSurname": "Anquetin",
+      "sex": "female",
+      "birthDate": "1622",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born 1622 in Rouen, Seine-Maritime, Haute-Normandie, France. Mother of Charles Diel (b. 1653). Parent-child link per WikiTree Anquetin-1 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Anquetin (Anquetin-1)",
+          "url": "https://www.wikitree.com/wiki/Anquetin-1"
+        }
+      ],
+      "birthplace": "Rouen, Normandie, France",
+      "birthplaceLat": 49.4431,
+      "birthplaceLon": 1.0993,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-bon-21",
+      "firstName": "Pierre",
+      "lastName": "Bon",
+      "displayName": "Pierre Bon",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1640",
+      "deathDate": "1715-04-04",
+      "confirmed": true,
+      "notes": "Born 1640 in Sainte-Foy, Chartres en Beauce, Orléanais, France; died 1715-04-04 at village Saint-Romain de Charlesbourg, Canada, Nouvelle-France. Father of Marie Françoise Bon (b. 1679). Parent-child link per WikiTree Bon-21 (citing PRDH, Drouin Collection, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Bon (Bon-21)",
+          "url": "https://www.wikitree.com/wiki/Bon-21"
+        }
+      ],
+      "birthplace": "Chartres, Beauce, France",
+      "birthplaceLat": 48.4469,
+      "birthplaceLon": 1.4892,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-duval-313",
+      "firstName": "Michelle",
+      "lastName": "Duval",
+      "displayName": "Michelle Duval",
+      "birthSurname": "Duval",
+      "sex": "female",
+      "birthDate": "1652",
+      "deathDate": "1711-06-02",
+      "confirmed": true,
+      "notes": "Born 1652 in Chartres, Beauce, Orléanais, France; died 1711-06-02 at Charlesbourg, Canada, Nouvelle-France. Mother of Marie Françoise Bon (b. 1679). Fille du Roi (Landry). Parent-child link per WikiTree Duval-313 (citing Drouin Collection, Jetté dictionary, Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Michelle Duval (Duval-313)",
+          "url": "https://www.wikitree.com/wiki/Duval-313"
+        }
+      ],
+      "birthplace": "Chartres, Beauce, France",
+      "birthplaceLat": 48.4469,
+      "birthplaceLon": 1.4892,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-fleury-2",
+      "firstName": "François",
+      "lastName": "Fleury",
+      "displayName": "François Fleury",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1631",
+      "deathDate": "1687-11",
+      "confirmed": true,
+      "notes": "Born 1631 in Rueil, Île-de-France, France; died 1687-11 at Canada, Nouvelle-France. Father of Marie Fleury (b. 1673). Parent-child link per WikiTree Fleury-2 (citing PRDH, Drouin Collection, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – François Fleury (Fleury-2)",
+          "url": "https://www.wikitree.com/wiki/Fleury-2"
+        }
+      ],
+      "birthplace": "Rueil(-Malmaison), Île-de-France, France",
+      "birthplaceLat": 48.8778,
+      "birthplaceLon": 2.1803,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-gilles-1",
+      "firstName": "Jeanne",
+      "lastName": "Gilles",
+      "displayName": "Jeanne Gilles",
+      "birthSurname": "Gilles",
+      "sex": "female",
+      "birthDate": "1648",
+      "deathDate": "1708-09-24",
+      "confirmed": true,
+      "notes": "Born 1648 in Paris, Île-de-France, France; died 1708-09-24 at Montréal, Canada, Nouvelle-France. Mother of Marie Fleury (b. 1673). Fille du Roi, arrived 31 Jul 1670 aboard La Nouvelle France. Parent-child link per WikiTree Gilles-1 (citing PRDH, Drouin Collection, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jeanne Gilles (Gilles-1)",
+          "url": "https://www.wikitree.com/wiki/Gilles-1"
+        }
+      ],
+      "birthplace": "Paris, Île-de-France, France",
+      "birthplaceLat": 48.8566,
+      "birthplaceLon": 2.3522,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-bouchard-464",
+      "firstName": "Julien",
+      "lastName": "Bouchard",
+      "displayName": "Julien Bouchard",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1639",
+      "deathDate": "1675-08",
+      "confirmed": true,
+      "notes": "Born 1639 in Lavau, Bretagne, France; died 1675-08 at Lavau, Bretagne, France. Father of René Bouchard (b. 1662). Parent-child link per WikiTree Bouchard-464 (citing Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Julien Bouchard (Bouchard-464)",
+          "url": "https://www.wikitree.com/wiki/Bouchard-464"
+        }
+      ],
+      "birthplace": "Lavau-sur-Loire, Bretagne, France",
+      "birthplaceLat": 47.3061,
+      "birthplaceLon": -1.9694,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-mesnard-12",
+      "firstName": "Élisabeth",
+      "lastName": "Mesnard",
+      "displayName": "Élisabeth Mesnard",
+      "birthSurname": "Mesnard",
+      "sex": "female",
+      "birthDate": "1643",
+      "deathDate": "1682-04-28",
+      "confirmed": true,
+      "notes": "Born 1643 in Lavau St Nazaire,Nantes,Bretagne,France; died 1682-04-28 at Lavau-sur-Loire (St. Martin), Nantes, Bretagne, France. Mother of René Bouchard (b. 1662). Parent-child link per WikiTree Mesnard-12 (citing Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Élisabeth Mesnard (Mesnard-12)",
+          "url": "https://www.wikitree.com/wiki/Mesnard-12"
+        }
+      ],
+      "birthplace": "Lavau-sur-Loire, Bretagne, France",
+      "birthplaceLat": 47.3061,
+      "birthplaceLon": -1.9694,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-sauvageau-44",
+      "firstName": "René",
+      "lastName": "Sauvageau",
+      "displayName": "René Sauvageau",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1634",
+      "deathDate": "1689-11",
+      "confirmed": true,
+      "notes": "Born 1634 in Saint-Nicolas-les-Bilauges, Saumur, Anjou, France; died 1689-11 at Lachenaie, Canada, Nouvelle-France. Father of Marie Anne Sauvageau (b. 1679). Surgeon with the Carignan-Salières Regiment. Parent-child link per WikiTree Sauvageau-44 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – René Sauvageau (Sauvageau-44)",
+          "url": "https://www.wikitree.com/wiki/Sauvageau-44"
+        }
+      ],
+      "birthplace": "Saumur, Anjou, France",
+      "birthplaceLat": 47.26,
+      "birthplaceLon": -0.0769,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-hubou-3",
+      "firstName": "Anne",
+      "lastName": "Huboult",
+      "displayName": "Anne Hubou",
+      "birthSurname": "Hubou",
+      "sex": "female",
+      "birthDate": "1658-08-07",
+      "deathDate": "1728-01-31",
+      "confirmed": true,
+      "notes": "Born 1658-08-07 in Québec, Canada, Nouvelle-France; died 1728-01-31 at Montréal, Canada, Nouvelle-France. Mother of Marie Anne Sauvageau (b. 1679). Parent-child link per WikiTree Hubou-3 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Anne Hubou (Hubou-3)",
+          "url": "https://www.wikitree.com/wiki/Hubou-3"
+        }
+      ],
+      "birthplace": "Québec, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.8139,
+      "birthplaceLon": -71.208,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-glory-2",
+      "firstName": "Laurent",
+      "lastName": "Glory",
+      "displayName": "Laurent Glory",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1639-08-30",
+      "deathDate": "1681-03-25",
+      "confirmed": true,
+      "notes": "Born 1639-08-30 in Niort, Poitou, France; died 1681-03-25 at Hôtel-Dieu de Montréal, Canada, Nouvelle-France. Father of Marie Charlotte Glory (b. 1670). Parent-child link per WikiTree Glory-2 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Laurent Glory (Glory-2)",
+          "url": "https://www.wikitree.com/wiki/Glory-2"
+        }
+      ],
+      "birthplace": "Niort, Poitou, France",
+      "birthplaceLat": 46.3236,
+      "birthplaceLon": -0.4594,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-lagrange-55",
+      "firstName": "Jacqueline",
+      "lastName": "Lagrange",
+      "displayName": "Jacqueline Lagrange",
+      "birthSurname": "Lagrange",
+      "sex": "female",
+      "birthDate": "1641-07-01",
+      "deathDate": "1688-08-03",
+      "confirmed": true,
+      "notes": "Born 1641-07-01 in Boulogne, Picardie, France; died 1688-08-03 at Montréal, Canada, Nouvelle-France. Mother of Marie Charlotte Glory (b. 1670). Parent-child link per WikiTree Lagrange-55 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jacqueline Lagrange (Lagrange-55)",
+          "url": "https://www.wikitree.com/wiki/Lagrange-55"
+        }
+      ],
+      "birthplace": "Boulogne-sur-Mer, Picardie, France",
+      "birthplaceLat": 50.7264,
+      "birthplaceLon": 1.6147,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-mezeray-2",
+      "firstName": "Jean",
+      "lastName": "Mézeray",
+      "displayName": "Jean Mézeray",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1650-08-17",
+      "deathDate": "1703-02-05",
+      "confirmed": true,
+      "notes": "Born 1650-08-17 in Sillery, Canada, Nouvelle-France; died 1703-02-05 at Neuville, Canada, Nouvelle-France. Father of Marie-Madeleine Mézeray (b. 1674). Parent-child link per WikiTree Mézeray-2 (citing Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Mézeray (Mézeray-2)",
+          "url": "https://www.wikitree.com/wiki/M%C3%A9zeray-2"
+        }
+      ],
+      "birthplace": "Sillery, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.77,
+      "birthplaceLon": -71.25,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-masse-12",
+      "firstName": "Marie Magdeleine",
+      "lastName": "Masse",
+      "displayName": "Marie Magdeleine Masse",
+      "birthSurname": "Masse",
+      "sex": "female",
+      "birthDate": "1655-03-01",
+      "deathDate": "1709-11-15",
+      "confirmed": true,
+      "notes": "Born 1655-03-01 in Québec, Canada, Nouvelle-France; died 1709-11-15 at Neuville, Canada, Nouvelle-France. Mother of Marie-Madeleine Mézeray (b. 1674). Parent-child link per WikiTree Masse-12 (citing PRDH, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Magdeleine Masse (Masse-12)",
+          "url": "https://www.wikitree.com/wiki/Masse-12"
+        }
+      ],
+      "birthplace": "Québec, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.8139,
+      "birthplaceLon": -71.208,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-fevrier-34",
+      "firstName": "Christophe",
+      "lastName": "Février",
+      "displayName": "Christophe Février",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1634-03-08",
+      "deathDate": "1695-09-29",
+      "confirmed": true,
+      "notes": "Born 1634-03-08 in Mantes-sur-Seine, Île-de-France, France; died 1695-09-29 at Boucherville, Canada, Nouvelle-France. Father of Pierre Fevrier (b. 1689). Soldier of the Carignan-Salières Regiment. Parent-child link per WikiTree Février-34 (citing PRDH, Drouin Collection, Fichier Origine, Jetté dictionary, Tanguay dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Christophe Février (Février-34)",
+          "url": "https://www.wikitree.com/wiki/F%C3%A9vrier-34"
+        }
+      ],
+      "birthplace": "Mantes(-la-Jolie), Île-de-France, France",
+      "birthplaceLat": 48.9908,
+      "birthplaceLon": 1.7172,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-gauthier-661",
+      "firstName": "Claire",
+      "lastName": "Gautier",
+      "displayName": "Claire Gauthier",
+      "birthSurname": "Gauthier",
+      "sex": "female",
+      "birthDate": "1664-04-28",
+      "deathDate": "1755-03-18",
+      "confirmed": true,
+      "notes": "Born 1664-04-28 in Château-Richer, Canada, Nouvelle-France; died 1755-03-18 at Boucherville, Canada, Nouvelle-France. Mother of Pierre Fevrier (b. 1689). Parent-child link per WikiTree Gauthier-661 (citing PRDH, Drouin Collection, Jetté dictionary).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Claire Gauthier (Gauthier-661)",
+          "url": "https://www.wikitree.com/wiki/Gauthier-661"
+        }
+      ],
+      "birthplace": "Château-Richer, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.9667,
+      "birthplaceLon": -71.0333,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-seguin-406",
+      "firstName": "Jacques",
+      "lastName": "Séguin",
+      "displayName": "Jacques Séguin",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1655",
+      "deathDate": "1715-01-14",
+      "confirmed": true,
+      "notes": "Born 1655 in Peyrat-de-Bellac, (St-Martin), Basse-Marche, Haut-Limousin, France; died 1715-01-14 at Montréal, Canada, Nouvelle-France. Father of Marie Seguin (b. 1693). Parent-child link per WikiTree Séguin-406 (citing PRDH, Drouin Collection, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jacques Séguin (Séguin-406)",
+          "url": "https://www.wikitree.com/wiki/S%C3%A9guin-406"
+        }
+      ],
+      "birthplace": "Peyrat-de-Bellac, Limousin, France",
+      "birthplaceLat": 46.1406,
+      "birthplaceLon": 1.0294,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-badel-11",
+      "firstName": "Marie",
+      "lastName": "Badel",
+      "displayName": "Marie Badel",
+      "birthSurname": "Badel",
+      "sex": "female",
+      "birthDate": "1675",
+      "deathDate": "1738-01-26",
+      "confirmed": true,
+      "notes": "Born 1675 in Canada, Nouvelle-France; died 1738-01-26 at Montréal, Canada, Nouvelle-France. Mother of Marie Seguin (b. 1693). Parent-child link per WikiTree Badel-11 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Badel (Badel-11)",
+          "url": "https://www.wikitree.com/wiki/Badel-11"
+        }
+      ],
+      "birthplace": "Nouvelle-France (Québec), Canada",
+      "birthplaceLat": 46.81,
+      "birthplaceLon": -71.21,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-groulx-53",
+      "firstName": "Jean",
+      "lastName": "Groulx",
+      "displayName": "Jean Groulx",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1644-09-21",
+      "deathDate": "1690-07-02",
+      "confirmed": true,
+      "notes": "Born 1644-09-21 in Rouen, (temple protestant Calviniste, St-Maclou), Normandie, France; died 1690-07-02 at La Coulée Grou, Canada, Nouvelle-France. Father of Jean Groulx (b. 1687). Parent-child link per WikiTree Groulx-53 (citing Drouin Collection, Fichier Origine, Jetté dictionary, Tanguay dictionary, Godbout).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jean Groulx (Groulx-53)",
+          "url": "https://www.wikitree.com/wiki/Groulx-53"
+        }
+      ],
+      "birthplace": "Rouen, Normandie, France",
+      "birthplaceLat": 49.4431,
+      "birthplaceLon": 1.0993,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-goguet-38",
+      "firstName": "Marie Anne",
+      "lastName": "Goguet",
+      "displayName": "Marie Anne Goguet",
+      "birthSurname": "Goguet",
+      "sex": "female",
+      "birthDate": "1658-02-25",
+      "deathDate": "1730-10-04",
+      "confirmed": true,
+      "notes": "Born 1658-02-25 in Marans, Aunis, France; died 1730-10-04 at Rivière-des-Prairies, Canada, Nouvelle-France. Mother of Jean Groulx (b. 1687). Parent-child link per WikiTree Goguet-38 (citing Drouin Collection, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Marie Anne Goguet (Goguet-38)",
+          "url": "https://www.wikitree.com/wiki/Goguet-38"
+        }
+      ],
+      "birthplace": "Marans, Aunis, France",
+      "birthplaceLat": 46.3083,
+      "birthplaceLon": -0.9933,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-fauteux-40",
+      "firstName": "Pierre",
+      "lastName": "Fauteux",
+      "displayName": "Pierre Fauteux",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1631",
+      "deathDate": "1714-12-28",
+      "confirmed": true,
+      "notes": "Born 1631 in Saint-Ouen-de-Longpaon, Normandie, France; died 1714-12-28 at Neuville, Canada, Nouvelle-France. Father of Catherine Fauteux (b. 1681). Parent-child link per WikiTree Fauteux-40 (citing PRDH, Drouin Collection, Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Fauteux (Fauteux-40)",
+          "url": "https://www.wikitree.com/wiki/Fauteux-40"
+        }
+      ],
+      "birthplace": "Saint-Ouen-de-Longpaon (Darnétal), Normandie, France",
+      "birthplaceLat": 49.4447,
+      "birthplaceLon": 1.1522,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-bulte-1",
+      "firstName": "Péronne",
+      "lastName": "Bulté dite Picard",
+      "displayName": "Péronne Bulte",
+      "birthSurname": "Bulte",
+      "sex": "female",
+      "birthDate": "1664",
+      "deathDate": "1720-10-01",
+      "confirmed": true,
+      "notes": "Born 1664 in Picardie, France; died 1720-10-01 at Neuville, Canada, Nouvelle-France. Mother of Catherine Fauteux (b. 1681). Parent-child link per WikiTree Bulte-1 (citing Drouin Collection).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Péronne Bulte (Bulte-1)",
+          "url": "https://www.wikitree.com/wiki/Bulte-1"
+        }
+      ],
+      "birthplace": "Picardie, France",
+      "birthplaceLat": 49.66,
+      "birthplaceLon": 2.53,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-berthiaume-34",
+      "firstName": "Jacques",
+      "lastName": "Berthiaume",
+      "displayName": "Jacques Berthiaume",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1633-09-27",
+      "deathDate": "1707-07-09",
+      "confirmed": true,
+      "notes": "Born 1633-09-27 in Saint-Benin, Normandie, France; died 1707-07-09 at Sainte-Foy, Canada, Nouvelle-France. Father of Pierre Bertiaume (b. 1673). Parent-child link per WikiTree Berthiaume-34 (citing PRDH, Fichier Origine, Tanguay dictionary, Godbout). WikiTree origin: Saint-Benin, Normandie (pinned at region level).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jacques Berthiaume (Berthiaume-34)",
+          "url": "https://www.wikitree.com/wiki/Berthiaume-34"
+        }
+      ],
+      "birthplace": "Normandie, France",
+      "birthplaceLat": 49.12,
+      "birthplaceLon": 0.11,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-bonhomme-4",
+      "firstName": "Catherine",
+      "lastName": "Bonhomme",
+      "displayName": "Catherine Bonhomme",
+      "birthSurname": "Bonhomme",
+      "sex": "female",
+      "birthDate": "1655-09-21",
+      "deathDate": "1711-07-03",
+      "confirmed": true,
+      "notes": "Born 1655-09-21 in Québec, Canada, Nouvelle-France; died 1711-07-03 at Sainte-Foy, Canada, Nouvelle-France. Mother of Pierre Bertiaume (b. 1673). Parent-child link per WikiTree Bonhomme-4 (citing Tanguay dictionary, Godbout).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Catherine Bonhomme (Bonhomme-4)",
+          "url": "https://www.wikitree.com/wiki/Bonhomme-4"
+        }
+      ],
+      "birthplace": "Québec, Québec, Canada (Nouvelle-France)",
+      "birthplaceLat": 46.8139,
+      "birthplaceLon": -71.208,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-devoyaux-1",
+      "firstName": "Léonard",
+      "lastName": "Devoyaux",
+      "displayName": "Léonard Devoyaux",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1640",
+      "deathDate": "1706",
+      "confirmed": true,
+      "notes": "Born 1640 in Poitou, France; died 1706 at Poitou, France. Father of Pierre Devoyaux (b. 1682). Parent-child link per WikiTree Devoyaux-1 (citing Drouin Collection, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Léonard Devoyaux (Devoyaux-1)",
+          "url": "https://www.wikitree.com/wiki/Devoyaux-1"
+        }
+      ],
+      "birthplace": "Poitou, France",
+      "birthplaceLat": 46.4,
+      "birthplaceLon": -0.2,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-letay-1",
+      "firstName": "Anne",
+      "lastName": "Duteil",
+      "displayName": "Anne Letay",
+      "birthSurname": "Letay",
+      "sex": "female",
+      "birthDate": "1650",
+      "deathDate": "1706",
+      "confirmed": true,
+      "notes": "Born 1650 in Poitou, France; died 1706 at Poitou, France. Mother of Pierre Devoyaux (b. 1682). Parent-child link per WikiTree Letay-1 (citing Drouin Collection, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Anne Letay (Letay-1)",
+          "url": "https://www.wikitree.com/wiki/Letay-1"
+        }
+      ],
+      "birthplace": "Poitou, France",
+      "birthplaceLat": 46.4,
+      "birthplaceLon": -0.2,
+      "birthplacePrecision": "region"
+    },
+    {
+      "id": "r13-wt-senecal-99",
+      "firstName": "Adrien",
+      "lastName": "Sénécal",
+      "displayName": "Adrien Sénécal",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1619",
+      "deathDate": "1688-08-19",
+      "confirmed": true,
+      "notes": "Born 1619 in Bénouville, Normandie, France; died 1688-08-19 at Varennes, Canada, Nouvelle-France. Father of Nicolas Senécal (b. 1653). Parent-child link per WikiTree Sénécal-99 (citing PRDH, Drouin Collection, Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Adrien Sénécal (Sénécal-99)",
+          "url": "https://www.wikitree.com/wiki/S%C3%A9n%C3%A9cal-99"
+        }
+      ],
+      "birthplace": "Bénouville, Normandie, France",
+      "birthplaceLat": 49.2417,
+      "birthplaceLon": -0.2806,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-rolleville-1",
+      "firstName": "Guillemette",
+      "lastName": "Rolleville",
+      "displayName": "Guillemette Rolleville",
+      "birthSurname": "Rolleville",
+      "sex": "female",
+      "birthDate": "1620",
+      "deathDate": "1666-10",
+      "confirmed": true,
+      "notes": "Born 1620 in Bénouville, Normandie, France; died 1666-10 at Bénouville, Normandie, France. Mother of Nicolas Senécal (b. 1653). Parent-child link per WikiTree Rolleville-1 (citing Fichier Origine).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Guillemette Rolleville (Rolleville-1)",
+          "url": "https://www.wikitree.com/wiki/Rolleville-1"
+        }
+      ],
+      "birthplace": "Bénouville, Normandie, France",
+      "birthplaceLat": 49.2417,
+      "birthplaceLon": -0.2806,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-milloir-8",
+      "firstName": "Pierre",
+      "lastName": "Milloir",
+      "displayName": "Pierre Milloir",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1590",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born 1590 in France. Father of Jean Milloir dit Dumaine (b. 1616). Parent-child link per WikiTree Milloir-8 (citing Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre Milloir (Milloir-8)",
+          "url": "https://www.wikitree.com/wiki/Milloir-8"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.6,
+      "birthplaceLon": 2.4,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r13-wt-naoulet-1",
+      "firstName": "Françoise",
+      "lastName": "Naoulet",
+      "displayName": "Françoise Naoulet",
+      "birthSurname": "Naoulet",
+      "sex": "female",
+      "birthDate": "1595",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born 1595 in France. Mother of Jean Milloir dit Dumaine (b. 1616). Parent-child link per WikiTree Naoulet-1 (citing Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Françoise Naoulet (Naoulet-1)",
+          "url": "https://www.wikitree.com/wiki/Naoulet-1"
+        }
+      ],
+      "birthplace": "France",
+      "birthplaceLat": 46.6,
+      "birthplaceLon": 2.4,
+      "birthplacePrecision": "country"
+    },
+    {
+      "id": "r13-wt-le-roy-36",
+      "firstName": "Pierre",
+      "lastName": "le Roy",
+      "displayName": "Pierre le Roy",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1594",
+      "deathDate": "1651-11-27",
+      "confirmed": true,
+      "notes": "Born 1594 in Angers, Maine-Et-Loire, France; died 1651-11-27 at Angers, Maine-Et-Loire, France. Father of Jeanne Le Roy (b. 1626). Parent-child link per WikiTree Le_Roy-36 (citing Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Pierre le Roy (Le_Roy-36)",
+          "url": "https://www.wikitree.com/wiki/Le_Roy-36"
+        }
+      ],
+      "birthplace": "Angers, Anjou, France",
+      "birthplaceLat": 47.4784,
+      "birthplaceLon": -0.5632,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-godefroy-3",
+      "firstName": "Jeanne",
+      "lastName": "Godefroy",
+      "displayName": "Jeanne Godefroy",
+      "birthSurname": "Godefroy",
+      "sex": "female",
+      "birthDate": "1598",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Born 1598 in Angers, Anjou, France. Mother of Jeanne Le Roy (b. 1626). Parent-child link per WikiTree Godefroy-3 (citing Tanguay dictionary, Nos Origines).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Jeanne Godefroy (Godefroy-3)",
+          "url": "https://www.wikitree.com/wiki/Godefroy-3"
+        }
+      ],
+      "birthplace": "Angers, Anjou, France",
+      "birthplaceLat": 47.4784,
+      "birthplaceLon": -0.5632,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-wilcoxson-246",
+      "firstName": "George",
+      "lastName": "Wilcoxson",
+      "displayName": "George Wilcoxson",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1695-12-03",
+      "deathDate": "1739-01-09",
+      "confirmed": true,
+      "notes": "English Quaker born 3 Dec 1695 at Leek, Staffordshire (England & Wales Non-Conformist birth register, RG6), son of John Wilcockson of Cossall; emigrated to Pennsylvania, married Elizabeth Powell (Quaker marriage intentions, Philadelphia Yearly Meeting minutes); died 9 Jan 1739, Chester Co., PA. Father of John Wilcoxson (b. 1720).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – George Wilcoxson (Wilcoxson-246)",
+          "url": "https://www.wikitree.com/wiki/Wilcoxson-246"
+        }
+      ],
+      "birthplace": "Leek, Staffordshire, England",
+      "birthplaceLat": 53.1047,
+      "birthplaceLon": -2.0236,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-powell-538",
+      "firstName": "Elizabeth",
+      "lastName": "Wilcoxson",
+      "displayName": "Elizabeth Powell",
+      "birthSurname": "Powell",
+      "sex": "female",
+      "birthDate": "1697-03-10",
+      "deathDate": "1740-04-17",
+      "confirmed": true,
+      "notes": "Welsh-Quaker daughter of Rowland Powell & Maud Richards, born 10 Mar 1697 (U.S. Quaker Meeting Records, Radnor MM births); wife of George Wilcoxson; died 17 Apr 1740, Uwchlan Twp., Chester Co., PA. Mother of John Wilcoxson (b. 1720).",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Elizabeth Powell (Powell-538)",
+          "url": "https://www.wikitree.com/wiki/Powell-538"
+        }
+      ],
+      "birthplace": "Radnor Township, Chester (now Delaware) County, Pennsylvania",
+      "birthplaceLat": 40.039,
+      "birthplaceLon": -75.371,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-powell-539",
+      "firstName": "Rowland",
+      "lastName": "Powell",
+      "displayName": "Rowland Powell",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1670",
+      "deathDate": "1726-09-17",
+      "confirmed": true,
+      "notes": "Welsh Quaker from St Peter's parish, Carmarthen; emigrated c.1694 to the Welsh Tract, Pennsylvania (Glenn, Welsh Founders of Pennsylvania); married Maud Richards 10 May 1695 at Radnor Monthly Meeting; died 17 Sep 1726, Mansfield Twp., Burlington Co., NJ.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Rowland Powell (Powell-539)",
+          "url": "https://www.wikitree.com/wiki/Powell-539"
+        }
+      ],
+      "birthplace": "Carmarthen, Carmarthenshire, Wales",
+      "birthplaceLat": 51.8576,
+      "birthplaceLon": -4.3121,
+      "birthplacePrecision": "exact"
+    },
+    {
+      "id": "r13-wt-richards-414",
+      "firstName": "Maud",
+      "lastName": "Powell",
+      "displayName": "Maud Richards",
+      "birthSurname": "Richards",
+      "sex": "female",
+      "birthDate": "1670",
+      "deathDate": "1708-04-02",
+      "confirmed": true,
+      "notes": "Christened St Peter's parish, Carmarthen, Wales; married Rowland Powell 10 May 1695 at Radnor Monthly Meeting, PA (U.S. Quaker Meeting Records); died 2 Apr 1708, Haverford Twp., Chester Co., PA.",
+      "links": [
+        {
+          "type": "source",
+          "label": "WikiTree – Maud Richards (Richards-414)",
+          "url": "https://www.wikitree.com/wiki/Richards-414"
+        }
+      ],
+      "birthplace": "Carmarthen (St Peter's parish), Carmarthenshire, Wales",
+      "birthplaceLat": 51.8576,
+      "birthplaceLon": -4.3121,
+      "birthplacePrecision": "exact"
     }
   ],
   "marriages": [
@@ -15509,6 +17443,426 @@ export const family = {
         "r12-phillip-hamman-sr"
       ],
       "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-cousineau-37-r13-wt-benard-10",
+      "spouses": [
+        "r13-wt-cousineau-37",
+        "r13-wt-benard-10"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-lauzon-14-r13-wt-archambault-61",
+      "spouses": [
+        "r13-wt-lauzon-14",
+        "r13-wt-archambault-61"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-petit-1330-r13-wt-pomponnelle-2",
+      "spouses": [
+        "r13-wt-petit-1330",
+        "r13-wt-pomponnelle-2"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-damois-2-r13-wt-lefebvre-249",
+      "spouses": [
+        "r13-wt-damois-2",
+        "r13-wt-lefebvre-249"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-coitou-3-r13-wt-petit-728",
+      "spouses": [
+        "r13-wt-coitou-3",
+        "r13-wt-petit-728"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-bouvier-6-r13-wt-baille-1",
+      "spouses": [
+        "r13-wt-bouvier-6",
+        "r13-wt-baille-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-mounier-18-r13-wt-meneux-8",
+      "spouses": [
+        "r13-wt-mounier-18",
+        "r13-wt-meneux-8"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-clerice-5-r13-wt-lefebvre-259",
+      "spouses": [
+        "r13-wt-clerice-5",
+        "r13-wt-lefebvre-259"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-picard-236-r13-wt-de-liercourt-9",
+      "spouses": [
+        "r13-wt-picard-236",
+        "r13-wt-de-liercourt-9"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-suire-63-r13-wt-gargottin-1",
+      "spouses": [
+        "r13-wt-suire-63",
+        "r13-wt-gargottin-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-morandeau-6-r13-wt-cousin-1",
+      "spouses": [
+        "r13-wt-morandeau-6",
+        "r13-wt-cousin-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-perras-10-r13-wt-lemaitre-106",
+      "spouses": [
+        "r13-wt-perras-10",
+        "r13-wt-lemaitre-106"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-roy-353-r13-wt-ducharme-69",
+      "spouses": [
+        "r13-wt-roy-353",
+        "r13-wt-ducharme-69"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-faucher-25-r13-wt-briant-25",
+      "spouses": [
+        "r13-wt-faucher-25",
+        "r13-wt-briant-25"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-ethier-40-r13-wt-godillon-1",
+      "spouses": [
+        "r13-wt-ethier-40",
+        "r13-wt-godillon-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-plumereau-2-r13-wt-barbier-43",
+      "spouses": [
+        "r13-wt-plumereau-2",
+        "r13-wt-barbier-43"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-proulx-251-r13-wt-montour-11",
+      "spouses": [
+        "r13-wt-proulx-251",
+        "r13-wt-montour-11"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-pinel-8-r13-wt-ledet-14",
+      "spouses": [
+        "r13-wt-pinel-8",
+        "r13-wt-ledet-14"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-le-febvre-1999-r13-wt-poithier-1",
+      "spouses": [
+        "r13-wt-le-febvre-1999",
+        "r13-wt-poithier-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-coutancineau-18-r13-wt-langlois-263",
+      "spouses": [
+        "r13-wt-coutancineau-18",
+        "r13-wt-langlois-263"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-provost-489-r13-wt-leblanc-147",
+      "spouses": [
+        "r13-wt-provost-489",
+        "r13-wt-leblanc-147"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-brien-58-r13-wt-liou-1",
+      "spouses": [
+        "r13-wt-brien-58",
+        "r13-wt-liou-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-bouvier-36-r13-wt-desbordes-2",
+      "spouses": [
+        "r13-wt-bouvier-36",
+        "r13-wt-desbordes-2"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-diel-dit-le-petit-1-r13-wt-anquetin-1",
+      "spouses": [
+        "r13-wt-diel-dit-le-petit-1",
+        "r13-wt-anquetin-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-bon-21-r13-wt-duval-313",
+      "spouses": [
+        "r13-wt-bon-21",
+        "r13-wt-duval-313"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-fleury-2-r13-wt-gilles-1",
+      "spouses": [
+        "r13-wt-fleury-2",
+        "r13-wt-gilles-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-bouchard-464-r13-wt-mesnard-12",
+      "spouses": [
+        "r13-wt-bouchard-464",
+        "r13-wt-mesnard-12"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-sauvageau-44-r13-wt-hubou-3",
+      "spouses": [
+        "r13-wt-sauvageau-44",
+        "r13-wt-hubou-3"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-glory-2-r13-wt-lagrange-55",
+      "spouses": [
+        "r13-wt-glory-2",
+        "r13-wt-lagrange-55"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-mezeray-2-r13-wt-masse-12",
+      "spouses": [
+        "r13-wt-mezeray-2",
+        "r13-wt-masse-12"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-fevrier-34-r13-wt-gauthier-661",
+      "spouses": [
+        "r13-wt-fevrier-34",
+        "r13-wt-gauthier-661"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-seguin-406-r13-wt-badel-11",
+      "spouses": [
+        "r13-wt-seguin-406",
+        "r13-wt-badel-11"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-groulx-53-r13-wt-goguet-38",
+      "spouses": [
+        "r13-wt-groulx-53",
+        "r13-wt-goguet-38"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-fauteux-40-r13-wt-bulte-1",
+      "spouses": [
+        "r13-wt-fauteux-40",
+        "r13-wt-bulte-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-berthiaume-34-r13-wt-bonhomme-4",
+      "spouses": [
+        "r13-wt-berthiaume-34",
+        "r13-wt-bonhomme-4"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-devoyaux-1-r13-wt-letay-1",
+      "spouses": [
+        "r13-wt-devoyaux-1",
+        "r13-wt-letay-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-senecal-99-r13-wt-rolleville-1",
+      "spouses": [
+        "r13-wt-senecal-99",
+        "r13-wt-rolleville-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-milloir-8-r13-wt-naoulet-1",
+      "spouses": [
+        "r13-wt-milloir-8",
+        "r13-wt-naoulet-1"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r13-wt-le-roy-36-r13-wt-godefroy-3",
+      "spouses": [
+        "r13-wt-le-roy-36",
+        "r13-wt-godefroy-3"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-r11-lemieux-mj-M-M-F-r13-wt-tenard-5",
+      "spouses": [
+        "r11-lemieux-mj-M-M-F",
+        "r13-wt-tenard-5"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-wilcoxson-246-powell-538",
+      "spouses": [
+        "r13-wt-wilcoxson-246",
+        "r13-wt-powell-538"
+      ],
+      "startDate": "",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r13-m-powell-539-richards-414",
+      "spouses": [
+        "r13-wt-powell-539",
+        "r13-wt-richards-414"
+      ],
+      "startDate": "1695-05-10",
       "endDate": "",
       "status": "married"
     }
@@ -18929,12 +21283,14 @@ export const family = {
     {
       "childId": "r11-lemieux-mj-M-M",
       "parentIds": [
-        "r11-lemieux-mj-M-M-F"
+        "r11-lemieux-mj-M-M-F",
+        "r13-wt-tenard-5"
       ],
       "parentRoles": [
-        "father"
+        "father",
+        "mother"
       ],
-      "marriageId": ""
+      "marriageId": "r13-m-r11-lemieux-mj-M-M-F-r13-wt-tenard-5"
     },
     {
       "childId": "r11-bourdeau-barbe-F-F",
@@ -19209,6 +21565,558 @@ export const family = {
         "mother"
       ],
       "marriageId": "r12-m-r12-amanda-hamman-r12-john-gains-henley"
+    },
+    {
+      "childId": "r5-boyer-28",
+      "parentIds": [
+        "r11-lemieux-mj-M-M-F",
+        "r13-wt-tenard-5"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r11-lemieux-mj-M-M-F-r13-wt-tenard-5"
+    },
+    {
+      "childId": "r5-cousineau-38",
+      "parentIds": [
+        "r13-wt-cousineau-37",
+        "r13-wt-benard-10"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-cousineau-37-r13-wt-benard-10"
+    },
+    {
+      "childId": "r5-cousineau-41",
+      "parentIds": [
+        "r13-wt-cousineau-37",
+        "r13-wt-benard-10"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-cousineau-37-r13-wt-benard-10"
+    },
+    {
+      "childId": "r5-lauzon-15",
+      "parentIds": [
+        "r13-wt-lauzon-14",
+        "r13-wt-archambault-61"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-lauzon-14-r13-wt-archambault-61"
+    },
+    {
+      "childId": "r5-petit-31",
+      "parentIds": [
+        "r13-wt-petit-1330",
+        "r13-wt-pomponnelle-2"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-petit-1330-r13-wt-pomponnelle-2"
+    },
+    {
+      "childId": "r5-damois-1",
+      "parentIds": [
+        "r13-wt-damois-2",
+        "r13-wt-lefebvre-249"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-damois-2-r13-wt-lefebvre-249"
+    },
+    {
+      "childId": "r5-coiteux-1",
+      "parentIds": [
+        "r13-wt-coitou-3",
+        "r13-wt-petit-728"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-coitou-3-r13-wt-petit-728"
+    },
+    {
+      "childId": "r5-bouvier-5",
+      "parentIds": [
+        "r13-wt-bouvier-6",
+        "r13-wt-baille-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-bouvier-6-r13-wt-baille-1"
+    },
+    {
+      "childId": "r5-meusnier-1",
+      "parentIds": [
+        "r13-wt-mounier-18",
+        "r13-wt-meneux-8"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-mounier-18-r13-wt-meneux-8"
+    },
+    {
+      "childId": "r5-clerice-1",
+      "parentIds": [
+        "r13-wt-clerice-5",
+        "r13-wt-lefebvre-259"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-clerice-5-r13-wt-lefebvre-259"
+    },
+    {
+      "childId": "r5-picard-82",
+      "parentIds": [
+        "r13-wt-picard-236",
+        "r13-wt-de-liercourt-9"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-picard-236-r13-wt-de-liercourt-9"
+    },
+    {
+      "childId": "r5-perron-34",
+      "parentIds": [
+        "r13-wt-suire-63",
+        "r13-wt-gargottin-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-suire-63-r13-wt-gargottin-1"
+    },
+    {
+      "childId": "r5-maranda-11",
+      "parentIds": [
+        "r13-wt-morandeau-6",
+        "r13-wt-cousin-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-morandeau-6-r13-wt-cousin-1"
+    },
+    {
+      "childId": "r5-perras-7",
+      "parentIds": [
+        "r13-wt-perras-10",
+        "r13-wt-lemaitre-106"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-perras-10-r13-wt-lemaitre-106"
+    },
+    {
+      "childId": "r5-roy-308",
+      "parentIds": [
+        "r13-wt-roy-353",
+        "r13-wt-ducharme-69"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-roy-353-r13-wt-ducharme-69"
+    },
+    {
+      "childId": "r5-faucher-24",
+      "parentIds": [
+        "r13-wt-faucher-25",
+        "r13-wt-briant-25"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-faucher-25-r13-wt-briant-25"
+    },
+    {
+      "childId": "r5-ethier-46",
+      "parentIds": [
+        "r13-wt-ethier-40",
+        "r13-wt-godillon-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-ethier-40-r13-wt-godillon-1"
+    },
+    {
+      "childId": "r5-plumereau-3",
+      "parentIds": [
+        "r13-wt-plumereau-2",
+        "r13-wt-barbier-43"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-plumereau-2-r13-wt-barbier-43"
+    },
+    {
+      "childId": "r5-proulx-195",
+      "parentIds": [
+        "r13-wt-proulx-251",
+        "r13-wt-montour-11"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-proulx-251-r13-wt-montour-11"
+    },
+    {
+      "childId": "r5-pinel-7",
+      "parentIds": [
+        "r13-wt-pinel-8",
+        "r13-wt-ledet-14"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-pinel-8-r13-wt-ledet-14"
+    },
+    {
+      "childId": "r5-lefebvre-289",
+      "parentIds": [
+        "r13-wt-le-febvre-1999",
+        "r13-wt-poithier-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-le-febvre-1999-r13-wt-poithier-1"
+    },
+    {
+      "childId": "r5-constantineau-28",
+      "parentIds": [
+        "r13-wt-coutancineau-18",
+        "r13-wt-langlois-263"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-coutancineau-18-r13-wt-langlois-263"
+    },
+    {
+      "childId": "r5-prevost-140",
+      "parentIds": [
+        "r13-wt-provost-489",
+        "r13-wt-leblanc-147"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-provost-489-r13-wt-leblanc-147"
+    },
+    {
+      "childId": "r5-brien-57",
+      "parentIds": [
+        "r13-wt-brien-58",
+        "r13-wt-liou-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-brien-58-r13-wt-liou-1"
+    },
+    {
+      "childId": "r5-bouvier-35",
+      "parentIds": [
+        "r13-wt-bouvier-36",
+        "r13-wt-desbordes-2"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-bouvier-36-r13-wt-desbordes-2"
+    },
+    {
+      "childId": "r5-diel-29",
+      "parentIds": [
+        "r13-wt-diel-dit-le-petit-1",
+        "r13-wt-anquetin-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-diel-dit-le-petit-1-r13-wt-anquetin-1"
+    },
+    {
+      "childId": "r5-bon-18",
+      "parentIds": [
+        "r13-wt-bon-21",
+        "r13-wt-duval-313"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-bon-21-r13-wt-duval-313"
+    },
+    {
+      "childId": "r5-fleury-213",
+      "parentIds": [
+        "r13-wt-fleury-2",
+        "r13-wt-gilles-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-fleury-2-r13-wt-gilles-1"
+    },
+    {
+      "childId": "r5-bouchard-463",
+      "parentIds": [
+        "r13-wt-bouchard-464",
+        "r13-wt-mesnard-12"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-bouchard-464-r13-wt-mesnard-12"
+    },
+    {
+      "childId": "r5-sauvageau-43",
+      "parentIds": [
+        "r13-wt-sauvageau-44",
+        "r13-wt-hubou-3"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-sauvageau-44-r13-wt-hubou-3"
+    },
+    {
+      "childId": "r5-glory-4",
+      "parentIds": [
+        "r13-wt-glory-2",
+        "r13-wt-lagrange-55"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-glory-2-r13-wt-lagrange-55"
+    },
+    {
+      "childId": "r5-mezeray-34",
+      "parentIds": [
+        "r13-wt-mezeray-2",
+        "r13-wt-masse-12"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-mezeray-2-r13-wt-masse-12"
+    },
+    {
+      "childId": "r5-fevrier-39",
+      "parentIds": [
+        "r13-wt-fevrier-34",
+        "r13-wt-gauthier-661"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-fevrier-34-r13-wt-gauthier-661"
+    },
+    {
+      "childId": "r5-seguin-396",
+      "parentIds": [
+        "r13-wt-seguin-406",
+        "r13-wt-badel-11"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-seguin-406-r13-wt-badel-11"
+    },
+    {
+      "childId": "r5-groulx-67",
+      "parentIds": [
+        "r13-wt-groulx-53",
+        "r13-wt-goguet-38"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-groulx-53-r13-wt-goguet-38"
+    },
+    {
+      "childId": "r5-fauteux-24",
+      "parentIds": [
+        "r13-wt-fauteux-40",
+        "r13-wt-bulte-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-fauteux-40-r13-wt-bulte-1"
+    },
+    {
+      "childId": "r5-bertiaume-4",
+      "parentIds": [
+        "r13-wt-berthiaume-34",
+        "r13-wt-bonhomme-4"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-berthiaume-34-r13-wt-bonhomme-4"
+    },
+    {
+      "childId": "r5-devoyaux-6",
+      "parentIds": [
+        "r13-wt-devoyaux-1",
+        "r13-wt-letay-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-devoyaux-1-r13-wt-letay-1"
+    },
+    {
+      "childId": "r5-senecal-522",
+      "parentIds": [
+        "r13-wt-senecal-99",
+        "r13-wt-rolleville-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-senecal-99-r13-wt-rolleville-1"
+    },
+    {
+      "childId": "r9-milloir-1",
+      "parentIds": [
+        "r13-wt-milloir-8",
+        "r13-wt-naoulet-1"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-milloir-8-r13-wt-naoulet-1"
+    },
+    {
+      "childId": "r9-leroy-40",
+      "parentIds": [
+        "r13-wt-le-roy-36",
+        "r13-wt-godefroy-3"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-le-roy-36-r13-wt-godefroy-3"
+    },
+    {
+      "childId": "r11-bourdeau-barbe-M-F-M",
+      "parentIds": [
+        "r13-wt-picard-236",
+        "r13-wt-de-liercourt-9"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-picard-236-r13-wt-de-liercourt-9"
+    },
+    {
+      "childId": "r11-bourdeau-barbe-F-M-F",
+      "parentIds": [
+        "r13-wt-perras-10",
+        "r13-wt-lemaitre-106"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-perras-10-r13-wt-lemaitre-106"
+    },
+    {
+      "childId": "r11-bourdeau-barbe-F-M-M",
+      "parentIds": [
+        "r13-wt-roy-353",
+        "r13-wt-ducharme-69"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-r13-wt-roy-353-r13-wt-ducharme-69"
+    },
+    {
+      "childId": "r12-john-wilcoxson",
+      "parentIds": [
+        "r13-wt-wilcoxson-246",
+        "r13-wt-powell-538"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-wilcoxson-246-powell-538"
+    },
+    {
+      "childId": "r13-wt-powell-538",
+      "parentIds": [
+        "r13-wt-powell-539",
+        "r13-wt-richards-414"
+      ],
+      "parentRoles": [
+        "father",
+        "mother"
+      ],
+      "marriageId": "r13-m-powell-539-richards-414"
     }
   ]
 };

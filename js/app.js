@@ -343,9 +343,11 @@ function renderPanel() {
   if (!person) {
     panel.hidden = true;
     panel.replaceChildren();
+    document.querySelector("#app").classList.remove("panel-open");
     return;
   }
   panel.hidden = false;
+  document.querySelector("#app").classList.add("panel-open");
   const link = childLinkOf(state.doc, person.id);
   const parentButtons = (link?.parentIds || []).map((id, index) => {
     const parent = personById(id);
@@ -884,7 +886,8 @@ function birthSurnameLine(person) {
 }
 
 function birthplaceLine(person) {
-  const approximate = person.birthplacePrecision && person.birthplacePrecision !== "city";
+  const precision = person.birthplacePrecision;
+  const approximate = precision && precision !== "city" && precision !== "exact";
   return `Birthplace: ${person.birthplace}${approximate ? " (approximate)" : ""}`;
 }
 
@@ -1269,6 +1272,36 @@ function bind() {
   document.querySelector("#zoom-out").addEventListener("click", () => zoomAt(state.view.scale / 1.15, viewport.clientWidth / 2 + viewport.getBoundingClientRect().left, viewport.clientHeight / 2 + viewport.getBoundingClientRect().top));
   document.querySelector("#zoom-fit").addEventListener("click", fit);
   document.querySelector("#zoom-label").addEventListener("click", fit);
+  document.querySelector("#zoom-center").addEventListener("click", () => centerOn(state.selectedId || viewerId(), { zoom: true }));
+  const moreTools = document.querySelector("#more-tools");
+  const toolActions = document.querySelector("#tool-actions");
+  const closeMore = () => {
+    toolActions.classList.remove("open");
+    moreTools.setAttribute("aria-expanded", "false");
+    if (toolActions.parentElement !== document.querySelector(".tools")) {
+      document.querySelector(".tools").append(toolActions);
+    }
+  };
+  moreTools.addEventListener("click", (event) => {
+    event.stopPropagation();
+    const open = !toolActions.classList.contains("open");
+    if (!open) {
+      closeMore();
+      return;
+    }
+    toolActions.classList.add("open");
+    moreTools.setAttribute("aria-expanded", "true");
+    if (window.matchMedia("(max-width: 800px)").matches) {
+      document.body.append(toolActions);
+      const rect = moreTools.getBoundingClientRect();
+      toolActions.style.top = `${Math.round(rect.bottom + 8)}px`;
+      toolActions.style.right = `${Math.round(window.innerWidth - rect.right)}px`;
+    }
+  });
+  document.addEventListener("click", (event) => {
+    if (event.target.closest("#more-tools, #tool-actions")) return;
+    closeMore();
+  });
   searchInput.addEventListener("input", renderSearch);
   searchInput.addEventListener("keydown", (event) => {
     const buttons = [...searchResults.querySelectorAll("button")];
