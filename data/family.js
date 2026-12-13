@@ -3817,7 +3817,7 @@ export const family = {
       "birthDate": "1889-08",
       "deathDate": "1957",
       "confirmed": true,
-      "notes": "Father of Bernard P. \"Barney\" McSherry (b. 1916, Du Quoin). SSA NUMIDENT for Bernard P. McSherry (SSN issued Illinois; b. 10 Nov 1916 DuQuoin, Perry Co.; d. 28 Jul 1996, last residence ZIP 62260 Millstadt) names parents Bernard T. McSherry and Philomena Metten. Find a Grave: Barney Thomas McSherry, 8 Aug 1889 – 1957, Sacred Heart Cemetery, Du Quoin (Sec./Lot D 7 5), beside Philomena (D 7 6). SSA claim record gives 18 Aug 1889 (day differs). Born in Scranton Township, Osage County, Kansas, per Find a Grave memorial 59004655. No record is cited there, so treat this as moderately sourced. Round 7: parents identified as Patrick McSherry/McSharry (1853–1890, b. Co. Leitrim, Ireland) and Bridget Rooney. 1895 Kansas State Census, City of Scranton, Osage Co. (vol. 273 p. 8): Bernard McSherry, 5, born Kansas, in the household of widow Bridgett McSherry (34, Ireland) with James 14, Patrick 12, Annie 10 and Philip 8. Annie (Anna D.) and Patrick (Pat) are documented children of Patrick McSherry and Bridget Rooney (SSA NUMIDENT; Anna's obituary, born Scranton 1884), and Philip is buried on Patrick McSharry's stone at Mt. Calvary, Scranton. Brother Pat also settled in southern Illinois (SSA claim, Mt Vernon IL office; buried Carbondale 1962). Barney's own SSA claim (SSN 351-12-3442, Mt Vernon IL office 1955) gives b. 18 Aug 1889 but no parents. A direct document naming Barney's parents (his SS-5, death certificate or 1957 obituary) is still to be found.",
+      "notes": "Father of Bernard P. \"Barney\" McSherry (b. 1916, Du Quoin). SSA NUMIDENT for Bernard P. McSherry (SSN issued Illinois; b. 10 Nov 1916 DuQuoin, Perry Co.; d. 28 Jul 1996, last residence ZIP 62260 Millstadt) names parents Bernard T. McSherry and Philomena Metten. Find a Grave: Barney Thomas McSherry, 8 Aug 1889 – 1957, Sacred Heart Cemetery, Du Quoin (Sec./Lot D 7 5), beside Philomena (D 7 6). SSA claim record gives 18 Aug 1889 (day differs). Born in Scranton Township, Osage County, Kansas, per Find a Grave memorial 59004655. No record is cited there, so treat this as moderately sourced. Round 7: parents identified as Patrick McSherry/McSharry (1853–1890, b. Co. Leitrim, Ireland) and Bridget Rooney. 1895 Kansas State Census, City of Scranton, Osage Co. (vol. 273 p. 8): Bernard McSherry, 5, born Kansas, in the household of widow Bridgett McSherry (34, Ireland) with James 14, Patrick 12, Annie 10 and Philip 8. Annie (Anna D.) and Patrick (Pat) are documented children of Patrick McSherry and Bridget Rooney (SSA NUMIDENT; Anna's obituary, born Scranton 1884), and Philip is buried on Patrick McSharry's stone at Mt. Calvary, Scranton. Brother Pat also settled in southern Illinois (SSA claim, Mt Vernon IL office; buried Carbondale 1962). Barney's own SSA claim (SSN 351-12-3442, Mt Vernon IL office 1955) gives b. 18 Aug 1889 but no parents. A direct document naming Barney's parents (his SS-5, death certificate or 1957 obituary) is still to be found. Round 16: married 11 Nov 1915 in Pinckneyville, Perry County, Illinois. The record names the bride Hermina Metten and names his parents Patrick McSherry and Bridget Rooney.",
       "links": [
         {
           "type": "source",
@@ -3848,6 +3848,16 @@ export const family = {
           "type": "source",
           "label": "1895 Kansas State Census index (KSHS) – McSherry, City of Scranton, Osage Co., vol. 273 p. 8",
           "url": "https://www.kansashistory.gov/genealogy/genealogy_censuses/search/surname:McSherry/fname:/city:/county:/submit:SEARCH"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – 11 Nov 1915 Pinckneyville marriage",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-X28B"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – 11 Nov 1915 Pinckneyville marriage",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-X28T"
         }
       ],
       "birthplace": "Scranton Township, Osage County, Kansas, USA",
@@ -3865,7 +3875,7 @@ export const family = {
       "birthDate": "1887-07-29",
       "deathDate": "1987-06-15",
       "confirmed": true,
-      "notes": "Mother of Bernard P. \"Barney\" McSherry (b. 1916) per his SSA NUMIDENT record. Find a Grave: Philomena Bernadina \"Minnie\" Metten McSherry, 29 Jul 1887 – 15 Jun 1987, Sacred Heart Cemetery, Du Quoin (D 7 6), next to Barney Thomas McSherry. SSDI: Minnie McSherry, b. 28 Jul 1887, d. Jun 1987, last residence Joplin, MO (ZIP 64801). Birthplace not found. Round 6: SSA NUMIDENT entries for both children (Bernard P., b. 1916; Mary Patricia, b. 1923) name her as Philomena / Minnie Metten. A John Henry Metten (b. 2 Oct 1878, Du Quoin, IL; SSA claim) lived in Du Quoin in 1900 and 1910 with parents born in Ohio, but no record linking him to Philomena was found, so he is not added. Philomena does not appear in the 1900 or 1910 Perry County census transcriptions.",
+      "notes": "Mother of Bernard P. \"Barney\" McSherry (b. 1916) per his SSA NUMIDENT record. Find a Grave: Philomena Bernadina \"Minnie\" Metten McSherry, 29 Jul 1887 – 15 Jun 1987, Sacred Heart Cemetery, Du Quoin (D 7 6), next to Barney Thomas McSherry. SSDI: Minnie McSherry, b. 28 Jul 1887, d. Jun 1987, last residence Joplin, MO (ZIP 64801). Birthplace not found. Round 6: SSA NUMIDENT entries for both children (Bernard P., b. 1916; Mary Patricia, b. 1923) name her as Philomena / Minnie Metten. A John Henry Metten (b. 2 Oct 1878, Du Quoin, IL; SSA claim) lived in Du Quoin in 1900 and 1910 with parents born in Ohio, but no record linking him to Philomena was found, so he is not added. Philomena does not appear in the 1900 or 1910 Perry County census transcriptions. Round 16: married 11 Nov 1915 in Pinckneyville, Perry County, Illinois. The record names the bride Hermina Metten and names his parents Patrick McSherry and Bridget Rooney.",
       "links": [
         {
           "type": "source",
@@ -3886,6 +3896,16 @@ export const family = {
           "type": "source",
           "label": "SortedByName – Metten (SSA NUMIDENT)",
           "url": "https://sortedbyname.com/letter_m/metten/index_7.html"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – 11 Nov 1915 Pinckneyville marriage",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-X28B"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – 11 Nov 1915 Pinckneyville marriage",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q28H-X28T"
         }
       ],
       "birthplace": "",
@@ -8434,6 +8454,21 @@ export const family = {
           "type": "obituary",
           "label": "Anna Delia Mahoney obituary (Chanute, KS, Dec 1988) – Genealogy Trails",
           "url": "https://genealogytrails.com/kan/neosho/obitsm.html"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – Find a Grave index, Patrick McSharry",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVVK-73Y1"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – child's NUMIDENT",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6KQ3-Q3P1"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – child's NUMIDENT",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6KWF-MT97"
         }
       ],
       "birthplace": "County Leitrim, Ireland",
@@ -8448,10 +8483,10 @@ export const family = {
       "displayName": "Bridget McSherry (Rooney)",
       "birthSurname": "Rooney",
       "sex": "female",
-      "birthDate": "1861",
-      "deathDate": "",
+      "birthDate": "1861-06-13",
+      "deathDate": "1929-02-15",
       "confirmed": true,
-      "notes": "Mother of Bernard Thomas \"Barney\" McSherry. Maiden name Rooney per the SSA NUMIDENT records of her children Pat (1882) and Anna D. (1884) and Anna's 1988 obituary ('daughter of Patrick and Bridget Rooney McSherry'). 1895 Kansas State Census, City of Scranton, Osage Co. (vol. 273 p. 8): Bridgett McSherry, 34, born Ireland, widowed head of a household with James 14, Patrick 12, Annie 10, Philip 8 and Bernard 5. Birth year ~1861 from that census. Death not yet found.",
+      "notes": "Mother of Bernard Thomas \"Barney\" McSherry. Maiden name Rooney per the SSA NUMIDENT records of her children Pat (1882) and Anna D. (1884) and Anna's 1988 obituary ('daughter of Patrick and Bridget Rooney McSherry'). 1895 Kansas State Census, City of Scranton, Osage Co. (vol. 273 p. 8): Bridgett McSherry, 34, born Ireland, widowed head of a household with James 14, Patrick 12, Annie 10, Philip 8 and Bernard 5. Birth year ~1861 from that census. Death not yet found. Round 16: born 13 Jun 1861; died 15 Feb 1929 and buried at Mount Calvary Catholic Cemetery, Scranton, Osage County, Kansas. The 1895 Kansas census lists her and her five children in a Gilday household in Osage County. She married John Supple in Osage City in January 1905, after Patrick McSherry's death in 1890. The marriage index has both 6 Jan and 10 Jan 1905.",
       "links": [
         {
           "type": "source",
@@ -8472,6 +8507,26 @@ export const family = {
           "type": "obituary",
           "label": "Anna Delia Mahoney obituary (Chanute, KS, Dec 1988) – Genealogy Trails",
           "url": "https://genealogytrails.com/kan/neosho/obitsm.html"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – 1895 Kansas state census, Osage County",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QL8K-Q9CJ"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – January 1905 Osage City marriage to John Supple",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q293-B78Z"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – 1910 Scranton, Osage County, Kansas census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M2Z9-YCN"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – Find a Grave index, Mount Calvary Catholic Cemetery, Scranton",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVVK-731X"
         }
       ],
       "birthplace": "Ireland",
@@ -8481,26 +8536,31 @@ export const family = {
     },
     {
       "id": "r7-james-mcsherry-1881",
-      "firstName": "James",
+      "firstName": "James W.",
       "lastName": "McSherry",
-      "displayName": "James McSherry",
+      "displayName": "James W. McSherry",
       "birthSurname": "McSherry",
       "sex": "male",
       "birthDate": "1881",
-      "deathDate": "",
+      "deathDate": "1970-01-26",
       "confirmed": true,
-      "notes": "Eldest child in the 1895 Kansas State Census household of widow Bridgett McSherry, City of Scranton, Osage Co.: James, 14, born Kansas. Brother of Barney McSherry. Later life not yet traced.",
+      "notes": "Eldest child in the 1895 Kansas State Census household of widow Bridgett McSherry, City of Scranton, Osage Co.: James, 14, born Kansas. Brother of Barney McSherry. Later life not yet traced. Round 16: James W. McSherry, born in Scranton, Osage County, Kansas. Died 26 Jan 1970 in Hot Springs, Arkansas, age 89.",
       "links": [
         {
           "type": "source",
           "label": "1895 Kansas State Census index (KSHS) – McSherry, City of Scranton, Osage Co., vol. 273 p. 8",
           "url": "https://www.kansashistory.gov/genealogy/genealogy_censuses/search/surname:McSherry/fname:/city:/county:/submit:SEARCH"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – GenealogyBank obituary index, James W. McSherry",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q59B-87NV"
         }
       ],
-      "birthplace": "Kansas, USA",
-      "birthplaceLat": 38.4937,
-      "birthplaceLon": -98.3804,
-      "birthplacePrecision": "state"
+      "birthplace": "Scranton, Osage County, Kansas, USA",
+      "birthplaceLat": 38.7797,
+      "birthplaceLon": -95.7364,
+      "birthplacePrecision": "city"
     },
     {
       "id": "r7-pat-mcsherry-1882",
@@ -18735,6 +18795,34 @@ export const family = {
       "birthplaceLat": null,
       "birthplaceLon": null,
       "birthplacePrecision": ""
+    },
+    {
+      "id": "r16-john-supple",
+      "firstName": "John",
+      "lastName": "Supple",
+      "displayName": "John Supple",
+      "birthSurname": "",
+      "sex": "male",
+      "birthDate": "1864",
+      "deathDate": "",
+      "confirmed": true,
+      "notes": "Birth year estimated. Age 40 at his January 1905 marriage to Bridget (Rooney) McSherry in Osage City, Osage County, Kansas, and age 46 in the 1910 Scranton census, which also says he was born in Kansas. The marriage index has two transcriptions, 6 Jan and 10 Jan 1905. Second husband of Bridget; Patrick McSherry had died in 1890.",
+      "links": [
+        {
+          "type": "source",
+          "label": "FamilySearch – January 1905 Osage City marriage to Bridget McSherry",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q293-B78Z"
+        },
+        {
+          "type": "source",
+          "label": "FamilySearch – 1910 Scranton, Osage County, Kansas census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M2Z9-YCN"
+        }
+      ],
+      "birthplace": "Kansas, USA",
+      "birthplaceLat": 38.5,
+      "birthplaceLon": -98,
+      "birthplacePrecision": "state"
     }
   ],
   "marriages": [
@@ -19234,7 +19322,7 @@ export const family = {
         "r26-barney-t-mcsherry",
         "r26-philomena-metten"
       ],
-      "startDate": "",
+      "startDate": "1915-11-11",
       "endDate": "",
       "status": "married"
     },
@@ -21505,6 +21593,16 @@ export const family = {
         "r15-amelia-gee"
       ],
       "startDate": "1866-12-25",
+      "endDate": "",
+      "status": "married"
+    },
+    {
+      "id": "r16-m-bridget-john-supple",
+      "spouses": [
+        "r7-bridget-rooney-mcsherry",
+        "r16-john-supple"
+      ],
+      "startDate": "1905-01",
       "endDate": "",
       "status": "married"
     }

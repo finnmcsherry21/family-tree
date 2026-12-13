@@ -38,9 +38,9 @@ test("every notable person is in the tree and the files stay in sync", () => {
   assert.match(notablesModule, /export const notables = /);
   const ids = new Set(family.people.map((person) => person.id));
   for (const notable of notables) assert.equal(ids.has(notable.id), true, notable.id);
-  assert.equal(family.people.length, 751);
+  assert.equal(family.people.length, 752);
   assert.equal(family.people.filter((person) => person.confirmed === false).length, 0);
-  assert.equal(family.people.filter((person) => typeof person.birthplaceLat === "number").length, 463);
+  assert.equal(family.people.filter((person) => typeof person.birthplaceLat === "number").length, 464);
 });
 
 test("notable cards use the saved bio and the relation for whoever is viewing", () => {
@@ -95,7 +95,7 @@ test("the full tree, Kelli's blood relatives, and the McSherry line still have n
   assertClean(filteredLayout(bloodRelativeIds(family, "fe-START")));
   assertClean(filteredLayout(bloodRelativeIds(family, "fe-XTZ6Z")));
   assertClean(filteredLayout(mcsherryLineIds(family, "fe-START")));
-  assert.equal(layoutTree(family, { includeUnconfirmed: true }).cards.length, 751);
+  assert.equal(layoutTree(family, { includeUnconfirmed: true }).cards.length, 752);
   const daniel = notableCards(family, notables, "fe-START").find((card) => card.id === "r14-wt-boone-34");
   assert.equal(daniel.relation, "8th-great-granduncle");
   assert.equal(daniel.name, "Daniel Boone");
