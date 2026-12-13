@@ -46,7 +46,7 @@ function collateralTerm(up, sex, half) {
   if (up === 3) return prefix + gender(sex, "great-uncle", "great-aunt", "great-uncle or great-aunt");
   if (up === 4) return prefix + gender(sex, "great-granduncle", "great-grandaunt", "great-granduncle or great-grandaunt");
   if (up === 5) return prefix + gender(sex, "great-great-granduncle", "great-great-grandaunt", "great-great-granduncle or great-grandaunt");
-  const n = up - 2;
+  const n = up - 3;
   return prefix + gender(sex, `${ordinal(n)}-great-granduncle`, `${ordinal(n)}-great-grandaunt`, `${ordinal(n)}-great-granduncle or great-grandaunt`);
 }
 

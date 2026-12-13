@@ -399,5 +399,77 @@ export const notables = [
     "category": "Quaker",
     "group": "frontier",
     "bio": "Welsh Quaker founder-settler of the Welsh Tract in Pennsylvania, who emigrated from Carmarthen about 1694."
+  },
+  {
+    "id": "r14-wt-boone-34",
+    "name": "Daniel Boone",
+    "years": "1734–1820",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "The legendary American frontiersman who blazed the Wilderness Road through the Cumberland Gap and founded Boonesborough, Kentucky. He was the brother of Sarah Boone Wilcoxson."
+  },
+  {
+    "id": "r14-wt-bryan-54",
+    "name": "Rebecca Bryan",
+    "years": "1739–1813",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "Daniel Boone's wife and fellow pioneer, who kept the family together through the Kentucky settlement years."
+  },
+  {
+    "id": "r14-wt-boone-116",
+    "name": "Squire Boone Jr.",
+    "years": "1744–1815",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "Revolutionary War captain, Baptist preacher, and Kentucky pioneer who founded Painted Stone Station. He is buried at Squire Boone Caverns, Indiana."
+  },
+  {
+    "id": "r14-wt-boone-121",
+    "name": "Jemima Boone",
+    "years": "1762–1834",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "Daniel Boone's daughter. Her 1776 capture by a Shawnee and Cherokee party near Boonesborough, and her father's rescue, inspired a famous scene in The Last of the Mohicans."
+  },
+  {
+    "id": "r14-wt-boone-126",
+    "name": "Nathan Boone",
+    "years": "1781–1856",
+    "category": "Military",
+    "group": "military",
+    "bio": "Daniel Boone's youngest son, a War of 1812 militia captain and U.S. Army officer who surveyed the Missouri and Indian Territory frontier."
+  },
+  {
+    "id": "r14-wt-boone-119",
+    "name": "Israel Boone",
+    "years": "1759–1782",
+    "category": "Military",
+    "group": "military",
+    "bio": "Daniel Boone's son, killed at the Battle of Blue Licks on 19 Aug 1782, one of the last battles of the Revolutionary War."
+  },
+  {
+    "id": "r14-wt-boone-114",
+    "name": "Edward Boone",
+    "years": "1740–1780",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "Daniel Boone's brother, known as Ned, killed by a Shawnee party in Kentucky in 1780 while out with Daniel."
+  },
+  {
+    "id": "r14-wt-boone-118",
+    "name": "James Boone",
+    "years": "1757–1773",
+    "category": "Pioneer",
+    "group": "frontier",
+    "bio": "Daniel Boone's eldest son, killed in 1773 during the family's first attempt to settle Kentucky. His death was one of the events that led up to Dunmore's War."
+  },
+  {
+    "id": "r14-wt-hall-1363",
+    "name": "Dorothy Hall",
+    "years": "1655–?",
+    "category": "Quaker",
+    "group": "frontier",
+    "bio": "A Staffordshire Quaker, born in 1655 near Leek, and mother of the Pennsylvania emigrant George Wilcoxson."
   }
 ];
