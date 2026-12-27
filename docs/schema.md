@@ -71,6 +71,8 @@ Version 1. Dates use `YYYY`, `YYYY-MM`, or `YYYY-MM-DD`. Unknown dates are empty
 | `birthplaceLat`, `birthplaceLon` | Coordinates for that place. `null` when the place is unknown. |
 | `birthplacePrecision` | `city`, `county`, `state`, or `country`. County, state, and country are approximate. |
 | `links` | External records. Each link has `type`, `label`, and `url`. |
+| `proof` | Short summary of how this person was found and tied into the tree. Shown under **Proof & Sources** in the detail panel. |
+| `sources` | Evidence behind the proof. Each source has `label`, `type` (for example `WikiTree`, `Find a Grave`, `Family Echo`), and `url`. `url` is empty for offline sources such as the original Family Echo export, which are shown as a badge without a link. |
 
 Link `type` is one of:
 

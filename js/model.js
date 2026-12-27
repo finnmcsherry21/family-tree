@@ -193,6 +193,29 @@ export function normalizeLink(raw) {
   };
 }
 
+/** Evidence for a person. Family Echo and other offline sources have a label and no URL. */
+export function normalizeSource(raw) {
+  const source = raw || {};
+  const url = asString(source.url);
+  return {
+    label: asString(source.label) || asString(source.type) || "Source",
+    url: /^https?:\/\//i.test(url) ? url : "",
+    type: asString(source.type) || "Source",
+  };
+}
+
+function normalizeSources(raw) {
+  return Array.isArray(raw)
+    ? raw.filter((source) => source && (asString(source.url) || asString(source.label))).map(normalizeSource)
+    : [];
+}
+
+/** Record links that are not already listed as proof, so a URL is never shown twice. */
+export function linksOutsideSources(person) {
+  const cited = new Set((person?.sources || []).map((source) => source.url).filter(Boolean));
+  return (person?.links || []).filter((link) => !cited.has(link.url));
+}
+
 export function labelForType(type) {
   const labels = {
     obituary: "Obituary",
@@ -222,6 +245,8 @@ export function normalizePerson(raw) {
     confirmed: normConfirmed(person.confirmed, true),
     notes: asString(person.notes),
     links,
+    proof: asString(person.proof),
+    sources: normalizeSources(person.sources),
     birthplace: asString(person.birthplace) === "unknown" ? "" : asString(person.birthplace),
     birthplaceLat: coordOrNull(person.birthplaceLat),
     birthplaceLon: coordOrNull(person.birthplaceLon),
@@ -375,6 +400,14 @@ export function mergeDocuments(base, incoming) {
         urls.add(link.url);
       }
     }
+    if (person.proof) match.proof = person.proof;
+    const sourceKey = (source) => source.url || source.label;
+    const cited = new Set(match.sources.map(sourceKey));
+    for (const source of person.sources) {
+      if (cited.has(sourceKey(source))) continue;
+      match.sources.push(source);
+      cited.add(sourceKey(source));
+    }
   }
   const mapId = (id) => idMap.get(id) || id;
   const marriageKeys = new Map(doc.marriages.map((marriage) => [spouseKey(marriage.spouses), marriage]));
@@ -451,6 +484,8 @@ export function applyPersonDraft(doc, draft) {
     person.confirmed = incoming.confirmed;
     person.notes = incoming.notes;
     person.links = incoming.links;
+    person.proof = incoming.proof;
+    person.sources = incoming.sources;
     person.birthplace = incoming.birthplace;
     person.birthplaceLat = incoming.birthplaceLat;
     person.birthplaceLon = incoming.birthplaceLon;
