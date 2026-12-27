@@ -26,6 +26,7 @@ import {
   MARRIAGE_STATUSES,
   LINK_TYPES,
   labelForType,
+  linksOutsideSources,
 } from "./model.js";
 import { parseCsv } from "./parse-csv.js";
 import { parseGedcom } from "./parse-gedcom.js";
@@ -368,6 +369,7 @@ function renderPanel() {
     .filter((item) => item.person)
     .sort((a, b) => (a.row.kind === b.row.kind ? personLabel(a.person).localeCompare(personLabel(b.person)) : a.row.kind === "full" ? -1 : 1))
     .map((item) => personRow(item.person, item.row.id, item.row.kind === "half" ? "Half-sibling" : ""));
+  const otherLinks = linksOutsideSources(person);
   const childButtons = childrenOf(state.doc, person.id).map((child) => {
     const kid = personById(child.childId);
     const role = kid?.sex === "male" ? "son" : kid?.sex === "female" ? "daughter" : "child";
@@ -396,20 +398,21 @@ function renderPanel() {
         el("h3", { text: "Notes" }),
         el("p", { text: notes }),
       ]) : null,
-      el("section", { class: "section" }, [el("h3", { text: "Parents" }), ...(parentButtons.length ? parentButtons : [el("p", { class: "quiet", text: "No parents recorded." })])]),
-      el("section", { class: "section" }, [el("h3", { text: "Siblings" }), ...(siblingButtons.length ? siblingButtons : [el("p", { class: "quiet", text: "No siblings recorded." })])]),
-      el("section", { class: "section" }, [el("h3", { text: "Partnerships" }), ...(marriageBlocks.length ? marriageBlocks : [el("p", { class: "quiet", text: "No partnerships recorded." })])]),
+      parentButtons.length ? el("section", { class: "section" }, [el("h3", { text: "Parents" }), ...parentButtons]) : null,
+      siblingButtons.length ? el("section", { class: "section" }, [el("h3", { text: "Siblings" }), ...siblingButtons]) : null,
+      marriageBlocks.length ? el("section", { class: "section" }, [el("h3", { text: "Partnerships" }), ...marriageBlocks]) : null,
       childButtons.length ? el("section", { class: "section" }, [
         el("h3", { text: "Children" }),
         ...childButtons,
       ]) : null,
-      person.links.length ? el("section", { class: "section" }, [
+      proofSection(person),
+      otherLinks.length ? el("section", { class: "section" }, [
         el("h3", { text: "Record links" }),
-        ...person.links.map((linkItem) => el("a", {
+        ...otherLinks.map((linkItem) => el("a", {
           class: "link-row",
           href: linkItem.url,
           target: "_blank",
-          rel: "noreferrer",
+          rel: "noopener noreferrer",
         }, [
           el("span", { class: "row-main" }, [el("span", { class: "row-name", text: linkItem.label || labelForType(linkItem.type) })]),
           (linkItem.label || "").toLowerCase() === labelForType(linkItem.type).toLowerCase() ? null : el("span", { class: "role", text: labelForType(linkItem.type) }),
@@ -421,6 +424,31 @@ function renderPanel() {
       ]),
     ]),
   );
+}
+
+function proofSection(person) {
+  const sources = person.sources || [];
+  if (!person.proof && !sources.length) return null;
+  return el("section", { class: "section proof" }, [
+    el("h3", { text: "Proof & Sources" }),
+    person.proof ? el("p", { class: "proof-text" }, [
+      el("span", { class: "proof-label", text: "How found" }),
+      el("span", { text: person.proof }),
+    ]) : null,
+    sources.length ? el("ul", { class: "source-list" }, sources.map((source) => el("li", {}, [
+      source.url
+        ? el("a", { class: "source-pill", href: source.url, target: "_blank", rel: "noopener noreferrer" }, sourceParts(source))
+        : el("span", { class: "source-pill offline" }, sourceParts(source)),
+    ]))) : null,
+  ]);
+}
+
+function sourceParts(source) {
+  return [
+    el("span", { class: "source-type", text: source.type }),
+    el("span", { class: "source-label", text: source.label }),
+    source.url ? el("span", { class: "source-arrow", "aria-hidden": "true", text: "↗" }) : null,
+  ];
 }
 
 function formatPercent(value) {
